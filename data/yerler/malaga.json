@@ -1,0 +1,172 @@
+{
+  "sehir": {
+    "id": "malaga",
+    "ad": { "tr": "Málaga", "en": "Málaga" },
+    "ozet": {
+      "tr": "Fenikeliler tarafından Malaka adıyla kurulan liman kenti; Roma, Endülüs ve Kastilya dönemlerinin izlerini aynı tepenin eteğinde bir arada taşır. 1487'de Katolik Hükümdarlar uzun bir kuşatmadan sonra kenti aldı.",
+      "en": "A port city founded by the Phoenicians as Malaka; Roman, Andalusi and Castilian layers sit side by side at the foot of the same hill. In 1487 the Catholic Monarchs took the city after a long siege."
+    }
+  },
+  "yerler": [
+    {
+      "id": "alcazaba",
+      "adYerel": "Alcazaba de Málaga",
+      "ad": { "tr": "Málaga Alcazaba'sı (Kasaba)", "en": "Alcazaba of Málaga" },
+      "tur": "kale",
+      "konum": [36.72101, -4.41592],
+      "donem": { "tr": "11. yüzyıl; 13.–14. yüzyılda Nasrîler döneminde genişletildi", "en": "11th century; enlarged under the Nasrids in the 13th–14th centuries" },
+      "yaptiran": { "tr": "Tavaif dönemi hükümdarları; en çok anılan, Gırnata Zîrî hükümdarı Badis (1057–1063 arası yeniden yapım)", "en": "Taifa-period rulers; most often credited: Badis, Zirid ruler of Granada (rebuilding 1057–1063)" },
+      "ozet": {
+        "tr": "Gibralfaro tepesinin eteğinde, kentin ve limanın üstünde yükselen Endülüs dönemi kale-saray. Hem savunma yapısı hem de valilerin sarayıydı.",
+        "en": "An Andalusi fortress-palace rising above the city and harbour at the foot of Gibralfaro hill. It was both a defensive work and the governors' palace."
+      },
+      "anlatim": {
+        "tr": "Alcazaba, Arapça 'kasaba', yani kale-kent anlamındaki sözcükten gelir. Bugünkü yapının 11. yüzyılda, Kurtuba Halifeliği'nin dağılmasından sonra ortaya çıkan Tavaif krallıkları döneminde yapıldığı kabul edilir. Kaynaklar yapımı Hammudî hanedanına ve özellikle Gırnata'nın Zîrî hükümdarı Badis'e bağlar; Badis kaleyi 1057–1063 yılları arasında büyük ölçüde yeniden yaptırmıştır. Kale iki halka surla çevrilidir ve içinde avlulu saray bölümleri bulunur. Duvarlarda ve kapılarda hemen aşağıdaki Roma tiyatrosundan alınmış sütun ve taşlar yeniden kullanılmıştır. 14. yüzyılda Nasrî hükümdarı I. Yusuf, Alcazaba'yı tepedeki Gibralfaro Kalesi'ne surlu bir geçitle, 'coracha' ile bağlattı. 1487'de Katolik Hükümdarlar kenti kuşattı ve Ağustos ayında Málaga teslim oldu. Yapı 20. yüzyılda, 1930'lardan başlayarak kapsamlı biçimde restore edildi.",
+        "en": "Alcazaba comes from the Arabic al-qasaba, a citadel. The present structure is generally dated to the 11th century, the period of the taifa kingdoms that emerged after the break-up of the Caliphate of Córdoba. Sources link its construction to the Hammudid dynasty and above all to Badis, the Zirid ruler of Granada, who largely rebuilt it between 1057 and 1063. The fortress has two rings of walls enclosing palace quarters arranged around courtyards. Columns and stones taken from the Roman theatre just below were reused in its walls and gates. In the 14th century the Nasrid ruler Yusuf I linked the Alcazaba to Gibralfaro Castle on the hilltop with a walled passage, the coracha. In 1487 the Catholic Monarchs besieged the city, and Málaga surrendered in August. The building was extensively restored in the 20th century, starting in the 1930s."
+      },
+      "kisiler": [
+        { "ad": "Badis ibn Habus", "rol": { "tr": "Gırnata Zîrî hükümdarı; kaleyi 1057–1063'te yeniden yaptırdı", "en": "Zirid ruler of Granada; rebuilt the fortress 1057–1063" } },
+        { "ad": "I. Yusuf (Yusuf I)", "rol": { "tr": "Nasrî sultanı (1333–1354); Gibralfaro'yu ve coracha geçidini yaptırdı", "en": "Nasrid sultan (1333–1354); built Gibralfaro and the coracha" } },
+        { "ad": "Isabel ve Fernando (Katolik Hükümdarlar)", "rol": { "tr": "1487'de kenti kuşatıp aldılar", "en": "Besieged and took the city in 1487" } }
+      ],
+      "iliskiler": [
+        { "tr": "Tavaif döneminde Málaga, Hammudîler ile Gırnata Zîrîleri arasında el değiştirdi.", "en": "During the taifa period Málaga changed hands between the Hammudids and the Zirids of Granada." },
+        { "tr": "Nasrî döneminde Gırnata Emirliği'nin en önemli limanıydı; Kuzey Afrika ile deniz ticareti buradan yürütüldü.", "en": "Under the Nasrids it was the main port of the Emirate of Granada and a hub for sea trade with North Africa." },
+        { "tr": "1487: Kastilya-Aragon ordusunun kuşatması ve teslim.", "en": "1487: siege and surrender to the Castilian-Aragonese army." }
+      ],
+      "eserler": [
+        { "ad": { "tr": "Yeniden kullanılmış Roma sütunları", "en": "Reused Roman columns" }, "tur": { "tr": "mimari parça", "en": "architectural spolia" }, "aciklama": { "tr": "Kapılarda ve geçitlerde Roma dönemine ait sütun ve başlıklar görülebilir; bunların bir kısmının aşağıdaki Roma tiyatrosundan geldiği kabul edilir.", "en": "Roman columns and capitals can be seen in gates and passages; some are thought to come from the Roman theatre below." } }
+      ],
+      "baglantilar": [
+        { "ad": "Resmî site (Alcazaba y Gibralfaro)", "url": "https://alcazabaygibralfaro.malaga.eu/" }
+      ],
+      "kaynaklar": [
+        { "ad": "Alcazaba y Gibralfaro — resmî site (Málaga Belediyesi)", "url": "https://alcazabaygibralfaro.malaga.eu/en/alcazaba/" },
+        { "ad": "Wikipedia: Alcazaba of Málaga", "url": "https://en.wikipedia.org/wiki/Alcazaba_of_M%C3%A1laga" }
+      ]
+    },
+    {
+      "id": "gibralfaro",
+      "adYerel": "Castillo de Gibralfaro",
+      "ad": { "tr": "Gibralfaro Kalesi", "en": "Gibralfaro Castle" },
+      "tur": "kale",
+      "konum": [36.72339, -4.41182],
+      "donem": { "tr": "14. yüzyıl (I. Yusuf dönemi; kaynaklar 1340 ile 1344–1354 arasında farklı tarihler verir)", "en": "14th century (reign of Yusuf I; sources give 1340 or 1344–1354)" },
+      "yaptiran": { "tr": "Nasrî sultanı I. Yusuf", "en": "Nasrid sultan Yusuf I" },
+      "ozet": {
+        "tr": "Málaga'ya tepeden bakan Nasrî kalesi. Alcazaba'yı korumak ve askerleri barındırmak için yapıldı; surlarından kentin ve limanın en geniş manzarası görülür.",
+        "en": "A Nasrid castle overlooking Málaga, built to protect the Alcazaba and house troops; its walls give the widest view over the city and port."
+      },
+      "anlatim": {
+        "tr": "Kalenin adının Arapça 'cebel', yani dağ sözcüğü ile 'fener' anlamına gelen eski bir sözcükten oluştuğu düşünülür: 'fener dağı'. Tepede eskiden bir deniz feneri bulunduğu anlatılır. Kaleyi 14. yüzyılda Nasrî sultanı I. Yusuf yaptırdı; aşağıdaki Alcazaba'ya surlu bir geçitle, coracha ile bağlıdır. Burası bir saray değil, asker barındıran bir savunma kalesiydi. 1487 kuşatmasında Málaga'nın son direniş noktası Gibralfaro oldu; kent teslim olduktan sonra Kral Fernando'nun burada kaldığı anlatılır. Bugün kalede kalenin askerî tarihini anlatan küçük bir sergi ve sur üstünde dolaşılabilen bir yol vardır.",
+        "en": "The name is thought to combine the Arabic jabal, mountain, with an old word for lighthouse: 'lighthouse mountain'. A lighthouse is said to have stood on the hill in earlier times. The castle was built in the 14th century by the Nasrid sultan Yusuf I and is linked to the Alcazaba below by a walled passage, the coracha. It was a garrison fortress rather than a palace. During the siege of 1487 Gibralfaro was Málaga's last point of resistance; after the surrender King Ferdinand is said to have stayed here. Today it houses a small exhibition on its military history and a walk along the ramparts."
+      },
+      "kisiler": [
+        { "ad": "I. Yusuf (Yusuf I)", "rol": { "tr": "Nasrî sultanı; kaleyi yaptırdı", "en": "Nasrid sultan; built the castle" } },
+        { "ad": "Fernando (II. Fernando)", "rol": { "tr": "Aragon kralı; 1487 kuşatmasını yönetti", "en": "King of Aragon; led the 1487 siege" } }
+      ],
+      "iliskiler": [
+        { "tr": "1487 kuşatması: Kastilya-Aragon ordusu kenti karadan ve denizden kuşattı.", "en": "Siege of 1487: the Castilian-Aragonese army blockaded the city by land and sea." }
+      ],
+      "eserler": [],
+      "baglantilar": [
+        { "ad": "Resmî site (Alcazaba y Gibralfaro)", "url": "https://alcazabaygibralfaro.malaga.eu/en/gibralfaro-castle/" }
+      ],
+      "kaynaklar": [
+        { "ad": "Alcazaba y Gibralfaro — resmî site, Gibralfaro sayfası", "url": "https://alcazabaygibralfaro.malaga.eu/en/gibralfaro-castle/" },
+        { "ad": "Wikipedia: Gibralfaro", "url": "https://en.wikipedia.org/wiki/Gibralfaro" }
+      ]
+    },
+    {
+      "id": "katedral",
+      "adYerel": "Santa Iglesia Catedral Basílica de la Encarnación (La Manquita)",
+      "ad": { "tr": "Málaga Katedrali (\"La Manquita\")", "en": "Málaga Cathedral (\"La Manquita\")" },
+      "tur": "katedral",
+      "konum": [36.72018, -4.41941],
+      "donem": { "tr": "1528–1782 (tamamlanmadı)", "en": "1528–1782 (left unfinished)" },
+      "yaptiran": { "tr": "Málaga piskoposluğu; planı geleneksel olarak Diego de Siloé'ye atfedilir", "en": "The diocese of Málaga; design traditionally attributed to Diego de Siloé" },
+      "ozet": {
+        "tr": "Kentin eski ulu camisinin yerine yapılan Rönesans katedrali. Güney kulesi hiç bitirilmediği için halk ona 'La Manquita', yani 'tek kollu kadın' der.",
+        "en": "A Renaissance cathedral built on the site of the city's former main mosque. Its south tower was never finished, so locals call it 'La Manquita', the one-armed lady."
+      },
+      "anlatim": {
+        "tr": "1487'deki fetihten sonra kentin ulu camisi kiliseye çevrildi. Yeni katedralin yapımı 1528'de başladı ve iki buçuk yüzyıldan uzun sürdü; çalışmalar 1782'de para bittiği için durduruldu. Bu yüzden ana cephedeki iki kuleden yalnızca kuzeydeki tamamlanabildi. Güney kule için ayrılan paranın Amerikan Bağımsızlık Savaşı'na yardım olarak gönderildiği sık anlatılır; ancak bu anlatı tartışmalıdır ve kesin değildir. Yapıda Gotik planın üzerine Rönesans ve Barok öğeler eklenmiştir. İçerideki koro sıraları 17. yüzyıldan kalmadır ve heykeltıraş Pedro de Mena'nın oyduğu aziz figürlerini içerir.",
+        "en": "After the conquest of 1487 the city's main mosque was converted into a church. Work on the new cathedral began in 1528 and lasted more than two and a half centuries; it stopped in 1782 when the money ran out. As a result only the northern of the two façade towers was completed. It is often said that funds for the south tower were sent to support the American War of Independence, but this story is disputed and not certain. The building combines a Gothic layout with Renaissance and Baroque elements. The choir stalls inside date from the 17th century and include saints carved by the sculptor Pedro de Mena."
+      },
+      "kisiler": [
+        { "ad": "Diego de Siloé", "rol": { "tr": "Mimar; katedral planı geleneksel olarak ona atfedilir", "en": "Architect; the plan is traditionally attributed to him" } },
+        { "ad": "Pedro de Mena", "rol": { "tr": "17. yüzyıl heykeltıraşı; koro sıralarındaki figürler", "en": "17th-century sculptor; figures in the choir stalls" } }
+      ],
+      "iliskiler": [
+        { "tr": "1487 fethinden sonra kentin İslami yapılarının kiliseye dönüştürülmesinin bir parçası.", "en": "Part of the conversion of the city's Islamic buildings into churches after the conquest of 1487." }
+      ],
+      "eserler": [
+        { "ad": { "tr": "Koro sıraları (sillería del coro)", "en": "Choir stalls (sillería del coro)" }, "tur": { "tr": "ahşap oyma", "en": "wood carving" }, "yapan": "Pedro de Mena ve diğerleri", "yil": "17. yy", "aciklama": { "tr": "Koro sıralarındaki aziz figürlerinin önemli bir kısmı Pedro de Mena'nın elinden çıkmıştır; İspanyol Barok heykelinin önemli örneklerindendir.", "en": "Many of the saints on the choir stalls were carved by Pedro de Mena; they are important examples of Spanish Baroque sculpture." } }
+      ],
+      "baglantilar": [
+        { "ad": "Katedral resmî sitesi", "url": "https://malagacatedral.com/" }
+      ],
+      "kaynaklar": [
+        { "ad": "Wikipedia: Málaga Cathedral", "url": "https://en.wikipedia.org/wiki/M%C3%A1laga_Cathedral" },
+        { "ad": "Wikipedia (ES): Catedral de la Encarnación de Málaga", "url": "https://es.wikipedia.org/wiki/Catedral_de_la_Encarnaci%C3%B3n_de_M%C3%A1laga" }
+      ]
+    },
+    {
+      "id": "roma-tiyatrosu",
+      "adYerel": "Teatro Romano de Málaga",
+      "ad": { "tr": "Málaga Roma Tiyatrosu", "en": "Roman Theatre of Málaga" },
+      "tur": "antik",
+      "konum": [36.72127, -4.41683],
+      "donem": { "tr": "MÖ 1. yüzyıl, İmparator Augustus dönemi", "en": "1st century BC, reign of Augustus" },
+      "yaptiran": { "tr": "Roma kenti Malaca", "en": "The Roman town of Malaca" },
+      "ozet": {
+        "tr": "Alcazaba'nın hemen eteğinde, yüzyıllarca toprak altında kalmış Roma tiyatrosu. 1951'de bir inşaat sırasında yeniden bulundu.",
+        "en": "A Roman theatre right below the Alcazaba, buried for centuries and rediscovered in 1951 during construction work."
+      },
+      "anlatim": {
+        "tr": "Tiyatro, Augustus döneminde, MÖ 1. yüzyılda yapıldı ve birkaç yüzyıl kullanıldı. Sonra terk edildi; Endülüs döneminde taşları ve sütunları Alcazaba'nın yapımında yeniden kullanıldı. Yapı zamanla toprak altında kaldı ve 1951'de bir kültür binası için yapılan kazıda ortaya çıktı. Basamaklı oturma yerleri, orkestra bölümü ve sahnenin bir kısmı bugün görülebilir. Girişteki yorumlama merkezinde kazıda bulunan parçalar sergilenir.",
+        "en": "The theatre was built under Augustus in the 1st century BC and used for several centuries. It was later abandoned, and in the Andalusi period its stones and columns were reused to build the Alcazaba. Over time it was buried, and it reappeared in 1951 during digging for a cultural building. The tiered seating, the orchestra and part of the stage can be seen today. A visitor centre at the entrance displays finds from the excavations."
+      },
+      "kisiler": [],
+      "iliskiler": [
+        { "tr": "Taşları Alcazaba'da yeniden kullanıldı: iki yapı yan yana, bir dönemin diğerini nasıl beslediğini gösterir.", "en": "Its stones were reused in the Alcazaba: side by side, the two show how one era fed the next." }
+      ],
+      "eserler": [],
+      "baglantilar": [],
+      "kaynaklar": [
+        { "ad": "Wikipedia (ES): Teatro romano de Málaga", "url": "https://es.wikipedia.org/wiki/Teatro_romano_de_M%C3%A1laga" },
+        { "ad": "Wikipedia: Roman Theatre of Málaga", "url": "https://en.wikipedia.org/wiki/Roman_Theatre_of_M%C3%A1laga" }
+      ]
+    },
+    {
+      "id": "picasso-muzesi",
+      "adYerel": "Museo Picasso Málaga (Palacio de Buenavista)",
+      "ad": { "tr": "Picasso Müzesi (Buenavista Sarayı)", "en": "Museo Picasso Málaga (Buenavista Palace)" },
+      "tur": "muze",
+      "konum": [36.72155, -4.41828],
+      "donem": { "tr": "Saray 16. yüzyıl; müze 2003", "en": "Palace 16th century; museum 2003" },
+      "yaptiran": { "tr": "Müze: Picasso ailesinin bağışıyla Endülüs Özerk Yönetimi", "en": "Museum: the Andalusian regional government, with donations from Picasso's family" },
+      "ozet": {
+        "tr": "1881'de Málaga'da doğan Pablo Picasso'nun eserlerini sergileyen müze; 16. yüzyıldan kalma Buenavista Sarayı'nda yer alır.",
+        "en": "A museum of works by Pablo Picasso, born in Málaga in 1881, housed in the 16th-century Buenavista Palace."
+      },
+      "anlatim": {
+        "tr": "Pablo Picasso 25 Ekim 1881'de Málaga'da doğdu ve çocukluğunun ilk yıllarını burada geçirdi. Müze 2003'te açıldı; koleksiyonun çekirdeğini sanatçının gelini Christine Ruiz-Picasso ile torunu Bernard Ruiz-Picasso'nun bağışladığı eserler oluşturur. Bina, Rönesans ve Mudéjar özelliklerini birleştiren 16. yüzyıl Buenavista Sarayı'dır. Bodrum katında, inşaat sırasında bulunan Fenike, Roma ve Endülüs dönemi kalıntıları görülebilir; bu da kentin ne kadar eski olduğunu gösterir. Doğduğu ev olan Plaza de la Merced'deki Picasso'nun Doğduğu Ev Müzesi (Museo Casa Natal) yakındadır.",
+        "en": "Pablo Picasso was born in Málaga on 25 October 1881 and spent his early childhood here. The museum opened in 2003; the core of its collection was donated by the artist's daughter-in-law Christine Ruiz-Picasso and grandson Bernard Ruiz-Picasso. The building is the 16th-century Buenavista Palace, which combines Renaissance and Mudéjar features. In the basement you can see Phoenician, Roman and Andalusi remains found during construction, showing how old the city is. His birthplace, the Museo Casa Natal on Plaza de la Merced, is nearby."
+      },
+      "kisiler": [
+        { "ad": "Pablo Picasso (1881–1973)", "rol": { "tr": "Málaga doğumlu ressam", "en": "Painter born in Málaga" } },
+        { "ad": "Christine ve Bernard Ruiz-Picasso", "rol": { "tr": "Koleksiyonun bağışçıları", "en": "Donors of the collection" } }
+      ],
+      "iliskiler": [],
+      "eserler": [],
+      "baglantilar": [
+        { "ad": "Müze resmî sitesi", "url": "https://www.museopicassomalaga.org/" }
+      ],
+      "kaynaklar": [
+        { "ad": "Museo Picasso Málaga — resmî site", "url": "https://www.museopicassomalaga.org/" },
+        { "ad": "Wikipedia: Museo Picasso Málaga", "url": "https://en.wikipedia.org/wiki/Museo_Picasso_M%C3%A1laga" }
+      ]
+    }
+  ]
+}

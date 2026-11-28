@@ -1,0 +1,9 @@
+# Kişisel bilgiler ve diğer oturumdan gelen dosyalar repoya girmez
+KISISEL.md
+eski-oturum/
+
+# macOS
+.DS_Store
+
+# Proje planı (şimdilik herkese açık depoya girmiyor)
+CLAUDE.md

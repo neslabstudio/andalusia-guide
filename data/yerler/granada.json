@@ -1,0 +1,1165 @@
+{
+ "sehir": {
+  "id": "granada",
+  "ad": {
+   "tr": "Granada (Gırnata)",
+   "en": "Granada"
+  },
+  "ozet": {
+   "tr": "1238'den 1492'ye kadar İber Yarımadası'ndaki son Müslüman devleti olan Nasrî Emirliği'nin başkenti. 2 Ocak 1492'de son sultan Muhammed XII (Boabdil) kenti Katolik Hükümdarlara teslim etti. Elhamra, Generalife ve Albaicín UNESCO Dünya Mirası listesindedir.",
+   "en": "Capital of the Nasrid Emirate, the last Muslim state in the Iberian Peninsula, from 1238 to 1492. On 2 January 1492 the last sultan, Muhammad XII (Boabdil), surrendered the city to the Catholic Monarchs. The Alhambra, the Generalife and the Albaicín are a UNESCO World Heritage Site."
+  }
+ },
+ "yerler": [
+  {
+   "id": "nasri-saraylari",
+   "adYerel": "Palacios Nazaríes (Alhambra)",
+   "ad": {
+    "tr": "Elhamra — Nasrî Sarayları",
+    "en": "Alhambra — Nasrid Palaces"
+   },
+   "tur": "saray",
+   "konum": [
+    37.17726,
+    -3.58962
+   ],
+   "donem": {
+    "tr": "Başlıca 14. yüzyıl (I. Yusuf ve V. Muhammed dönemleri)",
+    "en": "Mainly 14th century (reigns of Yusuf I and Muhammad V)"
+   },
+   "yaptiran": {
+    "tr": "Nasrî sultanları; özellikle I. İsmail, I. Yusuf ve V. Muhammed",
+    "en": "The Nasrid sultans, especially Ismail I, Yusuf I and Muhammad V"
+   },
+   "ozet": {
+    "tr": "Elhamra'nın kalbi: Nasrî sultanlarının resmî ve özel yaşam alanları. Üç ana bölümden oluşur: Mexuar, Comares Sarayı ve Aslanlar Sarayı.",
+    "en": "The heart of the Alhambra: the official and private quarters of the Nasrid sultans, in three main parts: the Mexuar, the Comares Palace and the Palace of the Lions."
+   },
+   "anlatim": {
+    "tr": "Elhamra adı Arapça 'el-Kal'at el-Hamrâ', yani 'Kırmızı Kale' sözünden gelir; surların kırmızımsı rengine işaret eder. Nasrî hanedanının kurucusu I. Muhammed 1238'de Gırnata'ya yerleşti ve Sabika tepesindeki kaleyi yeniden kurdu. Bugün gezdiğimiz saray bölümlerinin büyük kısmı ise 14. yüzyılda yapıldı. I. Yusuf, Comares Kulesi'ni ve Elçiler Salonu'nu; oğlu V. Muhammed ise Aslanlar Sarayı'nı yaptırdı. Duvarlar alçı oymalar, renkli çiniler ve ahşap tavanlarla kaplıdır. Süslemenin önemli bir bölümü yazıdır: Kur'an ayetleri, hanedanın sözü olan 'Allah'tan başka galip yoktur' ve saray şairleri İbnü'l-Ceyyâb ile İbn Zemrek'in şiirleri duvarlara işlenmiştir. Su, avlular ve bahçeler mimarinin ayrılmaz parçasıdır. 1492'den sonra Katolik Hükümdarlar sarayları kendi kraliyet konutları olarak korudu; bu sayede bugüne ulaştılar. Ziyaret, biletteki saatte giriş zorunlu olan tek bölümdür.",
+    "en": "The name Alhambra comes from the Arabic al-Qal'at al-Hamra', 'the Red Fortress', after the reddish colour of its walls. Muhammad I, founder of the Nasrid dynasty, settled in Granada in 1238 and refounded the fortress on the Sabika hill. Most of the palace quarters we visit today, however, date from the 14th century. Yusuf I built the Comares Tower and the Hall of the Ambassadors; his son Muhammad V built the Palace of the Lions. The walls are covered in carved stucco, coloured tiles and wooden ceilings. Much of the decoration is writing: verses of the Qur'an, the dynastic motto 'There is no victor but God', and poems by the court poets Ibn al-Jayyab and Ibn Zamrak. Water, courtyards and gardens are an inseparable part of the architecture. After 1492 the Catholic Monarchs kept the palaces as a royal residence, which is why they survive. It is the only part of the visit where you must enter at the time printed on your ticket."
+   },
+   "kisiler": [
+    {
+     "ad": "I. Muhammed (Muhammad I, Ibn al-Ahmar)",
+     "rol": {
+      "tr": "Nasrî hanedanının kurucusu (1238)",
+      "en": "Founder of the Nasrid dynasty (1238)"
+     }
+    },
+    {
+     "ad": "I. Yusuf (hd. 1333–1354)",
+     "rol": {
+      "tr": "Comares Kulesi ve Elçiler Salonu",
+      "en": "Comares Tower and Hall of the Ambassadors"
+     }
+    },
+    {
+     "ad": "V. Muhammed (hd. 1354–1359, 1362–1391)",
+     "rol": {
+      "tr": "Aslanlar Sarayı; Comares cephesi",
+      "en": "Palace of the Lions; Comares façade"
+     }
+    },
+    {
+     "ad": "İbn Zemrek (Ibn Zamrak)",
+     "rol": {
+      "tr": "Saray şairi; Aslanlar Çeşmesi ve İki Kızkardeş Salonu'ndaki şiirler",
+      "en": "Court poet; poems on the Lion Fountain and in the Hall of the Two Sisters"
+     }
+    },
+    {
+     "ad": "XII. Muhammed (Boabdil)",
+     "rol": {
+      "tr": "Son Nasrî sultanı; 1492'de kenti teslim etti",
+      "en": "Last Nasrid sultan; surrendered the city in 1492"
+     }
+    },
+    {
+     "ad": "Washington Irving",
+     "rol": {
+      "tr": "Amerikalı yazar; 1829'da sarayda kaldı, 'Tales of the Alhambra'yı yazdı",
+      "en": "American writer; stayed in the palace in 1829 and wrote 'Tales of the Alhambra'"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Nasrî Emirliği uzun süre Kastilya'ya vergi (parias) ödeyen bir bağımlı devlet oldu.",
+     "en": "The Nasrid Emirate spent long periods as a tributary vassal of Castile, paying parias."
+    },
+    {
+     "tr": "Kuzey Afrika'daki Merinîler ile hem ittifak hem rekabet ilişkisi vardı; Cebelitarık Boğazı kontrolü için birlikte ya da karşı karşıya savaştılar.",
+     "en": "Relations with the Marinids of North Africa swung between alliance and rivalry, often over control of the Strait of Gibraltar."
+    },
+    {
+     "tr": "1482–1492 Gırnata Savaşı ile Katolik Hükümdarlar emirliği adım adım fethetti; 2 Ocak 1492'de kent teslim oldu.",
+     "en": "In the Granada War of 1482–1492 the Catholic Monarchs conquered the emirate step by step; the city surrendered on 2 January 1492."
+    }
+   ],
+   "odalar": [
+    {
+     "id": "mexuar",
+     "ad": {
+      "tr": "Mexuar",
+      "en": "Mexuar"
+     },
+     "aciklama": {
+      "tr": "Sarayın en eski bölümlerinden; sultanın danışma meclisini topladığı ve adalet dağıttığı resmî salon. I. İsmail döneminde yapıldı, V. Muhammed döneminde değiştirildi. 1492'den sonra Hristiyanlar burayı şapele çevirdi. Mexuar avlusunda, Comares Sarayı'na açılan süslü cephe bulunur.",
+      "en": "One of the oldest parts of the palace: the official hall where the sultan met his council and dispensed justice. Built under Ismail I and altered under Muhammad V. After 1492 the Christians turned it into a chapel. The Mexuar courtyard holds the ornate façade leading into the Comares Palace."
+     }
+    },
+    {
+     "id": "arrayanes",
+     "ad": {
+      "tr": "Mersin Avlusu (Patio de los Arrayanes)",
+      "en": "Court of the Myrtles (Patio de los Arrayanes)"
+     },
+     "aciklama": {
+      "tr": "Comares Sarayı'nın merkezi: iki yanında mersin çitleri bulunan uzun bir havuz ve suyuna yansıyan Comares Kulesi. I. Yusuf ve V. Muhammed dönemlerinde biçimlendi.",
+      "en": "The centre of the Comares Palace: a long pool flanked by myrtle hedges, with the Comares Tower reflected in the water. Shaped under Yusuf I and Muhammad V."
+     }
+    },
+    {
+     "id": "barca",
+     "ad": {
+      "tr": "Bereket Salonu (Sala de la Barca)",
+      "en": "Hall of the Blessing (Sala de la Barca)"
+     },
+     "aciklama": {
+      "tr": "Elçiler Salonu'na geçmeden önceki uzun salon. Adının İspanyolca 'barca' (kayık) değil, Arapça 'bereket' sözcüğünden geldiği kabul edilir; ahşap tavanı ters çevrilmiş bir kayığı andırdığı için bu karışıklık doğmuştur.",
+      "en": "The long antechamber before the Hall of the Ambassadors. Its name is generally thought to come not from Spanish 'barca' (boat) but from Arabic baraka, blessing; the confusion arose because its wooden ceiling resembles an upturned boat."
+     }
+    },
+    {
+     "id": "embajadores",
+     "ad": {
+      "tr": "Elçiler Salonu (Salón de Embajadores)",
+      "en": "Hall of the Ambassadors (Salón de Embajadores)"
+     },
+     "aciklama": {
+      "tr": "Comares Kulesi'nin içindeki taht salonu, sarayın en büyük odası. Sultan burada elçileri kabul ederdi. Tavanı binlerce ahşap parçadan oluşur ve İslam kozmolojisindeki yedi göğü simgelediği kabul edilir. I. Yusuf yaptırdı.",
+      "en": "The throne room inside the Comares Tower and the largest room in the palace, where the sultan received ambassadors. Its ceiling is made of thousands of wooden pieces and is generally interpreted as representing the seven heavens of Islamic cosmology. Built by Yusuf I."
+     }
+    },
+    {
+     "id": "leones",
+     "ad": {
+      "tr": "Aslanlar Avlusu (Patio de los Leones)",
+      "en": "Court of the Lions (Patio de los Leones)"
+     },
+     "aciklama": {
+      "tr": "V. Muhammed'in yaptırdığı Aslanlar Sarayı'nın merkezi. Avluyu ince mermer sütunlu revaklar çevirir; ortada on iki mermer aslanın taşıdığı çeşme vardır. Avludan dört kol halinde su kanalları yayılır. Çeşme ve aslanlar 2012'de restore edildi.",
+      "en": "The centre of the Palace of the Lions, built by Muhammad V. Arcades on slender marble columns surround the court; in the middle is a fountain supported by twelve marble lions. Water channels run out from it in four directions. The fountain and lions were restored in 2012."
+     }
+    },
+    {
+     "id": "abencerrajes",
+     "ad": {
+      "tr": "Abencerrajlar Salonu (Sala de los Abencerrajes)",
+      "en": "Hall of the Abencerrajes"
+     },
+     "aciklama": {
+      "tr": "Yıldız biçimli, mukarnaslı (petek görünümlü) kubbesiyle ünlü salon. Adını, bir efsaneye göre burada öldürülen Abencerraj ailesinin erkeklerinden alır; bu öykü tarihî kesinliği olmayan bir efsanedir.",
+      "en": "Famous for its star-shaped muqarnas (honeycomb) dome. It is named after the Abencerraj family, whose men, according to legend, were killed here; the story is a legend, not established history."
+     }
+    },
+    {
+     "id": "reyes",
+     "ad": {
+      "tr": "Krallar Salonu (Sala de los Reyes)",
+      "en": "Hall of the Kings (Sala de los Reyes)"
+     },
+     "aciklama": {
+      "tr": "Aslanlar Avlusu'nun doğu tarafındaki uzun salon. Tonozlarında deri üzerine yapılmış resimler vardır; ortadaki resimde on oturan figür görülür ve bunların Nasrî hükümdarları olduğu düşünülür. Resimlerin üslubu Hristiyan Gotik sanatına yakındır ve yapanı kesin bilinmemektedir.",
+      "en": "The long hall on the east side of the Court of the Lions. Its vaults carry paintings on leather; the central one shows ten seated figures, thought to be Nasrid rulers. Their style is close to Christian Gothic art and the painter is not known for certain."
+     }
+    },
+    {
+     "id": "dos-hermanas",
+     "ad": {
+      "tr": "İki Kızkardeş Salonu (Sala de Dos Hermanas)",
+      "en": "Hall of the Two Sisters (Sala de Dos Hermanas)"
+     },
+     "aciklama": {
+      "tr": "Adını yerdeki iki büyük ve eş mermer levhadan alır. Mukarnas kubbesi binlerce küçük hücreden oluşur. Duvarlarda İbn Zemrek'in salonu ve kubbeyi öven şiiri yazılıdır.",
+      "en": "Named after the two large matching marble slabs in the floor. Its muqarnas dome is made of thousands of small cells. The walls carry a poem by Ibn Zamrak praising the hall and its dome."
+     }
+    },
+    {
+     "id": "lindaraja",
+     "ad": {
+      "tr": "Lindaraja Köşkü (Mirador de Lindaraja)",
+      "en": "Lindaraja Mirador"
+     },
+     "aciklama": {
+      "tr": "İki Kızkardeş Salonu'nun ucunda, aşağıdaki bahçeye bakan küçük, zengin süslemeli köşk. Adının Arapça 'Ayn Dâr Âişe', yani 'Âişe'nin evinin gözleri' sözünden geldiği kabul edilir.",
+      "en": "A small, richly decorated bay at the end of the Hall of the Two Sisters, overlooking the garden below. Its name is thought to derive from the Arabic 'Ayn Dar Aisha', 'the eyes of Aisha's house'."
+     }
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Aslanlar Çeşmesi",
+      "en": "Fountain of the Lions"
+     },
+     "tur": {
+      "tr": "mermer çeşme ve yazıt",
+      "en": "marble fountain and inscription"
+     },
+     "yil": "14. yy (V. Muhammed dönemi)",
+     "aciklama": {
+      "tr": "On iki mermer aslanın taşıdığı on iki kenarlı havuz. Havuzun kenarında İbn Zemrek'in suyu ve sultanı öven şiiri yazılıdır.",
+      "en": "A twelve-sided basin carried by twelve marble lions. Its rim carries a poem by Ibn Zamrak praising the water and the sultan."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Elçiler Salonu tavanı",
+      "en": "Ceiling of the Hall of the Ambassadors"
+     },
+     "tur": {
+      "tr": "ahşap tavan",
+      "en": "wooden ceiling"
+     },
+     "yil": "14. yy (I. Yusuf dönemi)",
+     "aciklama": {
+      "tr": "Binlerce ahşap parçadan kurulmuş kubbe biçimli tavan; yedi göğü simgelediği kabul edilir.",
+      "en": "A domed ceiling assembled from thousands of wooden pieces, usually read as representing the seven heavens."
+     }
+    },
+    {
+     "ad": {
+      "tr": "'Allah'tan başka galip yoktur' yazıtı",
+      "en": "'There is no victor but God' inscription"
+     },
+     "tur": {
+      "tr": "yazıt",
+      "en": "inscription"
+     },
+     "aciklama": {
+      "tr": "Arapça 'Lâ gâlibe illallah'. Nasrî hanedanının sözü; saray duvarlarında yüzlerce kez tekrarlanır.",
+      "en": "Arabic 'wa-la ghalib illa Allah', the Nasrid dynastic motto, repeated hundreds of times on the palace walls."
+     }
+    }
+   ],
+   "baglantilar": [
+    {
+     "ad": "Elhamra Vakfı (Patronato) resmî sitesi",
+     "url": "https://www.alhambra-patronato.es/"
+    },
+    {
+     "ad": "Resmî bilet satışı",
+     "url": "https://tickets.alhambra-patronato.es/"
+    },
+    {
+     "ad": "Google Arts & Culture: Alhambra",
+     "url": "https://artsandculture.google.com/search?q=alhambra"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra y Generalife — resmî site",
+     "url": "https://www.alhambra-patronato.es/"
+    },
+    {
+     "ad": "UNESCO: Alhambra, Generalife and Albayzín, Granada",
+     "url": "https://whc.unesco.org/en/list/314"
+    },
+    {
+     "ad": "Encyclopaedia Britannica: Alhambra",
+     "url": "https://www.britannica.com/place/Alhambra-fortress-Granada-Spain"
+    },
+    {
+     "ad": "Wikipedia: Alhambra",
+     "url": "https://en.wikipedia.org/wiki/Alhambra"
+    }
+   ]
+  },
+  {
+   "id": "elhamra-alcazaba",
+   "adYerel": "Alcazaba de la Alhambra",
+   "ad": {
+    "tr": "Elhamra Alcazaba'sı (askerî kale)",
+    "en": "Alcazaba of the Alhambra"
+   },
+   "tur": "kale",
+   "konum": [
+    37.1768,
+    -3.5925
+   ],
+   "donem": {
+    "tr": "13. yüzyıl (I. Muhammed döneminden itibaren)",
+    "en": "13th century (from the reign of Muhammad I)"
+   },
+   "yaptiran": {
+    "tr": "Nasrî sultanı I. Muhammed",
+    "en": "Nasrid sultan Muhammad I"
+   },
+   "ozet": {
+    "tr": "Elhamra'nın en eski bölümü, tepenin batı ucundaki askerî kale. Vela Kulesi'nden Granada'nın en geniş manzarası görülür.",
+    "en": "The oldest part of the Alhambra, the military fortress at the western tip of the hill. The Torre de la Vela gives the widest view over Granada."
+   },
+   "anlatim": {
+    "tr": "Nasrî hanedanının kurucusu I. Muhammed, 13. yüzyılda daha eski bir kalenin yerinde Alcazaba'yı güçlendirerek yeniden kurdu. İçinde askerlerin yaşadığı mahallenin temelleri, bir hamam ve depolar görülebilir. Batı ucundaki Vela (Nöbet) Kulesi, 2 Ocak 1492'de kentin teslim edilmesinden sonra Kastilya bayraklarının asıldığı yer olarak bilinir. Kulenin çanı uzun süre ovadaki sulama saatlerini duyurmak için çalındı.",
+    "en": "Muhammad I, founder of the Nasrid dynasty, rebuilt and strengthened the Alcazaba in the 13th century on the site of an older fortress. Inside you can see the foundations of the soldiers' quarter, a bath and storerooms. The Torre de la Vela (Watch Tower) at the western end is known as the place where the Castilian banners were raised after the city's surrender on 2 January 1492. Its bell was long rung to mark irrigation times for the plain below."
+   },
+   "kisiler": [
+    {
+     "ad": "I. Muhammed (Ibn al-Ahmar)",
+     "rol": {
+      "tr": "Kaleyi yeniden kurdu",
+      "en": "Refounded the fortress"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "2 Ocak 1492: teslimden sonra Kastilya bayraklarının Vela Kulesi'ne çekilmesi.",
+     "en": "2 January 1492: the Castilian banners raised on the Torre de la Vela after the surrender."
+    }
+   ],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Patronato: Alcazaba",
+     "url": "https://www.alhambra-patronato.es/"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra y Generalife — resmî site",
+     "url": "https://www.alhambra-patronato.es/"
+    },
+    {
+     "ad": "Wikipedia: Alhambra",
+     "url": "https://en.wikipedia.org/wiki/Alhambra"
+    }
+   ]
+  },
+  {
+   "id": "carlos-v-sarayi",
+   "adYerel": "Palacio de Carlos V",
+   "ad": {
+    "tr": "V. Carlos Sarayı",
+    "en": "Palace of Charles V"
+   },
+   "tur": "saray",
+   "konum": [
+    37.17677,
+    -3.5902
+   ],
+   "donem": {
+    "tr": "1527'de başladı; uzun süre yarım kaldı, çatısı 20. yüzyılda tamamlandı",
+    "en": "Begun 1527; long unfinished, roofed in the 20th century"
+   },
+   "yaptiran": {
+    "tr": "İmparator V. Carlos (İspanya kralı I. Carlos); mimar Pedro Machuca",
+    "en": "Emperor Charles V (Charles I of Spain); architect Pedro Machuca"
+   },
+   "ozet": {
+    "tr": "Nasrî saraylarının hemen yanına yapılmış, dışı kare, içi yuvarlak avlulu İtalyan Rönesans sarayı. Bugün Elhamra Müzesi'ni ve Güzel Sanatlar Müzesi'ni barındırır.",
+    "en": "An Italian Renaissance palace built right beside the Nasrid palaces, square outside with a circular courtyard inside. It now houses the Alhambra Museum and the Fine Arts Museum."
+   },
+   "anlatim": {
+    "tr": "V. Carlos 1526'da evliliğinden sonra Granada'ya geldi ve burada bir imparatorluk sarayı yaptırmaya karar verdi. Tasarımı, İtalya'da yetişmiş ressam ve mimar Pedro Machuca yaptı; yapım 1527'de başladı. Yapının parası kısmen Moriskolardan alınan vergilerle karşılanıyordu ve 1568 Alpujarra isyanından sonra çalışmalar yavaşladı. Saray yüzyıllarca çatısız kaldı ve ancak 20. yüzyılda tamamlandı. Dairesel avlusu İspanyol Rönesans mimarisinin en özgün örneklerinden sayılır. Alt kattaki Elhamra Müzesi'nde Nasrî dönemi eserleri sergilenir; ünlü 'Elhamra vazoları'ndan biri, Gazeller Vazosu, buradadır.",
+    "en": "Charles V came to Granada in 1526 after his wedding and decided to build an imperial palace here. It was designed by Pedro Machuca, a painter and architect trained in Italy; work began in 1527. It was funded partly by taxes on the Moriscos, and work slowed after the Alpujarras revolt of 1568. The palace remained roofless for centuries and was only completed in the 20th century. Its circular courtyard is considered one of the most original works of Spanish Renaissance architecture. The Alhambra Museum on the ground floor displays Nasrid-period objects, including one of the famous 'Alhambra vases', the Gazelle Vase."
+   },
+   "kisiler": [
+    {
+     "ad": "V. Carlos (Charles V)",
+     "rol": {
+      "tr": "Kutsal Roma İmparatoru ve İspanya kralı; sarayı yaptırdı",
+      "en": "Holy Roman Emperor and King of Spain; commissioned the palace"
+     }
+    },
+    {
+     "ad": "Pedro Machuca",
+     "rol": {
+      "tr": "Mimar",
+      "en": "Architect"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Moriskolardan alınan vergilerle finanse edilmesi ve Alpujarra isyanı (1568–1571) sonrası duraklama: Órgiva kartıyla bağlantılı.",
+     "en": "Funded partly by taxes on the Moriscos; work slowed after the Alpujarras revolt (1568–1571), linked to the Órgiva card."
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Gazeller Vazosu (Jarrón de las Gacelas)",
+      "en": "Gazelle Vase (Jarrón de las Gacelas)"
+     },
+     "tur": {
+      "tr": "sırlı seramik",
+      "en": "lustreware ceramic"
+     },
+     "yil": "14. yy",
+     "aciklama": {
+      "tr": "Nasrî dönemine ait, metalik parıltılı sırla süslenmiş büyük kanatlı vazo; üzerinde gazel figürleri vardır. Elhamra Müzesi'nde sergilenir.",
+      "en": "A large winged Nasrid vase decorated with metallic lustre glaze and gazelle figures, on display in the Alhambra Museum."
+     }
+    }
+   ],
+   "baglantilar": [
+    {
+     "ad": "Patronato resmî sitesi",
+     "url": "https://www.alhambra-patronato.es/"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia: Palace of Charles V",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Charles_V"
+    },
+    {
+     "ad": "Patronato de la Alhambra y Generalife — resmî site",
+     "url": "https://www.alhambra-patronato.es/"
+    }
+   ]
+  },
+  {
+   "id": "generalife",
+   "adYerel": "Generalife",
+   "ad": {
+    "tr": "Generalife (Cennetü'l-Arif)",
+    "en": "Generalife"
+   },
+   "tur": "saray",
+   "konum": [
+    37.17699,
+    -3.58523
+   ],
+   "donem": {
+    "tr": "13. yüzyıl sonu – 14. yüzyıl başı; 1319'da I. İsmail döneminde yeniden süslendi",
+    "en": "Late 13th – early 14th century; redecorated under Ismail I in 1319"
+   },
+   "yaptiran": {
+    "tr": "Nasrî sultanları",
+    "en": "The Nasrid sultans"
+   },
+   "ozet": {
+    "tr": "Elhamra'nın karşısındaki yamaçta, Nasrî sultanlarının bahçeli dinlenme köşkü ve tarım arazisi. Bahçeleri ve su kanallarıyla ünlüdür.",
+    "en": "The Nasrid sultans' country estate and garden palace on the slope facing the Alhambra, famous for its gardens and water channels."
+   },
+   "anlatim": {
+    "tr": "Generalife adının kökeni tartışmalıdır; en yaygın yorum Arapça 'Cennetü'l-Arif', yani 'mimarın bahçesi' ya da 'bilenin bahçesi' anlamıdır, ancak bu kesin değildir. Sultanlar buraya saray hayatından uzaklaşmak için gelirdi. Arazi yalnızca süs bahçesi değil, sebze ve meyve yetiştirilen bir çiftlikti. Merkezdeki Su Kanalı Avlusu (Patio de la Acequia), ortasından geçen uzun su kanalı ve fıskiyeleriyle tanınır. Su, Nasrîlerin kurduğu 'Sultan Kanalı' (Acequia Real) ile dağdan getirilirdi. Bugünkü bahçelerin bir kısmı 20. yüzyılda yeniden düzenlenmiştir.",
+    "en": "The origin of the name Generalife is disputed; the most common reading is the Arabic Jannat al-'Arif, 'the architect's garden' or 'the garden of the knower', but this is not certain. The sultans came here to get away from court life. The estate was not just an ornamental garden but a working farm producing vegetables and fruit. Its central Patio de la Acequia is known for the long water channel and fountains that run down its middle. Water was brought from the mountains by the Nasrid royal channel, the Acequia Real. Parts of today's gardens were redesigned in the 20th century."
+   },
+   "kisiler": [
+    {
+     "ad": "I. İsmail (Ismail I)",
+     "rol": {
+      "tr": "1319'da köşkü yeniden süsletti",
+      "en": "Had the palace redecorated in 1319"
+     }
+    }
+   ],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Patronato resmî sitesi",
+     "url": "https://www.alhambra-patronato.es/"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia: Generalife",
+     "url": "https://en.wikipedia.org/wiki/Generalife"
+    },
+    {
+     "ad": "UNESCO: Alhambra, Generalife and Albayzín, Granada",
+     "url": "https://whc.unesco.org/en/list/314"
+    }
+   ]
+  },
+  {
+   "id": "katedral",
+   "adYerel": "Catedral de Granada (Santa Iglesia Catedral Metropolitana de la Encarnación)",
+   "ad": {
+    "tr": "Granada Katedrali",
+    "en": "Granada Cathedral"
+   },
+   "tur": "katedral",
+   "konum": [
+    37.17646,
+    -3.59921
+   ],
+   "donem": {
+    "tr": "1523'te başladı; ana cephe 17. yüzyıl",
+    "en": "Begun 1523; main façade 17th century"
+   },
+   "yaptiran": {
+    "tr": "Mimarlar Enrique Egas, ardından Diego de Siloé; cephe Alonso Cano",
+    "en": "Architects Enrique Egas, then Diego de Siloé; façade by Alonso Cano"
+   },
+   "ozet": {
+    "tr": "Kentin ulu camisinin bulunduğu yere yapılan, İspanya'nın en önemli Rönesans katedrallerinden biri.",
+    "en": "Built on the site of the city's main mosque, one of the most important Renaissance cathedrals in Spain."
+   },
+   "anlatim": {
+    "tr": "Fetihten sonra Katolik Hükümdarlar Granada'yı Hristiyan krallığın simgesi yapmak istedi. Katedralin yapımına 1523'te Enrique Egas'ın Gotik planıyla başlandı. Kısa süre sonra işi Diego de Siloé devraldı ve yapıyı Rönesans üslubunda sürdürdü; özellikle ana şapelin dairesel planı onun eseridir. Ana cephe, Granadalı ressam, heykeltıraş ve mimar Alonso Cano'nun 17. yüzyılda yaptığı tasarıma dayanır. Planlanan iki büyük kule hiç tamamlanmadı. İçeride Alonso Cano'nun resimleri ve heykelleri bulunur.",
+    "en": "After the conquest the Catholic Monarchs wanted Granada to become a symbol of the Christian kingdom. Work on the cathedral began in 1523 to a Gothic plan by Enrique Egas. Diego de Siloé soon took over and continued in the Renaissance style; the circular plan of the main chapel is his work. The main façade is based on a 17th-century design by the Granada-born painter, sculptor and architect Alonso Cano. The two large towers planned were never completed. Inside are paintings and sculptures by Alonso Cano."
+   },
+   "kisiler": [
+    {
+     "ad": "Enrique Egas",
+     "rol": {
+      "tr": "İlk mimar (Gotik plan)",
+      "en": "First architect (Gothic plan)"
+     }
+    },
+    {
+     "ad": "Diego de Siloé",
+     "rol": {
+      "tr": "Rönesans tasarımı",
+      "en": "Renaissance design"
+     }
+    },
+    {
+     "ad": "Alonso Cano (1601–1667)",
+     "rol": {
+      "tr": "Ana cephe; resim ve heykeller",
+      "en": "Main façade; paintings and sculptures"
+     }
+    }
+   ],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Katedral resmî sitesi",
+     "url": "https://catedraldegranada.com/"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia: Granada Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Granada_Cathedral"
+    },
+    {
+     "ad": "Catedral de Granada — resmî site",
+     "url": "https://catedraldegranada.com/"
+    }
+   ]
+  },
+  {
+   "id": "capilla-real",
+   "adYerel": "Capilla Real de Granada",
+   "ad": {
+    "tr": "Kraliyet Şapeli (Capilla Real)",
+    "en": "Royal Chapel of Granada"
+   },
+   "tur": "katedral",
+   "konum": [
+    37.1763,
+    -3.59857
+   ],
+   "donem": {
+    "tr": "1505–1517",
+    "en": "1505–1517"
+   },
+   "yaptiran": {
+    "tr": "Katolik Hükümdarlar (1504 kararı); mimar Enrique Egas",
+    "en": "The Catholic Monarchs (decreed 1504); architect Enrique Egas"
+   },
+   "ozet": {
+    "tr": "Katolik Hükümdarlar Isabel ve Fernando'nun, kızları Juana ve damatları Felipe'nin gömülü olduğu Gotik şapel. Isabel'in kişisel tablo koleksiyonunun bir bölümü buradaki müzede sergilenir.",
+    "en": "The Gothic chapel where the Catholic Monarchs Isabella and Ferdinand, their daughter Joanna and her husband Philip are buried. Part of Isabella's personal painting collection is shown in its museum."
+   },
+   "anlatim": {
+    "tr": "Isabel ve Fernando, fethin simgesi olan Granada'da gömülmek istediler ve 1504'te bu şapelin yapılmasını kararlaştırdılar. Isabel aynı yıl öldü; şapel Enrique Egas'ın tasarımıyla 1505–1517 arasında Geç Gotik, 'Isabel üslubu' denen biçimde yapıldı. Mezar bölümünü, Bartolomé de Jaén'in yaptığı görkemli, yaldızlı demir parmaklık ayırır. Katolik Hükümdarların mermer mezar anıtı İtalyan heykeltıraş Domenico Fancelli'nin, Juana ile Felipe'nin anıtı ise Bartolomé Ordóñez'in eseridir. Anıtların altındaki mahzende kurşun tabutlar bulunur. Kutsal eşyalar odasındaki müzede Isabel'in tacı ve asası, Fernando'nun kılıcı ve Isabel'in koleksiyonundan Flaman ustaların resimleri sergilenir.",
+    "en": "Isabella and Ferdinand wanted to be buried in Granada, the symbol of their conquest, and in 1504 they ordered this chapel built. Isabella died that same year; the chapel was built in 1505–1517 to a design by Enrique Egas in the late Gothic 'Isabelline' style. The burial area is closed off by a magnificent gilded iron screen made by Bartolomé de Jaén. The Catholic Monarchs' marble tomb is by the Italian sculptor Domenico Fancelli, and that of Joanna and Philip by Bartolomé Ordóñez. Lead coffins lie in the crypt beneath. The sacristy museum displays Isabella's crown and sceptre, Ferdinand's sword and Flemish paintings from Isabella's collection."
+   },
+   "kisiler": [
+    {
+     "ad": "I. Isabel (Kastilya kraliçesi, ö. 1504)",
+     "rol": {
+      "tr": "Burada gömülü; koleksiyonun sahibi",
+      "en": "Buried here; owner of the collection"
+     }
+    },
+    {
+     "ad": "II. Fernando (Aragon kralı, ö. 1516)",
+     "rol": {
+      "tr": "Burada gömülü",
+      "en": "Buried here"
+     }
+    },
+    {
+     "ad": "Juana (\"Deli Juana\") ve Güzel Felipe",
+     "rol": {
+      "tr": "Kızları ve damatları; burada gömülü",
+      "en": "Their daughter and son-in-law; buried here"
+     }
+    },
+    {
+     "ad": "Domenico Fancelli",
+     "rol": {
+      "tr": "Katolik Hükümdarların mezar anıtı",
+      "en": "Tomb of the Catholic Monarchs"
+     }
+    },
+    {
+     "ad": "Bartolomé Ordóñez",
+     "rol": {
+      "tr": "Juana ve Felipe'nin mezar anıtı",
+      "en": "Tomb of Joanna and Philip"
+     }
+    },
+    {
+     "ad": "Bartolomé de Jaén",
+     "rol": {
+      "tr": "Demir parmaklık (reja)",
+      "en": "Iron screen (reja)"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Kastilya ve Aragon taçlarının evlilikle birleşmesinin ve 1492 fethinin anıtı.",
+     "en": "A monument to the union of the crowns of Castile and Aragon by marriage and to the conquest of 1492."
+    },
+    {
+     "tr": "Juana ile Habsburg hanedanından Felipe'nin evliliği, İspanya'yı Habsburglara bağladı; oğulları V. Carlos'tur.",
+     "en": "Joanna's marriage to Philip of Habsburg tied Spain to the Habsburgs; their son was Charles V."
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Katolik Hükümdarların mezar anıtı",
+      "en": "Tomb of the Catholic Monarchs"
+     },
+     "tur": {
+      "tr": "mermer mezar",
+      "en": "marble tomb"
+     },
+     "yapan": "Domenico Fancelli",
+     "yil": "1514–1517 dolayı",
+     "aciklama": {
+      "tr": "Carrara mermerinden, yatan kral ve kraliçe figürleriyle İtalyan Rönesans mezar anıtı.",
+      "en": "An Italian Renaissance tomb of Carrara marble with recumbent figures of the king and queen."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Juana ve Felipe'nin mezar anıtı",
+      "en": "Tomb of Joanna and Philip"
+     },
+     "tur": {
+      "tr": "mermer mezar",
+      "en": "marble tomb"
+     },
+     "yapan": "Bartolomé Ordóñez",
+     "aciklama": {
+      "tr": "Fancelli'nin anıtının yanında, daha yüksek ve daha süslü ikinci mezar anıtı.",
+      "en": "The second tomb beside Fancelli's, taller and more ornate."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Demir parmaklık (reja)",
+      "en": "Iron screen (reja)"
+     },
+     "tur": {
+      "tr": "dövme demir",
+      "en": "wrought iron"
+     },
+     "yapan": "Bartolomé de Jaén",
+     "aciklama": {
+      "tr": "Mezar bölümünü ayıran, kutsal sahneler ve hanedan armalarıyla süslü yaldızlı parmaklık.",
+      "en": "The gilded screen enclosing the tombs, decorated with sacred scenes and royal arms."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Isabel'in Flaman resimleri",
+      "en": "Isabella's Flemish paintings"
+     },
+     "tur": {
+      "tr": "tablo koleksiyonu",
+      "en": "painting collection"
+     },
+     "yapan": "Rogier van der Weyden, Hans Memling, Dieric Bouts ve diğerleri",
+     "aciklama": {
+      "tr": "Kraliçenin kişisel koleksiyonundan kalan resimler; Flaman ustaların yanı sıra Botticelli'ye atfedilen 'Bahçede Dua' da sergilenir (atıf kesin değil).",
+      "en": "Paintings from the queen's personal collection; besides the Flemish masters there is a 'Prayer in the Garden' attributed to Botticelli (attribution not certain)."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Isabel'in tacı ve asası, Fernando'nun kılıcı",
+      "en": "Isabella's crown and sceptre, Ferdinand's sword"
+     },
+     "tur": {
+      "tr": "kraliyet eşyası",
+      "en": "royal regalia"
+     },
+     "aciklama": {
+      "tr": "Kutsal eşyalar odası müzesinde sergilenir.",
+      "en": "Displayed in the sacristy museum."
+     }
+    }
+   ],
+   "baglantilar": [
+    {
+     "ad": "Capilla Real resmî sitesi",
+     "url": "https://capillarealgranada.com/"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Capilla Real de Granada — resmî site (Flaman resimleri)",
+     "url": "https://capillarealgranada.com/en/the-sacristy-museum/flemish-wood-panels/"
+    },
+    {
+     "ad": "Wikipedia: Royal Chapel of Granada",
+     "url": "https://en.wikipedia.org/wiki/Royal_Chapel_of_Granada"
+    }
+   ]
+  },
+  {
+   "id": "albaicin",
+   "adYerel": "Albaicín (Albayzín)",
+   "ad": {
+    "tr": "Albaicín (Beyyazin) mahallesi",
+    "en": "Albaicín quarter"
+   },
+   "tur": "mahalle",
+   "konum": [
+    37.181,
+    -3.593
+   ],
+   "donem": {
+    "tr": "11. yüzyıl Zîrî kenti; Nasrî dönemi; 16. yüzyıl Morisko evleri",
+    "en": "11th-century Zirid town; Nasrid period; 16th-century Morisco houses"
+   },
+   "yaptiran": {
+    "tr": "—",
+    "en": "—"
+   },
+   "ozet": {
+    "tr": "Elhamra'nın karşısındaki tepede, dar sokakları ve bahçeli evleri (carmen) ile Granada'nın eski Müslüman mahallesi. 1994'ten beri UNESCO Dünya Mirası.",
+    "en": "Granada's old Muslim quarter on the hill facing the Alhambra, with narrow lanes and walled garden houses (cármenes). A UNESCO World Heritage Site since 1994."
+   },
+   "anlatim": {
+    "tr": "11. yüzyılda Zîrî hanedanı Granada'yı bu tepede kurdu; kentin ilk kalesi ve sarayı buradaydı. Nasrî döneminde Albaicín kalabalık bir mahalle oldu, pek çok mescidi ve hamamı vardı. 1492'den sonra burada yaşayan Müslümanlar zorla Hristiyanlaştırıldı ve Morisko diye anıldı; 1568'deki isyandan sonra Moriskolar Granada'dan sürüldü. Mahallenin dokusu bugün de Endülüs dönemi sokak düzenini korur. Elhamra'nın 'Dobla de Oro' biletine dahil olan Endülüs anıtları bu kartlarda ayrı ayrı yer alır.",
+    "en": "In the 11th century the Zirid dynasty founded Granada on this hill; the city's first fortress and palace stood here. Under the Nasrids the Albaicín became a crowded quarter with many mosques and baths. After 1492 its Muslims were forcibly converted and became known as Moriscos; after the revolt of 1568 they were expelled from Granada. The quarter still keeps its Andalusi street pattern. The Andalusi monuments included in the Alhambra's 'Dobla de Oro' ticket have their own cards."
+   },
+   "kisiler": [],
+   "iliskiler": [
+    {
+     "tr": "Moriskoların 1568 isyanı ve sürgünü: Órgiva ve Alpujarra kartıyla bağlantılı.",
+     "en": "The Morisco revolt of 1568 and expulsion: linked to the Órgiva and Alpujarra card."
+    }
+   ],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "UNESCO: Alhambra, Generalife and Albayzín, Granada",
+     "url": "https://whc.unesco.org/en/list/314"
+    },
+    {
+     "ad": "Wikipedia: Albaicín",
+     "url": "https://en.wikipedia.org/wiki/Albaic%C3%ADn"
+    }
+   ]
+  },
+  {
+   "id": "banuelo",
+   "adYerel": "El Bañuelo (Baño del Nogal)",
+   "ad": {
+    "tr": "El Bañuelo (Ceviz Ağacı Hamamı)",
+    "en": "El Bañuelo (Walnut Tree Bath)"
+   },
+   "tur": "antik",
+   "konum": [
+    37.17845,
+    -3.59299
+   ],
+   "donem": {
+    "tr": "11. yüzyıl (Zîrî dönemi)",
+    "en": "11th century (Zirid period)"
+   },
+   "yaptiran": {
+    "tr": "Zîrî dönemi Granada'sı",
+    "en": "Zirid-period Granada"
+   },
+   "ozet": {
+    "tr": "Darro ırmağı kıyısında, İspanya'daki en eski ve en iyi korunmuş Endülüs hamamlarından biri. 'Dobla de Oro' biletine dahildir.",
+    "en": "On the bank of the river Darro, one of the oldest and best preserved Andalusi baths in Spain. Included in the 'Dobla de Oro' ticket."
+   },
+   "anlatim": {
+    "tr": "Hamam 11. yüzyılda, Zîrî döneminde yapıldı. Roma hamamı geleneğini sürdüren sıralı odalardan oluşur: soğuk, ılık ve sıcak bölümler. Tavanlardaki yıldız ve sekizgen biçimli ışık delikleri içeriye loş bir ışık verir. Kemerleri taşıyan sütun başlıklarının bir kısmı Roma, Vizigot ve Halifelik dönemlerinden alınmış yeniden kullanılmış parçalardır.",
+    "en": "The bath was built in the 11th century, in the Zirid period. It follows the Roman bath tradition with a sequence of cold, warm and hot rooms. Star-shaped and octagonal skylights in the vaults let in a soft light. Some of the capitals supporting the arches are reused pieces from the Roman, Visigothic and Caliphal periods."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Yıldız biçimli ışık delikleri",
+      "en": "Star-shaped skylights"
+     },
+     "tur": {
+      "tr": "mimari",
+      "en": "architecture"
+     },
+     "aciklama": {
+      "tr": "Tonozlardaki yıldız ve sekizgen açıklıklar hem ışık verir hem de buharın çıkmasını sağlardı.",
+      "en": "Star and octagonal openings in the vaults let in light and let steam escape."
+     }
+    }
+   ],
+   "baglantilar": [
+    {
+     "ad": "Patronato: Endülüs anıtları",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra — Endülüs anıtları ziyareti",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    },
+    {
+     "ad": "Wikipedia (ES): El Bañuelo",
+     "url": "https://es.wikipedia.org/wiki/El_Ba%C3%B1uelo"
+    }
+   ]
+  },
+  {
+   "id": "dar-al-horra",
+   "adYerel": "Palacio de Dar al-Horra",
+   "ad": {
+    "tr": "Dâru'l-Hurre Sarayı (Saygın Hanımın Evi)",
+    "en": "Palace of Dar al-Horra"
+   },
+   "tur": "saray",
+   "konum": [
+    37.18158,
+    -3.59643
+   ],
+   "donem": {
+    "tr": "15. yüzyıl",
+    "en": "15th century"
+   },
+   "yaptiran": {
+    "tr": "Nasrî dönemi",
+    "en": "Nasrid period"
+   },
+   "ozet": {
+    "tr": "Albaicín'in yukarı kesiminde, son Nasrî sultanı Boabdil'in annesi Âişe'nin yaşadığı küçük saray. 'Dobla de Oro' biletine dahildir.",
+    "en": "A small palace in the upper Albaicín where Aisha, mother of the last Nasrid sultan Boabdil, lived. Included in the 'Dobla de Oro' ticket."
+   },
+   "anlatim": {
+    "tr": "Adı Arapça 'Dâru'l-Hurre', yani 'hür ya da saygın kadının evi' demektir. 15. yüzyıldan kalan bu küçük saray, 11. yüzyıl Zîrî sarayının bulunduğu alanda yer alır. Geleneğe göre burada Boabdil'in annesi Âişe el-Hurre yaşadı. Yapı ortada bir havuzlu avlu ve iki ucunda revaklı salonlardan oluşan klasik Nasrî plana sahiptir. Fetihten sonra Santa Isabel la Real manastırının bir parçası oldu.",
+    "en": "Its name means 'house of the free (or honoured) woman' in Arabic. This small 15th-century palace stands on the area of the 11th-century Zirid palace. By tradition it was home to Aisha al-Horra, Boabdil's mother. It follows a classic Nasrid plan: a courtyard with a central pool and porticoed halls at each end. After the conquest it became part of the convent of Santa Isabel la Real."
+   },
+   "kisiler": [
+    {
+     "ad": "Âişe el-Hurre (Aixa)",
+     "rol": {
+      "tr": "Boabdil'in annesi; geleneğe göre burada yaşadı",
+      "en": "Boabdil's mother; by tradition lived here"
+     }
+    }
+   ],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Patronato: Dar al-Horra",
+     "url": "https://www.alhambra-patronato.es/en/discover/andalusian-monuments/palacio-de-dar-al-horra"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra — Palacio de Dar al-Horra",
+     "url": "https://www.alhambra-patronato.es/en/discover/andalusian-monuments/palacio-de-dar-al-horra"
+    }
+   ]
+  },
+  {
+   "id": "horno-de-oro",
+   "adYerel": "Casa Morisca de la calle Horno de Oro",
+   "ad": {
+    "tr": "Horno de Oro Morisko Evi",
+    "en": "Morisco House of Horno de Oro"
+   },
+   "tur": "mahalle",
+   "konum": [
+    37.17956,
+    -3.5897
+   ],
+   "donem": {
+    "tr": "15. yüzyıl sonu – 16. yüzyıl (kesin tarih tartışmalı)",
+    "en": "Late 15th – 16th century (exact date debated)"
+   },
+   "yaptiran": {
+    "tr": "—",
+    "en": "—"
+   },
+   "ozet": {
+    "tr": "Fetihten sonraki dönemde Müslüman kökenli ailelerin (Moriskoların) yaşadığı evlerin tipik bir örneği. 'Dobla de Oro' biletine dahildir.",
+    "en": "A typical example of the houses lived in by families of Muslim origin (Moriscos) after the conquest. Included in the 'Dobla de Oro' ticket."
+   },
+   "anlatim": {
+    "tr": "Ev, havuzlu küçük bir avlunun çevresine dizilmiş iki katlı odalardan oluşur. Nasrî ev geleneğini sürdürür ama ahşap tavanlarda ve süslemede fetih sonrası etkiler de görülür. Bu tür evler, 1492 ile 1568 isyanı arasında Granada'da yaşayan Morisko toplumunun gündelik hayatını anlamak için önemlidir.",
+    "en": "The house is built around a small courtyard with a pool, with rooms on two floors. It continues the Nasrid house tradition, but its wooden ceilings and decoration also show post-conquest influences. Houses like this are important for understanding daily life in Granada's Morisco community between 1492 and the revolt of 1568."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Patronato: Endülüs anıtları",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra — Endülüs anıtları ziyareti",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    }
+   ]
+  },
+  {
+   "id": "casa-chapiz",
+   "adYerel": "Casa del Chapiz",
+   "ad": {
+    "tr": "Chapiz Evi",
+    "en": "Casa del Chapiz"
+   },
+   "tur": "mahalle",
+   "konum": [
+    37.18098,
+    -3.58836
+   ],
+   "donem": {
+    "tr": "15.–16. yüzyıl",
+    "en": "15th–16th century"
+   },
+   "yaptiran": {
+    "tr": "—",
+    "en": "—"
+   },
+   "ozet": {
+    "tr": "Birleştirilmiş iki Morisko evinden oluşan, bahçeli yapı; bugün İspanya Ulusal Araştırma Konseyi'ne (CSIC) bağlı Arap Araştırmaları Okulu'nun merkezidir. 'Dobla de Oro' biletine dahildir.",
+    "en": "Two joined Morisco houses with a garden; today the seat of the School of Arabic Studies of the Spanish National Research Council (CSIC). Included in the 'Dobla de Oro' ticket."
+   },
+   "anlatim": {
+    "tr": "Ev, adını 16. yüzyılda sahibi olan Morisko aileden alır. İki ayrı evin avluları, revakları ve bahçeleri Nasrî ev geleneğini gösterir. 20. yüzyılda restore edildi ve 1932'den beri Arap Araştırmaları Okulu (Escuela de Estudios Árabes) burada çalışır. Bahçesinden Elhamra'ya güzel bir manzara vardır.",
+    "en": "The house is named after the Morisco family who owned it in the 16th century. The courtyards, porticoes and gardens of the two houses show the Nasrid house tradition. It was restored in the 20th century and since 1932 has housed the School of Arabic Studies (Escuela de Estudios Árabes). Its garden has a fine view of the Alhambra."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Patronato: Endülüs anıtları",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra — Endülüs anıtları ziyareti",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    },
+    {
+     "ad": "Wikipedia (ES): Casa del Chapiz",
+     "url": "https://es.wikipedia.org/wiki/Casa_del_Chapiz"
+    }
+   ]
+  },
+  {
+   "id": "casa-zafra",
+   "adYerel": "Casa de Zafra",
+   "ad": {
+    "tr": "Zafra Evi",
+    "en": "Casa de Zafra"
+   },
+   "tur": "mahalle",
+   "konum": [
+    37.17884,
+    -3.59254
+   ],
+   "donem": {
+    "tr": "14. yüzyıl (Nasrî dönemi)",
+    "en": "14th century (Nasrid period)"
+   },
+   "yaptiran": {
+    "tr": "—",
+    "en": "—"
+   },
+   "ozet": {
+    "tr": "Darro kıyısına yakın, iyi korunmuş bir Nasrî konutu; bugün Albaicín Yorumlama Merkezi olarak kullanılır. 'Dobla de Oro' biletine dahildir.",
+    "en": "A well-preserved Nasrid house near the Darro, now used as the Albaicín Interpretation Centre. Included in the 'Dobla de Oro' ticket."
+   },
+   "anlatim": {
+    "tr": "Ev, adını fetihten sonra sahibi olan ve Katolik Hükümdarların sekreteri olarak bilinen Hernando de Zafra'dan alır. Ortasında havuz bulunan avlu, iki karşılıklı revak ve üst kattaki odalarıyla tipik bir Nasrî konutudur. Bugün içinde Albaicín mahallesinin tarihini anlatan bir sergi bulunur; mahalleyi gezmeye başlamadan önce görmek için iyi bir yerdir.",
+    "en": "The house is named after Hernando de Zafra, secretary to the Catholic Monarchs, who owned it after the conquest. With its courtyard and central pool, two facing porticoes and upper rooms, it is a typical Nasrid house. Today it holds an exhibition on the history of the Albaicín, a good place to start before walking the quarter."
+   },
+   "kisiler": [
+    {
+     "ad": "Hernando de Zafra",
+     "rol": {
+      "tr": "Katolik Hükümdarların sekreteri; fetihten sonra evin sahibi",
+      "en": "Secretary to the Catholic Monarchs; owner after the conquest"
+     }
+    }
+   ],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [
+    {
+     "ad": "Patronato: Endülüs anıtları",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra — Endülüs anıtları ziyareti",
+     "url": "https://www.alhambra-patronato.es/en/visita/monumentos-andalusies-visita-general"
+    }
+   ]
+  },
+  {
+   "id": "corral-del-carbon",
+   "adYerel": "Corral del Carbón",
+   "ad": {
+    "tr": "Corral del Carbón (Yeni Han)",
+    "en": "Corral del Carbón"
+   },
+   "tur": "antik",
+   "konum": [
+    37.17491,
+    -3.59788
+   ],
+   "donem": {
+    "tr": "14. yüzyıl",
+    "en": "14th century"
+   },
+   "yaptiran": {
+    "tr": "Nasrî dönemi",
+    "en": "Nasrid period"
+   },
+   "ozet": {
+    "tr": "Kent merkezinde, tüccarların konakladığı ve mallarını sakladığı 14. yüzyıl Nasrî hanı (funduk). Bu türün İspanya'daki en iyi korunmuş örneklerindendir. 'Dobla de Oro' kapsamındadır; girişi ücretsizdir.",
+    "en": "A 14th-century Nasrid inn (funduq) in the city centre where merchants stayed and stored goods; one of the best preserved of its kind in Spain. Part of the 'Dobla de Oro' set; entry is free."
+   },
+   "anlatim": {
+    "tr": "Arapça adı 'el-Funduk el-Cedîde', yani 'Yeni Han'dı. Merkezde çeşmeli bir avlu, çevresinde üç katlı odalar vardır: altta ahırlar ve depolar, üstte tüccarların odaları. Mukarnaslı büyük giriş kapısı Nasrî süslemesinin güzel bir örneğidir. Fetihten sonra 16. yüzyılda tiyatro olarak (corral de comedias) kullanıldı; bugünkü adı ise sonradan burada kömür satıcılarının bulunmasından gelir.",
+    "en": "Its Arabic name was al-Funduq al-Jadida, 'the New Inn'. A courtyard with a fountain is surrounded by rooms on three floors: stables and stores below, merchants' rooms above. The large muqarnas entrance arch is a fine example of Nasrid decoration. After the conquest it was used as a theatre (corral de comedias) in the 16th century; its present name comes from the coal merchants who later used it."
+   },
+   "kisiler": [],
+   "iliskiler": [
+    {
+     "tr": "Nasrî Granada'sının ipek ve baharat ticaretindeki rolünü gösterir.",
+     "en": "Shows the role of Nasrid Granada in the silk and spice trade."
+    }
+   ],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Patronato de la Alhambra — Dobla de Oro tanıtımı",
+     "url": "https://www.alhambra-patronato.es/en/notas-prensa/with-the-launching-of-the-dobla-de-oro-teh-alhambra-looks-towards-the-albaicin-and-granada"
+    },
+    {
+     "ad": "Wikipedia: Corral del Carbón",
+     "url": "https://en.wikipedia.org/wiki/Corral_del_Carb%C3%B3n"
+    }
+   ]
+  },
+  {
+   "id": "san-nicolas",
+   "adYerel": "Mirador de San Nicolás",
+   "ad": {
+    "tr": "San Nicolás Seyir Terası",
+    "en": "San Nicolás Viewpoint"
+   },
+   "tur": "manzara",
+   "konum": [
+    37.18104,
+    -3.59266
+   ],
+   "donem": {
+    "tr": "—",
+    "en": "—"
+   },
+   "yaptiran": {
+    "tr": "—",
+    "en": "—"
+   },
+   "ozet": {
+    "tr": "Albaicín'deki San Nicolás kilisesinin önündeki meydan; Elhamra'nın arkasında Sierra Nevada dağlarıyla birlikte görüldüğü en ünlü seyir noktası. Gün batımı en kalabalık saattir.",
+    "en": "The square in front of San Nicolás church in the Albaicín: the most famous view of the Alhambra with the Sierra Nevada behind it. Sunset is the busiest time."
+   },
+   "anlatim": {
+    "tr": "Terastan Elhamra'nın tamamı, solda Alcazaba, ortada Comares Kulesi ve V. Carlos Sarayı, sağda Generalife görülür. Kışın arka plandaki Sierra Nevada genellikle karlıdır. Meydanın yanında 2003'te açılan Granada Ulu Camii (Mezquita Mayor de Granada) bulunur; bahçesinden de benzer bir manzara görülür.",
+    "en": "From the terrace you can see the whole Alhambra: the Alcazaba on the left, the Comares Tower and the Palace of Charles V in the middle, and the Generalife on the right. In winter the Sierra Nevada behind is usually snow-capped. Next to the square is the Great Mosque of Granada (Mezquita Mayor de Granada), opened in 2003, whose garden offers a similar view."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (ES): Mirador de San Nicolás",
+     "url": "https://es.wikipedia.org/wiki/Mirador_de_San_Nicol%C3%A1s"
+    }
+   ]
+  },
+  {
+   "id": "sacromonte",
+   "adYerel": "Sacromonte",
+   "ad": {
+    "tr": "Sacromonte (Kutsal Dağ)",
+    "en": "Sacromonte"
+   },
+   "tur": "mahalle",
+   "konum": [
+    37.18313,
+    -3.58432
+   ],
+   "donem": {
+    "tr": "Mağara evler 16. yüzyıldan itibaren; Abadía 17. yüzyıl başı",
+    "en": "Cave houses from the 16th century; Abbey early 17th century"
+   },
+   "yaptiran": {
+    "tr": "—",
+    "en": "—"
+   },
+   "ozet": {
+    "tr": "Darro vadisinin yamacında, kayaya oyulmuş mağara evleriyle tanınan mahalle; Granada çingenelerinin (gitanos) yurdu ve zambra flamenkosunun merkezi.",
+    "en": "A hillside quarter above the Darro valley known for cave houses dug into the rock; home of Granada's gitanos and centre of zambra flamenco."
+   },
+   "anlatim": {
+    "tr": "Yamaçtaki mağara evlerde fetihten sonra Moriskoların ve çingenelerin yaşadığı kabul edilir. Mahalle, zambra adı verilen yerel flamenko geleneğiyle ünlüdür; gösteriler mağaraların içinde yapılır. Sacromonte Mağaraları Müzesi (Museo Cuevas del Sacromonte), mağara evlerdeki geleneksel yaşamı anlatır. Tepenin yukarısındaki Sacromonte Manastırı (Abadía), 1595'ten itibaren burada bulunan ve 'Kurşun Kitaplar' (Plomos) denen yazıtlarla ilgili olarak 17. yüzyıl başında kuruldu; bu kitaplar 1682'de Papalık tarafından sahte ilan edildi.",
+    "en": "The cave houses on the slope are thought to have been lived in by Moriscos and gitanos after the conquest. The quarter is famous for the local flamenco tradition called zambra, performed inside the caves. The Museo Cuevas del Sacromonte explains traditional life in the cave houses. The Abbey of Sacromonte higher up was founded in the early 17th century in connection with the 'Lead Books' (Plomos) found here from 1595 onwards; the Papacy declared them forgeries in 1682."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia: Sacromonte",
+     "url": "https://en.wikipedia.org/wiki/Sacromonte"
+    },
+    {
+     "ad": "Wikipedia: Lead Books of Sacromonte",
+     "url": "https://en.wikipedia.org/wiki/Lead_Books_of_Sacromonte"
+    }
+   ]
+  }
+ ]
+}

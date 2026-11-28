@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Endülüs Rehberi</title>
+  <meta name="description" content="Güney İspanya için sesli, çevrimdışı çalışan tarih rehberi.">
+  <meta name="theme-color" content="#a4472b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Endülüs">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="lib/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="ust">
+    <button class="ust-btn" id="btn-menu" aria-label="Şehirler">☰</button>
+    <h1 class="baslik" data-i18n="uygulamaAdi">Endülüs Rehberi</h1>
+    <span class="durum" id="durum" hidden data-i18n="cevrimdisi">Çevrimdışı</span>
+    <button class="ust-btn dil" id="btn-dil" aria-label="Dil">EN</button>
+  </header>
+
+  <div id="harita" role="application" aria-label="Harita"></div>
+
+  <nav class="menu" id="menu" hidden>
+    <h2 data-i18n="rota">Rota</h2>
+    <ol id="sehir-listesi"></ol>
+    <div class="menu-alt">
+      <button class="btn-ikincil" id="btn-konum" data-i18n="konumum">📍 Konumumu göster</button>
+      <p class="kucuk" id="surum"></p>
+    </div>
+  </nav>
+
+  <section class="kart" id="kart" hidden aria-live="polite">
+    <div class="kart-tutamak" id="kart-tutamak"><span></span></div>
+    <button class="kart-kapat" id="kart-kapat" aria-label="Kapat">✕</button>
+    <div class="kart-icerik" id="kart-icerik"></div>
+  </section>
+
+  <div class="oynatici" id="oynatici" hidden>
+    <button id="ses-oynat" aria-label="Oynat / duraklat">⏸</button>
+    <button id="ses-dur" aria-label="Durdur">⏹</button>
+    <div class="oynatici-metin" id="ses-baslik"></div>
+    <label class="hiz"><span data-i18n="hiz">Hız</span>
+      <select id="ses-hiz">
+        <option value="0.8">0.8×</option>
+        <option value="0.9">0.9×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.15">1.15×</option>
+        <option value="1.3">1.3×</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="uyari" id="uyari" hidden>
+    <div class="uyari-metin" id="uyari-metin"></div>
+    <button class="btn-ikincil" id="uyari-kapat">Tamam</button>
+  </div>
+
+  <script src="lib/leaflet/leaflet.js"></script>
+  <script src="js/ses.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

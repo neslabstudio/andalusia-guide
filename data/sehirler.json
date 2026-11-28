@@ -1,0 +1,13 @@
+{
+  "aciklama": "Gezi rotasındaki şehirler (rota sırasıyla). 'dosya' alanı olan şehirlerin yapı kartları hazırdır.",
+  "sehirler": [
+    { "id": "malaga",  "ad": { "tr": "Málaga",  "en": "Málaga"  }, "konum": [36.7213, -4.4214], "dosya": "data/yerler/malaga.json" },
+    { "id": "granada", "ad": { "tr": "Granada (Gırnata)", "en": "Granada" }, "konum": [37.1773, -3.5986], "dosya": "data/yerler/granada.json" },
+    { "id": "orgiva",  "ad": { "tr": "Órgiva",  "en": "Órgiva"  }, "konum": [36.8987, -3.4233] },
+    { "id": "ronda",   "ad": { "tr": "Ronda",   "en": "Ronda"   }, "konum": [36.7423, -5.1671] },
+    { "id": "setenil", "ad": { "tr": "Setenil de las Bodegas", "en": "Setenil de las Bodegas" }, "konum": [36.8625, -5.1803], "rotaDisi": true },
+    { "id": "tarifa",  "ad": { "tr": "Tarifa",  "en": "Tarifa"  }, "konum": [36.0143, -5.6044] },
+    { "id": "cadiz",   "ad": { "tr": "Cádiz (Gadir)", "en": "Cádiz" }, "konum": [36.5297, -6.2924] },
+    { "id": "sevilla", "ad": { "tr": "Sevilla (İşbiliye)", "en": "Seville" }, "konum": [37.3891, -5.9845] }
+  ]
+}

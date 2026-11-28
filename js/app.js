@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.1.1';
+  const SURUM = '0.1.2';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -93,7 +93,7 @@
       .setView([36.85, -4.8], 8);
     L.control.zoom({ position: 'topright' }).addTo(harita);
     Altlik.katman()
-      .then(k => k.addTo(harita))
+      .then(k => { k.addTo(harita); harita.attributionControl.addAttribution(Altlik.ATIF); })
       .catch(e => { console.warn('Altlık harita:', e); uyariGoster(T('haritaYok')); });
 
     // Rota çizgisi (gezi sırasıyla; rota dışı duraklar kesikli bağlanır)
@@ -167,8 +167,16 @@
     const d = veri.sehirDetay[sehirId];
     const y = d && yerId ? d.yerler.find(x => x.id === yerId) : null;
     aktif = { sehirId, yerId: y ? y.id : null };
-    if (y) { harita.flyTo(y.konum, Math.max(harita.getZoom(), 16), { duration: .6 }); yerKartiCiz(s, d, y); }
-    else { harita.flyTo(s.konum, d ? 14 : 12, { duration: .8 }); sehirKartiCiz(s, d); }
+    // Kart açıkken hedefi, kartın üstünde kalan görünür alanın ortasına getir
+    if (y) { yerKartiCiz(s, d, y); ortala(y.konum, Math.max(harita.getZoom(), 16)); }
+    else { sehirKartiCiz(s, d); ortala(s.konum, d ? 14 : 12); }
+  }
+  function ortala(ll, z) {
+    const kart = $("#kart");
+    const genis = window.innerWidth >= 760;
+    const ortu = (!kart.hidden && !genis) ? kart.getBoundingClientRect().height : 0;
+    const p = harita.project(ll, z).add([genis && !kart.hidden ? 220 : 0, ortu / 2]);
+    harita.flyTo(harita.unproject(p, z), z, { duration: .7 });
   }
   window.addEventListener('hashchange', adresiUygula);
 

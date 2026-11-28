@@ -141,5 +141,5 @@
     return { toplam: liste.length, hata };
   }
 
-  window.Altlik = { katman, bolgeKaydet, ONBELLEK };
+  window.Altlik = { katman, bolgeKaydet, ONBELLEK, ATIF };
 })();

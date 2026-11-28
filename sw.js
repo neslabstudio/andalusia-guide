@@ -1,6 +1,6 @@
 /* Service worker: uygulamayı ve verileri çevrimdışı kullanılabilir kılar.
    Yeni sürüm yayınlarken SURUM değerini artırın. */
-const SURUM = 'v0.1.1';
+const SURUM = 'v0.1.2';
 const UYGULAMA = 'uygulama-' + SURUM;
 const HARITA = 'harita-v1'; // js/harita-altlik.js ile aynı ad
 

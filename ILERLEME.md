@@ -1,6 +1,6 @@
 # İlerleme kaydı
 
-## Aşama 1 — İlk sürüm (devam ediyor)
+## Aşama 1 — İlk sürüm (yayında: https://neslabstudio.github.io/andalusia-guide/)
 
 ### Bitenler
 - [x] Klasör yapısı: `css/`, `js/`, `data/yerler/`, `data/sinirlar/`, `lib/`, `icons/`
@@ -15,13 +15,13 @@
 - [x] `js/app.js` — harita, işaretler, rota çizgisi, kartlar, dil düğmesi, Türkçe ses uyarısı
 - [x] `sw.js` + `manifest.webmanifest` + simgeler — çevrimdışı çalışma, Ana Ekrana Ekle
 - [x] "Bu şehrin haritasını çevrimdışı kaydet" düğmesi
-- [~] Bilgisayarda deneme — JS yazım kontrolü geçti; tarayıcıda deneme yapılamadı (yerel sunucu izni verilmedi). Telefonda GitHub Pages üzerinden denenecek.
-- [~] Git: ilk kayıt yapıldı (gizli GitHub e-postasıyla). `CLAUDE.md` şimdilik .gitignore içinde. Bekleyen: `gh auth login`, yükleme, Pages.
+- [x] Deneme: yayındaki site Chrome ile denendi — harita, kartlar, çevrimdışı kayıt (Granada: 171 parça) ve internetsiz açılış çalışıyor. iPhone Safari ve Türkçe ses telefonda denenecek.
+- [x] GitHub: depo `neslabstudio/andalusia-guide`, GitHub Pages açık (main dalı, kök klasör). Kayıtlar gizli GitHub e-postasıyla. `CLAUDE.md` şimdilik .gitignore içinde.
 
 ## Kararlar
 - **Harita kütüphanesi:** Leaflet (basit, hafif, telefonda iyi çalışıyor).
-- **Altlık harita:** CARTO "Positron" (light_all). Sunucusu CORS'a izin veriyor (kontrol edildi), bu yüzden harita parçaları önbelleğe alınabiliyor. Atıf: © OpenStreetMap katkıcıları © CARTO.
-- **Çevrimdışı harita:** Toplu indirme yok. Bakılan parçalar kendiliğinden saklanıyor; ayrıca şehir başına, merkez çevresinde sınırlı bir indirme düğmesi.
+- **Altlık harita:** OpenFreeMap "Positron" (vektör, anahtar gerektirmez) + MapLibre GL 4.7.1 + maplibre-gl-leaflet 0.1.4. CARTO denendi ama artık API anahtarı istiyor ("API KEY REQUIRED" resmi dönüyor), bırakıldı. Atıf: OpenFreeMap © OpenMapTiles © OpenStreetMap.
+- **Çevrimdışı harita:** Harita verisi `harita-v1` önbelleğinde. Bakılan bölgeler kendiliğinden saklanıyor; şehir kartındaki düğme şehri (yakınlık 11–14) ve tüm rotayı (5–10) indiriyor. Vektör parçalar 14. yakınlıkta bitiyor, daha yakını aynı veriden çiziliyor.
 - **Koordinatlar:** OpenStreetMap Nominatim'den alındı (Elhamra Alcazaba'sı elle, yaklaşık).
 - **Kaynak düzeltmesi:** Capilla Real'deki demir parmaklık Bartolomé de Jaén'in, Juana–Felipe mezarı Bartolomé Ordóñez'in eseridir.
 - **Kesin olmayan bilgiler** metin içinde "kesin değil / tartışmalı" diye işaretlendi (Málaga Katedrali kulesi anlatısı, Generalife adının kökeni, Botticelli atfı, Abencerrajlar efsanesi).
@@ -31,3 +31,7 @@
 - Elhamra oda kartlarını ayrıntılandır (yazıtların metinleri, Patronato kaynaklarıyla).
 - Zaman çubuğunun ilk sürümü.
 - `eski-oturum/` gelince metinleri karşılaştır ve aktar.
+
+## Yayın notları
+- Yeni sürüm yayınlarken `sw.js` içindeki `SURUM` değerini ve `js/app.js` içindeki `SURUM` değerini artır; yoksa telefonlar eski dosyaları göstermeye devam eder.
+- Mac'te `git` ve `python3` için: `DEVELOPER_DIR=/Library/Developer/CommandLineTools`. GitHub aracı: `~/.local/bin/gh` (giriş yapıldı).

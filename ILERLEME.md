@@ -16,7 +16,7 @@
 - [x] `sw.js` + `manifest.webmanifest` + simgeler — çevrimdışı çalışma, Ana Ekrana Ekle
 - [x] "Bu şehrin haritasını çevrimdışı kaydet" düğmesi
 - [~] Bilgisayarda deneme — JS yazım kontrolü geçti; tarayıcıda deneme yapılamadı (yerel sunucu izni verilmedi). Telefonda GitHub Pages üzerinden denenecek.
-- [~] Git deposu kuruldu (`main` dalı, dosyalar eklendi, henüz kayıt yok). Bekleyen: GitHub gizli e-posta adresi, `gh auth login`, depo oluşturma, yükleme, Pages.
+- [~] Git: ilk kayıt yapıldı (gizli GitHub e-postasıyla). `CLAUDE.md` şimdilik .gitignore içinde. Bekleyen: `gh auth login`, yükleme, Pages.
 
 ## Kararlar
 - **Harita kütüphanesi:** Leaflet (basit, hafif, telefonda iyi çalışıyor).

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.1.0';
+  const SURUM = '0.1.1';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -22,6 +22,7 @@
       trSesYok: 'Bu cihazda Türkçe ses bulunamadı. iPhone\'da şuradan indirebilirsiniz: Ayarlar › Erişilebilirlik › Seslendirilen İçerik › Sesler › Türkçe. İndirdikten sonra uygulamayı kapatıp yeniden açın.',
       enSesYok: 'Bu cihazda İngilizce ses bulunamadı.',
       konumHata: 'Konum alınamadı.',
+      haritaYok: 'Altlık harita yüklenemedi. İnternet yoksa ve bu bölge daha önce kaydedilmediyse yalnızca işaretler görünür.',
       tamam: 'Tamam',
       tur: { katedral: 'Katedral / kilise', saray: 'Saray', kale: 'Kale', kopru: 'Köprü', muze: 'Müze', antik: 'Antik / tarihî yapı', mahalle: 'Mahalle / ev', manzara: 'Seyir noktası' }
     },
@@ -41,6 +42,7 @@
       trSesYok: 'No Turkish voice found on this device. On iPhone: Settings › Accessibility › Spoken Content › Voices › Turkish.',
       enSesYok: 'No English voice found on this device.',
       konumHata: 'Could not get your location.',
+      haritaYok: 'The base map could not load. Offline, only markers are shown unless this area was saved before.',
       tamam: 'OK',
       tur: { katedral: 'Cathedral / church', saray: 'Palace', kale: 'Fortress', kopru: 'Bridge', muze: 'Museum', antik: 'Ancient / historic site', mahalle: 'Quarter / house', manzara: 'Viewpoint' }
     }
@@ -86,16 +88,13 @@
   }
 
   // ---------- Harita ----------
-  const KARO_URL = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
-
   function haritaKur() {
-    harita = L.map('harita', { zoomControl: false, attributionControl: true })
+    harita = L.map('harita', { zoomControl: false, attributionControl: true, minZoom: 5, maxZoom: 19 })
       .setView([36.85, -4.8], 8);
     L.control.zoom({ position: 'topright' }).addTo(harita);
-    L.tileLayer(KARO_URL, {
-      subdomains: 'abcd', maxZoom: 19, crossOrigin: true,
-      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>'
-    }).addTo(harita);
+    Altlik.katman()
+      .then(k => k.addTo(harita))
+      .catch(e => { console.warn('Altlık harita:', e); uyariGoster(T('haritaYok')); });
 
     // Rota çizgisi (gezi sırasıyla; rota dışı duraklar kesikli bağlanır)
     const ana = veri.sehirler.filter(s => !s.rotaDisi).map(s => s.konum);
@@ -309,50 +308,26 @@
   });
 
   // ---------- Çevrimdışı harita kaydı ----------
-  function karoNo(lat, lng, z) {
-    const n = 2 ** z;
-    const x = Math.floor((lng + 180) / 360 * n);
-    const r = lat * Math.PI / 180;
-    const y = Math.floor((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n);
-    return [x, y];
-  }
   async function sehirHaritasiniKaydet(s, d) {
     const durumEl = $('#kaydet-durum');
+    const btn = $('#btn-kaydet'); if (btn) btn.disabled = true;
     durumEl.textContent = T('kaydediliyor');
-    // Şehir merkezi ve yapıları kapsayan kutu, biraz genişletilmiş
+    // Şehir merkezi ve yapıları kapsayan kutu: [güney, batı, kuzey, doğu]
     const noktalar = [s.konum, ...(d ? d.yerler.map(y => y.konum) : [])];
-    let gK = Math.min(...noktalar.map(p => p[0])) - 0.012, kK = Math.max(...noktalar.map(p => p[0])) + 0.012;
-    let bK = Math.min(...noktalar.map(p => p[1])) - 0.015, dK = Math.max(...noktalar.map(p => p[1])) + 0.015;
-    const r = (window.devicePixelRatio || 1) > 1 ? '@2x' : '';
-    const urller = [];
-    for (let z = 10; z <= 17; z++) {
-      // düşük yakınlıkta daha geniş alan
-      const pay = z <= 12 ? 0.15 : 0;
-      const [x1, y1] = karoNo(kK + pay, bK - pay, z);
-      const [x2, y2] = karoNo(gK - pay, dK + pay, z);
-      for (let x = x1; x <= x2; x++) for (let y = y1; y <= y2; y++) {
-        urller.push(`https://a.basemaps.cartocdn.com/light_all/${z}/${x}/${y}${r}.png`);
-      }
+    const kutu = [Math.min(...noktalar.map(p => p[0])), Math.min(...noktalar.map(p => p[1])),
+                  Math.max(...noktalar.map(p => p[0])), Math.max(...noktalar.map(p => p[1]))];
+    const tum = veri.sehirler.map(x => x.konum);
+    const rotaKutusu = [Math.min(...tum.map(p => p[0])), Math.min(...tum.map(p => p[1])),
+                        Math.max(...tum.map(p => p[0])), Math.max(...tum.map(p => p[1]))];
+    try {
+      const r = await Altlik.bolgeKaydet(kutu, rotaKutusu, (n, top) => {
+        durumEl.textContent = `${T('kaydediliyor')} ${n}/${top}`;
+      });
+      durumEl.textContent = r.hata > r.toplam / 2 ? T('kaydetHata') : T('kaydedildi').replace('{n}', r.toplam - r.hata);
+    } catch (e) {
+      console.warn(e); durumEl.textContent = T('kaydetHata');
     }
-    if (urller.length > 1500) urller.length = 1500; // güvenlik sınırı
-    let tamam = 0, hata = 0;
-    const cache = await caches.open('karolar-v1');
-    const kuyruk = urller.slice();
-    async function isci() {
-      while (kuyruk.length) {
-        const u = kuyruk.shift();
-        try {
-          if (!(await cache.match(u))) {
-            const yanit = await fetch(u, { mode: 'cors' });
-            if (yanit.ok) await cache.put(u, yanit); else hata++;
-          }
-          tamam++;
-        } catch (e) { hata++; }
-        if ((tamam + hata) % 20 === 0) durumEl.textContent = `${T('kaydediliyor')} ${tamam + hata}/${urller.length}`;
-      }
-    }
-    await Promise.all([isci(), isci(), isci(), isci()]);
-    durumEl.textContent = hata > urller.length / 2 ? T('kaydetHata') : T('kaydedildi').replace('{n}', tamam);
+    if (btn) btn.disabled = false;
   }
 
   // ---------- Konum ----------

@@ -26,7 +26,11 @@
 - Kesin olmayan sayılar yazılmadı: Elçiler Salonu tavanındaki parça sayısı (8.017, tek kaynak) ve İki Kızkardeş kubbesindeki hücre sayısı "binlerce" diye geçiyor. Abencerrajlar efsanesi "efsane" olarak işaretli. Hamam ve Kraliçenin Köşkü "çoğu zaman kapalı" notuyla.
 
 ### Kalanlar
-- [ ] Zaman çubuğu verisi: `data/donemler.json`, `data/olaylar.json`, `data/sinirlar/<yil>.geojson`
+- [x] **Zaman çubuğu verisi:**
+  - `data/sinirlar/<yil>.geojson` — 12 yıl (700, 800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492, 1500, 1600), aourednik/historical-basemaps'ten (GPL-3.0) İberya + Kuzey Afrika için kesildi; her biri ~10 KB. Kaynak ve lisans: `data/sinirlar/KAYNAK.md`.
+  - `data/donemler.json` — 29 güç, renkleri, kısa özetleri ve kaynakları.
+  - `data/olaylar.json` — 33 olay (MÖ 1104 Gadir'den 1812 Cádiz Anayasası'na), her birinde kaynak; tartışmalı tarihler ve yaklaşık konumlar işaretli.
+  - **Karar:** Hazır veri kaba ama kaynaklı; ilk sürümde o kullanılıyor ve "yaklaşık sınır" diye gösteriliyor. Tavaif (1031–1090) sınırları kaynakta yok; elle çizilmedi (sonraki sürüm için aday). Aradaki boşlukları olaylar katmanı dolduruyor.
 - [ ] Zaman çubuğu ekranı
 - [ ] Yapı kartından "zaman çubuğunda göster"
 

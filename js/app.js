@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.3.0';
+  const SURUM = '0.3.1';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -135,7 +135,13 @@
     });
   }
 
+  let isaretlerGizli = false;
+  function isaretleriGizle(gizle) {
+    isaretlerGizli = gizle;
+    if (gizle) { harita.removeLayer(sehirKatmani); harita.removeLayer(yerKatmani); } else yakinlikGuncelle();
+  }
   function yakinlikGuncelle() {
+    if (isaretlerGizli) return;
     const z = harita.getZoom();
     if (z >= 13) { if (!harita.hasLayer(yerKatmani)) harita.addLayer(yerKatmani); if (harita.hasLayer(sehirKatmani)) harita.removeLayer(sehirKatmani); }
     else { if (harita.hasLayer(yerKatmani)) harita.removeLayer(yerKatmani); if (!harita.hasLayer(sehirKatmani)) harita.addLayer(sehirKatmani); }
@@ -178,7 +184,7 @@
     }
     else { aktifKart = sehirId; sehirKartiCiz(s, d); ortala(s.konum, d ? 14 : 12); }
   }
-  function ortala(ll, z) {
+  function ortala(ll, z = harita.getZoom()) {
     const kart = $("#kart");
     const genis = window.innerWidth >= 760;
     const ortu = (!kart.hidden && !genis) ? kart.getBoundingClientRect().height : 0;
@@ -411,7 +417,7 @@
     haritaKur(); menuCiz();
     window.Rehber = {
       get harita() { return harita; }, get dil() { return dil; }, T, tx, kacis, guvenliUrl,
-      dinleBtn, yeniKart() { dinlenecek = {}; }, ozelKart, kartKapat: () => kartKapat()
+      dinleBtn, yeniKart() { dinlenecek = {}; }, ozelKart, kartKapat: () => kartKapat(), ortala, isaretleriGizle
     };
     $('#btn-zaman').addEventListener('click', () => { if (Zaman.acik) Zaman.kapat(); else Zaman.ac(); });
     if (location.hash) adresiUygula();

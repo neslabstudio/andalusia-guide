@@ -162,7 +162,7 @@
     if (o.kaynak) h += `<h3>${R.kacis(M('kaynak'))}</h3><ol class="kaynaklar"><li><a href="${R.guvenliUrl(o.kaynak)}" target="_blank" rel="noopener">${R.kacis(decodeURIComponent(o.kaynak.replace(/^https?:\/\//, '')))}</a></li></ol>`;
     R.ozelKart(h);
     document.querySelectorAll('#kart-icerik [data-donem]').forEach(b => b.addEventListener('click', () => donemKarti(b.dataset.donem)));
-    R.harita.panTo(o.konum, { animate: true });
+    R.ortala(o.konum, Math.max(R.harita.getZoom(), 6));
   }
 
   function donemKarti(id, kaynakAdi) {
@@ -187,6 +187,7 @@
     vurgulu = secenek.olaylar || [];
     acik = true;
     document.body.classList.add('zaman-acik');
+    R.isaretleriGizle(true);
     $('#zaman-panel').hidden = false;
     R.kartKapat();
     R.harita.flyToBounds([[34.6, -9.8], [43.9, 3.4]], { duration: .8, paddingBottomRight: [0, 200] });
@@ -197,6 +198,7 @@
   function kapat() {
     acik = false; vurgulu = [];
     document.body.classList.remove('zaman-acik');
+    R.isaretleriGizle(false);
     $('#zaman-panel').hidden = true;
     if (sinirKatmani) { R.harita.removeLayer(sinirKatmani); sinirKatmani = null; }
     if (olayKatmani) { R.harita.removeLayer(olayKatmani); olayKatmani = null; }

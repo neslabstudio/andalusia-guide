@@ -18,7 +18,7 @@
 - [x] Deneme: yayındaki site Chrome ile denendi — harita, kartlar, çevrimdışı kayıt (Granada: 171 parça) ve internetsiz açılış çalışıyor. iPhone Safari ve Türkçe ses telefonda denenecek.
 - [x] GitHub: depo `neslabstudio/andalusia-guide`, GitHub Pages açık (main dalı, kök klasör). Kayıtlar gizli GitHub e-postasıyla. `CLAUDE.md` şimdilik .gitignore içinde.
 
-## Aşama 2 — Elhamra ayrıntıları ve zaman çubuğu (devam ediyor)
+## Aşama 2 — Elhamra ayrıntıları ve zaman çubuğu (yayında, v0.3.1)
 
 ### Bitenler
 - [x] **Nasrî Sarayları oda kartları (v0.2.0):** 16 oda, ziyaret sırasıyla ve 4 bölümde (Mexuar / Comares / Aslanlar / Hristiyan dönemi eklemeleri). Odalara bağlı 9 eser (Comares Cephesi, Yedi gök tavanı, Aslanlar Çeşmesi, Krallar Salonu deri resimleri, İki Kızkardeş kubbesi ve İbn Zemrek şiiri vb.). Eserlerde ayrı kaynak bağlantısı.
@@ -29,10 +29,17 @@
 - [x] **Zaman çubuğu verisi:**
   - `data/sinirlar/<yil>.geojson` — 12 yıl (700, 800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492, 1500, 1600), aourednik/historical-basemaps'ten (GPL-3.0) İberya + Kuzey Afrika için kesildi; her biri ~10 KB. Kaynak ve lisans: `data/sinirlar/KAYNAK.md`.
   - `data/donemler.json` — 29 güç, renkleri, kısa özetleri ve kaynakları.
-  - `data/olaylar.json` — 33 olay (MÖ 1104 Gadir'den 1812 Cádiz Anayasası'na), her birinde kaynak; tartışmalı tarihler ve yaklaşık konumlar işaretli.
+  - `data/olaylar.json` — 34 olay (MÖ 1104 Gadir'den 1812 Cádiz Anayasası'na), her birinde kaynak; tartışmalı tarihler ve yaklaşık konumlar işaretli.
   - **Karar:** Hazır veri kaba ama kaynaklı; ilk sürümde o kullanılıyor ve "yaklaşık sınır" diye gösteriliyor. Tavaif (1031–1090) sınırları kaynakta yok; elle çizilmedi (sonraki sürüm için aday). Aradaki boşlukları olaylar katmanı dolduruyor.
-- [ ] Zaman çubuğu ekranı
-- [ ] Yapı kartından "zaman çubuğunda göster"
+- [x] **Zaman çubuğu ekranı (`js/zaman.js`):** üst çubukta ⏳ düğmesi; MÖ 1100–1812 kaydırıcı (alanın çoğu 700–1650'ye ayrılmış); seçilen yıla en yakın önceki sınır haritası "yaklaşık sınır" etiketiyle; ◀ ▶ ile olaydan olaya atlama; ±25 yıl içindeki olaylar haritada; krallık etiketleri ve krallık / olay kartları (sesli dinleme ve kaynakla). Zaman modunda şehir işaretleri gizleniyor.
+- [x] **Yapı kartından "⏳ Zaman çubuğunda göster":** 7 Granada ve 3 Málaga yapısında (`zaman` alanı: yıl + ilgili olaylar). Kesin yapım yılı bilinmeyen yapılara (Corral del Carbón, Dar al-Horra) konmadı.
+- [x] Chrome'da denendi: 1469/1504 yıllarında sınırlar, olaylar, olay kartı ve yapı kartından geçiş çalışıyor.
+
+### Sonraki adaylar
+- Tavaif krallıkları (1031–1090) ve 1212 / 1248 gibi ara yıllar için kaynaklara dayalı elle çizilmiş yaklaşık sınırlar.
+- Altlık haritadaki bugünkü ülke adları ("Spain", "Morocco") zaman modunda kafa karıştırabilir; etiketleri sadeleştirmek.
+- Boğaz çevresinde üst üste binen olay işaretlerini gruplamak.
+- Aşama 3: Nasrî Sarayları 3D (şematik model).
 
 ## Kararlar
 - **Harita kütüphanesi:** Leaflet (basit, hafif, telefonda iyi çalışıyor).

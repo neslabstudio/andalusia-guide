@@ -1,6 +1,6 @@
 /* Service worker: uygulamayı ve verileri çevrimdışı kullanılabilir kılar.
    Yeni sürüm yayınlarken SURUM değerini artırın. */
-const SURUM = 'v0.2.0';
+const SURUM = 'v0.3.0';
 const UYGULAMA = 'uygulama-' + SURUM;
 const HARITA = 'harita-v1'; // js/harita-altlik.js ile aynı ad
 
@@ -11,6 +11,7 @@ const DOSYALAR = [
   'js/app.js',
   'js/ses.js',
   'js/harita-altlik.js',
+  'js/zaman.js',
   'lib/leaflet/leaflet.js',
   'lib/leaflet/leaflet.css',
   'lib/leaflet/images/layers.png',
@@ -27,7 +28,21 @@ const DOSYALAR = [
   'icons/icon-512.png',
   'data/sehirler.json',
   'data/yerler/malaga.json',
-  'data/yerler/granada.json'
+  'data/yerler/granada.json',
+  'data/donemler.json',
+  'data/olaylar.json',
+  'data/sinirlar/700.geojson',
+  'data/sinirlar/800.geojson',
+  'data/sinirlar/900.geojson',
+  'data/sinirlar/1000.geojson',
+  'data/sinirlar/1100.geojson',
+  'data/sinirlar/1200.geojson',
+  'data/sinirlar/1279.geojson',
+  'data/sinirlar/1300.geojson',
+  'data/sinirlar/1400.geojson',
+  'data/sinirlar/1492.geojson',
+  'data/sinirlar/1500.geojson',
+  'data/sinirlar/1600.geojson'
 ];
 
 self.addEventListener('install', e => {

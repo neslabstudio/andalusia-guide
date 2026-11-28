@@ -187,3 +187,45 @@ h4.bolum { margin: 20px 0 4px; font-size: 14px; color: var(--yesil); }
 .oda.vurgulu { background: var(--vurgu-acik); }
 .eser.ic { margin: 8px 0 4px 14px; padding: 8px 0 8px 12px; border-bottom: 0; border-left: 3px solid var(--vurgu-acik); }
 .eser.ic h4 { font-size: 15px; color: var(--vurgu); }
+
+/* Zaman çubuğu */
+.zaman-panel {
+  position: fixed; z-index: 1040; left: 0; right: 0; bottom: 0;
+  background: var(--yuzey); border-radius: 16px 16px 0 0; box-shadow: var(--golge);
+  padding: 10px 14px calc(12px + var(--guvenli-alt));
+}
+.zaman-ust { display: flex; align-items: center; gap: 8px; }
+.zaman-yil { flex: 1; text-align: center; font-size: 30px; font-weight: 750; color: var(--vurgu); font-variant-numeric: tabular-nums; }
+.zaman-ok, .zaman-kapat {
+  width: 44px; height: 40px; border-radius: 10px; border: 1px solid var(--cizgi); background: var(--zemin); font-size: 16px;
+}
+.zaman-kapat { border: 0; background: transparent; color: var(--soluk); width: 36px; }
+.zaman-kaydirici { width: 100%; margin: 8px 0 0; accent-color: var(--vurgu); height: 28px; }
+.zaman-olcek { position: relative; height: 16px; font-size: 10px; color: var(--soluk); margin: 0 8px; }
+.zaman-olcek span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.zaman-bilgi { margin-top: 6px; font-size: 12px; }
+.z-etiket { background: #fff3cd; color: #7a5a00; border-radius: 99px; padding: 2px 8px; font-size: 11px; font-weight: 700; }
+.zaman-olay { margin-top: 6px; }
+.z-olay-btn {
+  width: 100%; text-align: left; border: 1px solid var(--cizgi); background: var(--zemin); border-radius: 10px;
+  padding: 8px 10px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.zaman-lejant, .z-lejant-kart { display: flex; gap: 6px; margin-top: 8px; overflow-x: auto; padding-bottom: 2px; -webkit-overflow-scrolling: touch; }
+.z-lejant-kart { flex-wrap: wrap; }
+.z-donem {
+  flex: none; display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--cizgi); background: var(--yuzey);
+  border-radius: 99px; padding: 4px 10px 4px 6px; font-size: 12px; white-space: nowrap;
+}
+.z-donem i, .renk-nokta { width: 12px; height: 12px; border-radius: 50%; display: inline-block; flex: none; }
+.renk-nokta { width: 16px; height: 16px; margin-right: 8px; vertical-align: -1px; }
+.z-isaret {
+  background: var(--yuzey); border: 2px solid #5d4037; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 14px; box-shadow: 0 2px 6px rgba(0,0,0,.3);
+}
+.z-isaret.tam { border-color: var(--vurgu); border-width: 3px; font-size: 18px; }
+body.zaman-acik #btn-zaman { background: var(--vurgu-acik); }
+body.zaman-acik .leaflet-bottom { bottom: 200px; }
+@media (min-width: 760px) {
+  .zaman-panel { left: 12px; right: auto; bottom: 12px; width: 460px; border-radius: 16px; }
+  body.zaman-acik .leaflet-bottom { bottom: 0; }
+}

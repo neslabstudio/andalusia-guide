@@ -583,6 +583,15 @@
    "ziyaretNotu": {
     "tr": "Odalar, ziyaretçilerin genellikle izlediği yol sırasıyla dizilmiştir. Bazı bölümler (hamam, Kraliçenin Köşkü) çoğu zaman kapalıdır; güncel durumu Patronato'nun sitesinden kontrol edin.",
     "en": "Rooms are listed in the order visitors usually follow. Some parts (the baths, the Queen's Dressing Room) are often closed; check the Patronato website for current status."
+   },
+   "zaman": {
+    "yil": 1370,
+    "olaylar": [
+     "nasri-kurulus",
+     "jaen",
+     "algeciras-1344",
+     "granada-1492"
+    ]
    }
   },
   {
@@ -644,7 +653,14 @@
      "ad": "Wikipedia: Alhambra",
      "url": "https://en.wikipedia.org/wiki/Alhambra"
     }
-   ]
+   ],
+   "zaman": {
+    "yil": 1238,
+    "olaylar": [
+     "nasri-kurulus",
+     "granada-1492"
+    ]
+   }
   },
   {
    "id": "carlos-v-sarayi",
@@ -728,7 +744,14 @@
      "ad": "Patronato de la Alhambra y Generalife — resmî site",
      "url": "https://www.alhambra-patronato.es/"
     }
-   ]
+   ],
+   "zaman": {
+    "yil": 1527,
+    "olaylar": [
+     "granada-1492",
+     "alpujarra"
+    ]
+   }
   },
   {
    "id": "generalife",
@@ -784,7 +807,13 @@
      "ad": "UNESCO: Alhambra, Generalife and Albayzín, Granada",
      "url": "https://whc.unesco.org/en/list/314"
     }
-   ]
+   ],
+   "zaman": {
+    "yil": 1319,
+    "olaylar": [
+     "nasri-kurulus"
+    ]
+   }
   },
   {
    "id": "katedral",
@@ -854,7 +883,13 @@
      "ad": "Catedral de Granada — resmî site",
      "url": "https://catedraldegranada.com/"
     }
-   ]
+   ],
+   "zaman": {
+    "yil": 1523,
+    "olaylar": [
+     "granada-1492"
+    ]
+   }
   },
   {
    "id": "capilla-real",
@@ -1030,7 +1065,14 @@
      "ad": "Wikipedia: Royal Chapel of Granada",
      "url": "https://en.wikipedia.org/wiki/Royal_Chapel_of_Granada"
     }
-   ]
+   ],
+   "zaman": {
+    "yil": 1504,
+    "olaylar": [
+     "evlilik-1469",
+     "granada-1492"
+    ]
+   }
   },
   {
    "id": "albaicin",
@@ -1078,7 +1120,16 @@
      "ad": "Wikipedia: Albaicín",
      "url": "https://en.wikipedia.org/wiki/Albaic%C3%ADn"
     }
-   ]
+   ],
+   "zaman": {
+    "yil": 1031,
+    "olaylar": [
+     "tavaif",
+     "granada-1492",
+     "alpujarra",
+     "surgun-1609"
+    ]
+   }
   },
   {
    "id": "banuelo",

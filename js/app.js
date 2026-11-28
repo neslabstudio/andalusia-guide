@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.2.0';
+  const SURUM = '0.3.0';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -23,7 +23,7 @@
       enSesYok: 'Bu cihazda İngilizce ses bulunamadı.',
       konumHata: 'Konum alınamadı.',
       haritaYok: 'Altlık harita yüklenemedi. İnternet yoksa ve bu bölge daha önce kaydedilmediyse yalnızca işaretler görünür.',
-      tamam: 'Tamam',
+      tamam: 'Tamam', zamandaGoster: '⏳ Zaman çubuğunda göster',
       sesliGezi: 'sesli gezi', sesliGeziBtn: '🎧 Bütün odaları sırayla dinle', kaynak: 'Kaynak',
       tur: { katedral: 'Katedral / kilise', saray: 'Saray', kale: 'Kale', kopru: 'Köprü', muze: 'Müze', antik: 'Antik / tarihî yapı', mahalle: 'Mahalle / ev', manzara: 'Seyir noktası' }
     },
@@ -44,7 +44,7 @@
       enSesYok: 'No English voice found on this device.',
       konumHata: 'Could not get your location.',
       haritaYok: 'The base map could not load. Offline, only markers are shown unless this area was saved before.',
-      tamam: 'OK',
+      tamam: 'OK', zamandaGoster: '⏳ Show on the timeline',
       sesliGezi: 'audio tour', sesliGeziBtn: '🎧 Listen to all rooms in order', kaynak: 'Source',
       tur: { katedral: 'Cathedral / church', saray: 'Palace', kale: 'Fortress', kopru: 'Bridge', muze: 'Museum', antik: 'Ancient / historic site', mahalle: 'Quarter / house', manzara: 'Viewpoint' }
     }
@@ -295,6 +295,7 @@
       y.eserler.forEach(e => { h += eserHtml(e, false); });
     }
 
+    if (y.zaman) h += `<p><button class="btn-ikincil" id="btn-zamanda">${kacis(T('zamandaGoster'))}</button></p>`;
     const baglantilar = [...(y.baglantilar || [])];
     baglantilar.push({ ad: T('googleEarth'), url: `https://earth.google.com/web/@${y.konum[0]},${y.konum[1]},600a,800d,35y,0h,60t,0r` });
     h += `<h3>${kacis(T('baglantilar'))}</h3><ul class="liste">`;
@@ -310,7 +311,16 @@
 
     $('#kart-icerik').innerHTML = h;
     dinleBaglantilari();
+    const zb = $('#btn-zamanda');
+    if (zb) zb.addEventListener('click', () => Zaman.ac({ yil: y.zaman.yil, olaylar: y.zaman.olaylar || [] }));
     kartAc();
+  }
+
+  // Zaman çubuğu gibi modüller için kart
+  function ozelKart(html) {
+    $('#kart-icerik').innerHTML = html;
+    dinleBaglantilari(); kartAc(); aktifKart = null;
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   }
 
   // ---------- Ses ----------
@@ -349,7 +359,9 @@
     try { localStorage.setItem('dil', dil); } catch (e) {}
     Ses.durdur();
     dilUygula(); isaretleriCiz(); menuCiz();
-    if (!$('#kart').hidden) { aktifKart = null; adresiUygula(); }
+    if (!$('#kart').hidden && location.hash) { aktifKart = null; adresiUygula(); }
+    else if (!$('#kart').hidden) kartKapat();
+    if (window.Zaman) Zaman.dilDegisti();
   });
 
   // ---------- Çevrimdışı harita kaydı ----------
@@ -397,6 +409,11 @@
     try { await veriYukle(); }
     catch (e) { uyariGoster('Veri yüklenemedi / Could not load data: ' + e.message); return; }
     haritaKur(); menuCiz();
+    window.Rehber = {
+      get harita() { return harita; }, get dil() { return dil; }, T, tx, kacis, guvenliUrl,
+      dinleBtn, yeniKart() { dinlenecek = {}; }, ozelKart, kartKapat: () => kartKapat()
+    };
+    $('#btn-zaman').addEventListener('click', () => { if (Zaman.acik) Zaman.kapat(); else Zaman.ac(); });
     if (location.hash) adresiUygula();
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('sw.js').catch(e => console.warn('SW:', e));

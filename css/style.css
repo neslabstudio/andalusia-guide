@@ -171,3 +171,19 @@ a { color: var(--vurgu); }
   .kart-tutamak { display: none; }
   .oynatici { left: auto; right: 444px; width: 380px; }
 }
+
+/* Odalar */
+.odalar-dizini { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
+.odalar-dizini a {
+  font-size: 13px; text-decoration: none; background: var(--zemin); border: 1px solid var(--cizgi);
+  border-radius: 99px; padding: 5px 10px; color: var(--metin);
+}
+h4.bolum { margin: 20px 0 4px; font-size: 14px; color: var(--yesil); }
+.oda .sira {
+  display: inline-flex; width: 22px; height: 22px; border-radius: 50%; background: var(--vurgu); color: #fff;
+  font-size: 12px; align-items: center; justify-content: center; margin-right: 8px; vertical-align: 2px;
+}
+.oda { scroll-margin-top: 8px; transition: background-color .4s; border-radius: 8px; }
+.oda.vurgulu { background: var(--vurgu-acik); }
+.eser.ic { margin: 8px 0 4px 14px; padding: 8px 0 8px 12px; border-bottom: 0; border-left: 3px solid var(--vurgu-acik); }
+.eser.ic h4 { font-size: 15px; color: var(--vurgu); }

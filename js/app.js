@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.1.2';
+  const SURUM = '0.2.0';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -24,6 +24,7 @@
       konumHata: 'Konum alınamadı.',
       haritaYok: 'Altlık harita yüklenemedi. İnternet yoksa ve bu bölge daha önce kaydedilmediyse yalnızca işaretler görünür.',
       tamam: 'Tamam',
+      sesliGezi: 'sesli gezi', sesliGeziBtn: '🎧 Bütün odaları sırayla dinle', kaynak: 'Kaynak',
       tur: { katedral: 'Katedral / kilise', saray: 'Saray', kale: 'Kale', kopru: 'Köprü', muze: 'Müze', antik: 'Antik / tarihî yapı', mahalle: 'Mahalle / ev', manzara: 'Seyir noktası' }
     },
     en: {
@@ -44,6 +45,7 @@
       konumHata: 'Could not get your location.',
       haritaYok: 'The base map could not load. Offline, only markers are shown unless this area was saved before.',
       tamam: 'OK',
+      sesliGezi: 'audio tour', sesliGeziBtn: '🎧 Listen to all rooms in order', kaynak: 'Source',
       tur: { katedral: 'Cathedral / church', saray: 'Palace', kale: 'Fortress', kopru: 'Bridge', muze: 'Museum', antik: 'Ancient / historic site', mahalle: 'Quarter / house', manzara: 'Viewpoint' }
     }
   };
@@ -160,7 +162,7 @@
     if (location.hash !== h) location.hash = h; else adresiUygula();
   }
   function adresiUygula() {
-    const [sehirId, yerId] = location.hash.replace(/^#/, '').split('/');
+    const [sehirId, yerId, odaId] = location.hash.replace(/^#/, '').split('/');
     if (!sehirId) { kartKapat(false); return; }
     const s = veri.sehirler.find(x => x.id === sehirId);
     if (!s) return;
@@ -168,8 +170,13 @@
     const y = d && yerId ? d.yerler.find(x => x.id === yerId) : null;
     aktif = { sehirId, yerId: y ? y.id : null };
     // Kart açıkken hedefi, kartın üstünde kalan görünür alanın ortasına getir
-    if (y) { yerKartiCiz(s, d, y); ortala(y.konum, Math.max(harita.getZoom(), 16)); }
-    else { sehirKartiCiz(s, d); ortala(s.konum, d ? 14 : 12); }
+    if (y) {
+      const ayniKart = aktifKart === sehirId + '/' + y.id;
+      if (!ayniKart) { yerKartiCiz(s, d, y); ortala(y.konum, Math.max(harita.getZoom(), 16)); }
+      aktifKart = sehirId + '/' + y.id;
+      if (odaId) odayaKaydir(odaId);
+    }
+    else { aktifKart = sehirId; sehirKartiCiz(s, d); ortala(s.konum, d ? 14 : 12); }
   }
   function ortala(ll, z) {
     const kart = $("#kart");
@@ -183,7 +190,7 @@
   // ---------- Kart ----------
   function kartAc() { $('#kart').hidden = false; $('#kart').classList.remove('kucuk'); $('#kart-icerik').scrollTop = 0; }
   function kartKapat(adresiTemizle = true) {
-    $('#kart').hidden = true; aktif = null;
+    $('#kart').hidden = true; aktif = null; aktifKart = null;
     if (adresiTemizle && location.hash) history.replaceState(null, '', location.pathname + location.search);
   }
   $('#kart-kapat').addEventListener('click', () => kartKapat());
@@ -220,6 +227,25 @@
     kartAc();
   }
 
+  let aktifKart = null;
+  function odayaKaydir(odaId) {
+    const el = document.getElementById('oda-' + odaId);
+    if (!el) return;
+    $('#kart').classList.remove('kucuk');
+    requestAnimationFrame(() => {
+      const kap = $('#kart-icerik');
+      kap.scrollTo({ top: el.offsetTop - kap.offsetTop - 8, behavior: 'smooth' });
+      el.classList.add('vurgulu'); setTimeout(() => el.classList.remove('vurgulu'), 1600);
+    });
+  }
+
+  function eserHtml(e, ic) {
+    const meta = [tx(e.tur), e.yapan ? `${T('yapan')}: ${e.yapan}` : '', e.yil ? `${T('yil')}: ${e.yil}` : ''].filter(Boolean).join(' · ');
+    let h = `<div class="eser${ic ? ' ic' : ''}"><h4>${ic ? '◆ ' : ''}${kacis(tx(e.ad))}</h4><div class="meta">${kacis(meta)}</div><p>${kacis(tx(e.aciklama))}</p>`;
+    if (e.kaynak) h += `<p class="kucuk">${kacis(T('kaynak'))}: <a href="${kacis(guvenliUrl(e.kaynak.url))}" target="_blank" rel="noopener">${kacis(e.kaynak.ad)}</a></p>`;
+    return h + dinleBtn(tx(e.ad) + '. ' + tx(e.aciklama), tx(e.ad), true) + `</div>`;
+  }
+
   function yerKartiCiz(s, d, y) {
     dinlenecek = {};
     const ad = tx(y.ad);
@@ -245,17 +271,28 @@
       h += `</ul>`;
     }
     if (y.odalar?.length) {
-      h += `<h3>${kacis(T('odalar'))}</h3>`;
-      y.odalar.forEach(o => {
-        h += `<div class="oda" id="oda-${kacis(o.id)}"><h4>${kacis(tx(o.ad))}</h4><p>${kacis(tx(o.aciklama))}</p>${dinleBtn(tx(o.ad) + '. ' + tx(o.aciklama), tx(o.ad), true)}</div>`;
+      h += `<h3>${kacis(T('odalar'))} (${y.odalar.length})</h3>`;
+      if (y.ziyaretNotu) h += `<p class="kucuk">${kacis(tx(y.ziyaretNotu))}</p>`;
+      // Bütün odaları (ve eserlerini) sırayla dinle: sesli gezi
+      const tur = y.odalar.map(o => [tx(o.ad), tx(o.aciklama),
+        ...(o.eserler || []).map(e => tx(e.ad) + '. ' + tx(e.aciklama))].join('. ')).join('. ');
+      h += dinleBtn(tur, `${ad} — ${T('sesliGezi')}`).replace(T('dinle'), T('sesliGeziBtn'));
+      const bolumAdi = Object.fromEntries((y.bolumler || []).map(b => [b.id, tx(b.ad)]));
+      let sonBolum = null;
+      h += `<div class="odalar-dizini">` + y.odalar.map(o =>
+        `<a href="#${kacis(s.id)}/${kacis(y.id)}/${kacis(o.id)}">${kacis(tx(o.ad))}</a>`).join('') + `</div>`;
+      y.odalar.forEach((o, i) => {
+        if (o.bolum && o.bolum !== sonBolum && bolumAdi[o.bolum]) { h += `<h4 class="bolum">${kacis(bolumAdi[o.bolum])}</h4>`; sonBolum = o.bolum; }
+        h += `<div class="oda" id="oda-${kacis(o.id)}"><h4><span class="sira">${i + 1}</span>${kacis(tx(o.ad))}</h4><p>${kacis(tx(o.aciklama))}</p>`;
+        const odaMetni = [tx(o.ad), tx(o.aciklama), ...(o.eserler || []).map(e => tx(e.ad) + '. ' + tx(e.aciklama))].join('. ');
+        h += dinleBtn(odaMetni, tx(o.ad), true);
+        (o.eserler || []).forEach(e => { h += eserHtml(e, true); });
+        h += `</div>`;
       });
     }
     if (y.eserler?.length) {
       h += `<h3>${kacis(T('eserler'))}</h3>`;
-      y.eserler.forEach(e => {
-        const meta = [tx(e.tur), e.yapan ? `${T('yapan')}: ${e.yapan}` : '', e.yil ? `${T('yil')}: ${e.yil}` : ''].filter(Boolean).join(' · ');
-        h += `<div class="eser"><h4>${kacis(tx(e.ad))}</h4><div class="meta">${kacis(meta)}</div><p>${kacis(tx(e.aciklama))}</p>${dinleBtn(tx(e.ad) + '. ' + tx(e.aciklama), tx(e.ad), true)}</div>`;
-      });
+      y.eserler.forEach(e => { h += eserHtml(e, false); });
     }
 
     const baglantilar = [...(y.baglantilar || [])];
@@ -312,7 +349,7 @@
     try { localStorage.setItem('dil', dil); } catch (e) {}
     Ses.durdur();
     dilUygula(); isaretleriCiz(); menuCiz();
-    if (!$('#kart').hidden) adresiUygula();
+    if (!$('#kart').hidden) { aktifKart = null; adresiUygula(); }
   });
 
   // ---------- Çevrimdışı harita kaydı ----------

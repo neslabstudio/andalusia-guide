@@ -18,6 +18,18 @@
 - [x] Deneme: yayındaki site Chrome ile denendi — harita, kartlar, çevrimdışı kayıt (Granada: 171 parça) ve internetsiz açılış çalışıyor. iPhone Safari ve Türkçe ses telefonda denenecek.
 - [x] GitHub: depo `neslabstudio/andalusia-guide`, GitHub Pages açık (main dalı, kök klasör). Kayıtlar gizli GitHub e-postasıyla. `CLAUDE.md` şimdilik .gitignore içinde.
 
+## Aşama 2 — Elhamra ayrıntıları ve zaman çubuğu (devam ediyor)
+
+### Bitenler
+- [x] **Nasrî Sarayları oda kartları (v0.2.0):** 16 oda, ziyaret sırasıyla ve 4 bölümde (Mexuar / Comares / Aslanlar / Hristiyan dönemi eklemeleri). Odalara bağlı 9 eser (Comares Cephesi, Yedi gök tavanı, Aslanlar Çeşmesi, Krallar Salonu deri resimleri, İki Kızkardeş kubbesi ve İbn Zemrek şiiri vb.). Eserlerde ayrı kaynak bağlantısı.
+- [x] Kartta oda dizini (dokununca odaya kayar; adres `#granada/nasri-saraylari/<oda>`), "Bütün odaları sırayla dinle" sesli gezi düğmesi.
+- Kesin olmayan sayılar yazılmadı: Elçiler Salonu tavanındaki parça sayısı (8.017, tek kaynak) ve İki Kızkardeş kubbesindeki hücre sayısı "binlerce" diye geçiyor. Abencerrajlar efsanesi "efsane" olarak işaretli. Hamam ve Kraliçenin Köşkü "çoğu zaman kapalı" notuyla.
+
+### Kalanlar
+- [ ] Zaman çubuğu verisi: `data/donemler.json`, `data/olaylar.json`, `data/sinirlar/<yil>.geojson`
+- [ ] Zaman çubuğu ekranı
+- [ ] Yapı kartından "zaman çubuğunda göster"
+
 ## Kararlar
 - **Harita kütüphanesi:** Leaflet (basit, hafif, telefonda iyi çalışıyor).
 - **Altlık harita:** OpenFreeMap "Positron" (vektör, anahtar gerektirmez) + MapLibre GL 4.7.1 + maplibre-gl-leaflet 0.1.4. CARTO denendi ama artık API anahtarı istiyor ("API KEY REQUIRED" resmi dönüyor), bırakıldı. Atıf: OpenFreeMap © OpenMapTiles © OpenStreetMap.

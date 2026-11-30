@@ -41,6 +41,14 @@
 - Boğaz çevresinde üst üste binen olay işaretlerini gruplamak.
 - Aşama 3: Nasrî Sarayları 3D (şematik model).
 
+## Málaga ayrıntıları (v0.4.0, yayında)
+- **Alcazaba:** 17 bölüm, 4 kısımda (giriş surları / alt avlu / üst avlu sarayları / asker mahallesi), 11 eser. Her bölümde neyin özgün, neyin 1930–60'lar yeniden yapımı olduğu yazıyor. Restorasyon tarihi (Temboury, Torres Balbás, Guerrero-Strachan, Prieto Moreno) anlatıma eklendi.
+- **Gibralfaro:** 7 bölüm (surlar, ana kapı, Beyaz Kule, Büyük Kule, Airón Kuyusu, eski cami, Yorumlama Merkezi), 1487 kuşatmasının ayrıntıları.
+- **Katedral:** 23 bölüm/şapel, 42 eser; her eserde sanatçı, yıl/yüzyıl ve **üslup** (Gotik / Rönesans / Maniyerizm / Barok / Neoklasik). Yapım evreleri ve mimarlar anlatımda.
+- Eser kutularında yeni **Üslup** alanı (`uslup`), bölüm başlığı "Bölümler ve odalar".
+- Kaynaklar: katedralin ve Alcazaba'nın resmî siteleri, İspanyolca/İngilizce Wikipedia, monumentosdemalaga blogu (ikincil; kullanıldığı yerde belirtildi). Katedral sitesinin Evangelio nefi sayfası HTTP 500 verdi; o şapeller "konumu belirtilmemiş" bölümünde blogdan.
+- Kaynakların çeliştiği yerler kartlarda açıkça yazıyor (ör. Pozo Airón 30/40 m, Pedro de Mena koro figürü 40/42, Encarnación sunağı tasarımcısı, Cristo del Perdón'un hangi şapelde olduğu).
+
 ## Kararlar
 - **Harita kütüphanesi:** Leaflet (basit, hafif, telefonda iyi çalışıyor).
 - **Altlık harita:** OpenFreeMap "Positron" (vektör, anahtar gerektirmez) + MapLibre GL 4.7.1 + maplibre-gl-leaflet 0.1.4. CARTO denendi ama artık API anahtarı istiyor ("API KEY REQUIRED" resmi dönüyor), bırakıldı. Atıf: OpenFreeMap © OpenMapTiles © OpenStreetMap.

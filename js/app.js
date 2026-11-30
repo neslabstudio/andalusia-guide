@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.3.1';
+  const SURUM = '0.4.0';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -10,7 +10,7 @@
       uygulamaAdi: 'Endülüs Rehberi', cevrimdisi: 'Çevrimdışı', rota: 'Rota', hiz: 'Hız',
       konumum: '📍 Konumumu göster', dinle: '🔊 Dinle', dinleKisa: '🔊',
       donem: 'Dönem', yaptiran: 'Yaptıran', kimler: 'Kimler geldi, kimler yaşadı',
-      iliskiler: 'İlişkiler', odalar: 'Odalar', eserler: 'Eserler', baglantilar: 'Bağlantılar',
+      iliskiler: 'İlişkiler', odalar: 'Bölümler ve odalar', eserler: 'Eserler', baglantilar: 'Bağlantılar',
       kaynaklar: 'Kaynaklar', yapilar: 'Yapılar', hazirlaniyor: 'Bu şehrin kartları hazırlanıyor.',
       cevrimdisiKaydet: '⬇︎ Bu şehrin haritasını çevrimdışı kaydet',
       kaydediliyor: 'Harita kaydediliyor…', kaydedildi: 'Harita kaydedildi ✓ ({n} parça)',
@@ -24,14 +24,14 @@
       konumHata: 'Konum alınamadı.',
       haritaYok: 'Altlık harita yüklenemedi. İnternet yoksa ve bu bölge daha önce kaydedilmediyse yalnızca işaretler görünür.',
       tamam: 'Tamam', zamandaGoster: '⏳ Zaman çubuğunda göster',
-      sesliGezi: 'sesli gezi', sesliGeziBtn: '🎧 Bütün odaları sırayla dinle', kaynak: 'Kaynak',
+      sesliGezi: 'sesli gezi', sesliGeziBtn: '🎧 Bütün bölümleri sırayla dinle', uslup: 'Üslup', kaynak: 'Kaynak',
       tur: { katedral: 'Katedral / kilise', saray: 'Saray', kale: 'Kale', kopru: 'Köprü', muze: 'Müze', antik: 'Antik / tarihî yapı', mahalle: 'Mahalle / ev', manzara: 'Seyir noktası' }
     },
     en: {
       uygulamaAdi: 'Andalusia Guide', cevrimdisi: 'Offline', rota: 'Route', hiz: 'Speed',
       konumum: '📍 Show my location', dinle: '🔊 Listen', dinleKisa: '🔊',
       donem: 'Period', yaptiran: 'Built by', kimler: 'Who came, who lived here',
-      iliskiler: 'Relations', odalar: 'Rooms', eserler: 'Works', baglantilar: 'Links',
+      iliskiler: 'Relations', odalar: 'Parts and rooms', eserler: 'Works', baglantilar: 'Links',
       kaynaklar: 'Sources', yapilar: 'Places', hazirlaniyor: 'Cards for this city are in preparation.',
       cevrimdisiKaydet: '⬇︎ Save this city\'s map for offline use',
       kaydediliyor: 'Saving map…', kaydedildi: 'Map saved ✓ ({n} tiles)',
@@ -45,7 +45,7 @@
       konumHata: 'Could not get your location.',
       haritaYok: 'The base map could not load. Offline, only markers are shown unless this area was saved before.',
       tamam: 'OK', zamandaGoster: '⏳ Show on the timeline',
-      sesliGezi: 'audio tour', sesliGeziBtn: '🎧 Listen to all rooms in order', kaynak: 'Source',
+      sesliGezi: 'audio tour', sesliGeziBtn: '🎧 Listen to all parts in order', uslup: 'Style', kaynak: 'Source',
       tur: { katedral: 'Cathedral / church', saray: 'Palace', kale: 'Fortress', kopru: 'Bridge', muze: 'Museum', antik: 'Ancient / historic site', mahalle: 'Quarter / house', manzara: 'Viewpoint' }
     }
   };
@@ -246,7 +246,7 @@
   }
 
   function eserHtml(e, ic) {
-    const meta = [tx(e.tur), e.yapan ? `${T('yapan')}: ${e.yapan}` : '', e.yil ? `${T('yil')}: ${e.yil}` : ''].filter(Boolean).join(' · ');
+    const meta = [tx(e.tur), e.yapan ? `${T('yapan')}: ${e.yapan}` : '', e.yil ? `${T('yil')}: ${e.yil}` : '', e.uslup ? `${T('uslup')}: ${tx(e.uslup)}` : ''].filter(Boolean).join(' · ');
     let h = `<div class="eser${ic ? ' ic' : ''}"><h4>${ic ? '◆ ' : ''}${kacis(tx(e.ad))}</h4><div class="meta">${kacis(meta)}</div><p>${kacis(tx(e.aciklama))}</p>`;
     if (e.kaynak) h += `<p class="kucuk">${kacis(T('kaynak'))}: <a href="${kacis(guvenliUrl(e.kaynak.url))}" target="_blank" rel="noopener">${kacis(e.kaynak.ad)}</a></p>`;
     return h + dinleBtn(tx(e.ad) + '. ' + tx(e.aciklama), tx(e.ad), true) + `</div>`;

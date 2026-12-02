@@ -1,98 +1,1015 @@
 {
  "sehir": "granada",
  "yer": "nasri-saraylari",
- "ad": {"tr": "Nasrî Sarayları — şematik model", "en": "Nasrid Palaces — schematic model"},
- "etiket": {"tr": "Şematik model · ölçüler yaklaşık", "en": "Schematic model · approximate"},
+ "ad": {
+  "tr": "Nasrî Sarayları — şematik model",
+  "en": "Nasrid Palaces — schematic model"
+ },
+ "etiket": {
+  "tr": "Şematik model · ölçüler yaklaşık",
+  "en": "Schematic model · approximate"
+ },
  "not": {
   "tr": "Bu model bir tarama değildir; kaynaklardaki ölçü ve yerleşim bilgilerine göre elle kurulmuş sade bir şemadır. Kaynaklı ölçüler: Mersin Avlusu yaklaşık 36,6 × 23 m ve kuzey–güney doğrultulu; havuzu 34 × 7,10 m; Comares Kulesi yaklaşık 16 m genişliğinde; Elçiler Salonu 11,3 m kare planlı ve 18,2 m yüksekliğinde; Aslanlar Avlusu yaklaşık 28,7 × 15,6 m ve doğu–batı doğrultulu; uzun kenarlarında 17, kısa kenarlarında 11 kemer açıklığı; doğu ve batı uçlarında iki köşk; ortada on iki aslanlı çeşme. Yerleşim (batıdan doğuya Mexuar, Altın Oda avlusu, Comares Sarayı, Aslanlar Sarayı; Elçiler Salonu ve Bereket Salonu Mersin Avlusu'nun kuzeyinde; İki Kızkardeş kuzeyde, Abencerrajlar güneyde, Krallar doğuda, Mukarnaslar batıda) da kaynaklıdır. Diğer odaların boyutları, bütün yükseklikler (Elçiler Salonu dışında), kapıların yerleri ve sütun sayıları yaklaşıktır. Gerçekte Aslanlar Avlusu'nda 124 sütun vardır; modeldeki sütunlar yalnızca kemer düzenini gösterir.",
   "en": "This model is not a scan; it is a simple diagram built by hand from the measurements and layout given in the sources. Sourced measurements: Court of the Myrtles about 36.6 × 23 m, aligned north–south; its pool 34 × 7.10 m; Comares Tower about 16 m wide; Hall of the Ambassadors 11.3 m square and 18.2 m high; Court of the Lions about 28.7 × 15.6 m, aligned east–west, with 17 bays on the long sides and 11 on the short sides, two pavilions at the east and west ends and the twelve-lion fountain in the centre. The layout (west to east: Mexuar, Golden Room court, Comares Palace, Palace of the Lions; Hall of the Ambassadors and Sala de la Barca north of the Court of the Myrtles; Two Sisters to the north, Abencerrajes to the south, Kings to the east, Muqarnas to the west) is also sourced. Other room sizes, all heights (except the Hall of the Ambassadors), door positions and column counts are approximate. The real Court of the Lions has 124 columns; the columns here only show the arcade rhythm."
  },
  "kaynaklar": [
-  {"ad": "Wikipedia (EN): Court of the Myrtles (Arnold 2017'ye dayanan ölçüler)", "url": "https://en.wikipedia.org/wiki/Court_of_the_Myrtles"},
-  {"ad": "Wikipedia (EN): Court of the Lions (Arnold 2017'ye dayanan ölçüler)", "url": "https://en.wikipedia.org/wiki/Court_of_the_Lions"},
-  {"ad": "Wikipedia (EN): Mexuar", "url": "https://en.wikipedia.org/wiki/Mexuar"},
-  {"ad": "Wikipedia (ES): Patio de los Arrayanes", "url": "https://es.wikipedia.org/wiki/Patio_de_los_Arrayanes"},
-  {"ad": "Wikipedia (ES): Patio de los Leones", "url": "https://es.wikipedia.org/wiki/Patio_de_los_Leones"}
+  {
+   "ad": "Wikipedia (EN): Court of the Myrtles (Arnold 2017'ye dayanan ölçüler)",
+   "url": "https://en.wikipedia.org/wiki/Court_of_the_Myrtles"
+  },
+  {
+   "ad": "Wikipedia (EN): Court of the Lions (Arnold 2017'ye dayanan ölçüler)",
+   "url": "https://en.wikipedia.org/wiki/Court_of_the_Lions"
+  },
+  {
+   "ad": "Wikipedia (EN): Mexuar",
+   "url": "https://en.wikipedia.org/wiki/Mexuar"
+  },
+  {
+   "ad": "Wikipedia (ES): Patio de los Arrayanes",
+   "url": "https://es.wikipedia.org/wiki/Patio_de_los_Arrayanes"
+  },
+  {
+   "ad": "Wikipedia (ES): Patio de los Leones",
+   "url": "https://es.wikipedia.org/wiki/Patio_de_los_Leones"
+  }
  ],
  "taramalar": [
-  {"ad": "Fuente de los Leones (fotogrametri, 57 fotoğraf)", "yazar": "gabrielcifuentes (Gabriel Cifuentes)", "lisans": {"tr": "lisans belirtilmemiş — yalnızca bağlantı", "en": "no licence stated — link only"}, "url": "https://sketchfab.com/3d-models/none-a60b2068b3ed462586b0b0b308b30981"},
-  {"ad": "Column #117 — Patio de los Leones (fotogrametri)", "yazar": "gpavlid", "lisans": {"tr": "lisans belirtilmemiş — yalnızca bağlantı", "en": "no licence stated — link only"}, "url": "https://sketchfab.com/3d-models/none-9cacd30ee0c947d59c042afeea5ccc9c"},
-  {"ad": "Alcove in Comares Palace of the Alhambra (fotogrametri)", "yazar": "lindseykitchell", "lisans": {"tr": "lisans belirtilmemiş — yalnızca bağlantı", "en": "no licence stated — link only"}, "url": "https://sketchfab.com/3d-models/none-7d8a174c810f41b98435600779ea86f8"},
-  {"ad": "Patio de los Leones — 1871 stereoskopik fotoğraftan", "yazar": "MikelCervera (Mikel Cervera Nagore)", "lisans": {"tr": "lisans belirtilmemiş — yalnızca bağlantı; 19. yüzyıl fotoğrafından yeniden kurulum", "en": "no licence stated — link only; reconstructed from a 19th-century photograph"}, "url": "https://sketchfab.com/3d-models/none-85e038f4f0a848bfb08de06b8efc639b"},
-  {"ad": "Palacios Nazaríes (kapı, iç mekân)", "yazar": "juanbrualla / Arqueomodel3D", "lisans": {"tr": "CC Attribution (CC BY)", "en": "CC Attribution (CC BY)"}, "url": "https://sketchfab.com/3d-models/none-3c16aefcd5224513a9650d1d46481bb2"}
+  {
+   "ad": "Fuente de los Leones (fotogrametri, 57 fotoğraf)",
+   "yazar": "gabrielcifuentes (Gabriel Cifuentes)",
+   "lisans": {
+    "tr": "lisans belirtilmemiş — yalnızca bağlantı",
+    "en": "no licence stated — link only"
+   },
+   "url": "https://sketchfab.com/3d-models/none-a60b2068b3ed462586b0b0b308b30981"
+  },
+  {
+   "ad": "Column #117 — Patio de los Leones (fotogrametri)",
+   "yazar": "gpavlid",
+   "lisans": {
+    "tr": "lisans belirtilmemiş — yalnızca bağlantı",
+    "en": "no licence stated — link only"
+   },
+   "url": "https://sketchfab.com/3d-models/none-9cacd30ee0c947d59c042afeea5ccc9c"
+  },
+  {
+   "ad": "Alcove in Comares Palace of the Alhambra (fotogrametri)",
+   "yazar": "lindseykitchell",
+   "lisans": {
+    "tr": "lisans belirtilmemiş — yalnızca bağlantı",
+    "en": "no licence stated — link only"
+   },
+   "url": "https://sketchfab.com/3d-models/none-7d8a174c810f41b98435600779ea86f8"
+  },
+  {
+   "ad": "Patio de los Leones — 1871 stereoskopik fotoğraftan",
+   "yazar": "MikelCervera (Mikel Cervera Nagore)",
+   "lisans": {
+    "tr": "lisans belirtilmemiş — yalnızca bağlantı; 19. yüzyıl fotoğrafından yeniden kurulum",
+    "en": "no licence stated — link only; reconstructed from a 19th-century photograph"
+   },
+   "url": "https://sketchfab.com/3d-models/none-85e038f4f0a848bfb08de06b8efc639b"
+  },
+  {
+   "ad": "Palacios Nazaríes (kapı, iç mekân)",
+   "yazar": "juanbrualla / Arqueomodel3D",
+   "lisans": {
+    "tr": "CC Attribution (CC BY)",
+    "en": "CC Attribution (CC BY)"
+   },
+   "url": "https://sketchfab.com/3d-models/none-3c16aefcd5224513a9650d1d46481bb2"
+  }
  ],
- "baslangic": {"x": -66, "z": -27, "yon": 90},
+ "baslangic": {
+  "x": -66,
+  "z": -27,
+  "yon": 90
+ },
  "mekanlar": [
-  {"id": "machuca", "tip": "avlu", "r": [-70, -34, -50, -20], "h": 3, "kapilar": [{"k": "w", "t": -27, "w": 3}, {"k": "e", "t": -27, "w": 2.4}]},
-  {"id": "mexuar", "tip": "oda", "r": [-50, -32, -34, -22], "h": 8, "tavan": "duz", "kapilar": [{"k": "w", "t": -27, "w": 2.4}, {"k": "e", "t": -27, "w": 1.8}, {"k": "n", "t": -44, "w": 1.6}]},
-  {"id": "oratoryo", "tip": "oda", "r": [-48, -40, -40, -32], "h": 6, "tavan": "duz", "kapilar": [{"k": "s", "t": -44, "w": 1.6}]},
-  {"id": "gecit1", "tip": "oda", "r": [-34, -28.2, -30, -25.8], "h": 4, "tavan": "duz", "kapilar": [{"k": "w", "t": -27, "w": 1.8}, {"k": "e", "t": -27, "w": 1.8}]},
-  {"id": "dorado-avlu", "tip": "avlu", "r": [-30, -30, -16, -18], "h": 7, "acik": ["n"], "cephe": "s", "kapilar": [{"k": "w", "t": -27, "w": 1.8}, {"k": "s", "t": -26, "w": 1.4}, {"k": "s", "t": -20, "w": 1.4}]},
-  {"id": "dorado", "tip": "oda", "r": [-30, -36, -16, -30], "h": 6, "tavan": "altin", "acik": ["s"]},
-  {"id": "gecit2", "tip": "oda", "r": [-21, -18, -19, -14], "h": 4, "tavan": "duz", "kapilar": [{"k": "n", "t": -20, "w": 1.4}, {"k": "e", "t": -15, "w": 1.6}]},
-  {"id": "gecit3", "tip": "oda", "r": [-19, -16, -11.5, -14], "h": 4, "tavan": "duz", "kapilar": [{"k": "w", "t": -15, "w": 1.6}, {"k": "e", "t": -15, "w": 1.6}]},
-  {"id": "arrayanes", "tip": "avlu", "r": [-11.5, -18.3, 11.5, 18.3], "h": 8, "acik": ["n", "s"], "kapilar": [{"k": "w", "t": -15, "w": 1.6}, {"k": "e", "t": -2, "w": 1.4}]},
-  {"id": "revak-k", "tip": "oda", "r": [-11.5, -21.3, 11.5, -18.3], "h": 7, "tavan": "duz", "acik": ["n", "s"]},
-  {"id": "barca", "tip": "oda", "r": [-11.5, -26, 11.5, -21.3], "h": 9, "tavan": "tekne", "kapilar": [{"k": "s", "t": 0, "w": 3.5}, {"k": "n", "t": 0, "w": 2.5}]},
-  {"id": "kule", "tip": "kabuk", "r": [-8, -42, 8, -26], "h": 22, "kapilar": [{"k": "s", "t": 0, "w": 2.5}]},
-  {"id": "embajadores", "tip": "oda", "r": [-5.65, -39.65, 5.65, -28.35], "h": 18.2, "tavan": "yildiz", "kapilar": [{"k": "s", "t": 0, "w": 2.2}]},
-  {"id": "revak-g", "tip": "oda", "r": [-11.5, 18.3, 11.5, 21.3], "h": 7, "tavan": "duz", "acik": ["n"], "kapilar": [{"k": "e", "t": 19.8, "w": 1.8}]},
-  {"id": "gecit4", "tip": "oda", "r": [11.5, 18.8, 25, 20.8], "h": 4, "tavan": "duz", "kapilar": [{"k": "w", "t": 19.8, "w": 1.8}, {"k": "e", "t": 19.8, "w": 1.8}]},
-  {"id": "gecit5", "tip": "oda", "r": [11.5, -3, 13, -1], "h": 3.5, "tavan": "duz", "kapilar": [{"k": "w", "t": -2, "w": 1.4}, {"k": "e", "t": -2, "w": 1.4}]},
-  {"id": "hamam", "tip": "oda", "r": [13, -8, 21, 4], "h": 5, "tavan": "duz", "kapilar": [{"k": "w", "t": -2, "w": 1.4}]},
-  {"id": "mocarabes", "tip": "oda", "r": [25, 7, 31, 28.6], "h": 9, "tavan": "duz", "kapilar": [{"k": "w", "t": 19.8, "w": 1.8}, {"k": "e", "t": 17.8, "w": 3}]},
-  {"id": "leones", "tip": "galeriAvlu", "r": [31, 7, 65.7, 28.6], "ic": [34, 10, 62.7, 25.6], "h": 7, "galeriH": 6, "kapilar": [{"k": "w", "t": 17.8, "w": 3}, {"k": "n", "t": 48.35, "w": 2.4}, {"k": "s", "t": 48.35, "w": 2.4}, {"k": "e", "t": 11.5, "w": 2.4}, {"k": "e", "t": 17.8, "w": 2.4}, {"k": "e", "t": 24.1, "w": 2.4}]},
-  {"id": "kosk-b", "tip": "kosk", "r": [34, 15.8, 38, 19.8], "h": 5},
-  {"id": "kosk-d", "tip": "kosk", "r": [58.7, 15.8, 62.7, 19.8], "h": 5},
-  {"id": "dos-hermanas", "tip": "oda", "r": [44.35, -1, 52.35, 7], "h": 12, "tavan": "kubbe8", "kapilar": [{"k": "s", "t": 48.35, "w": 2.4}, {"k": "n", "t": 48.35, "w": 2.4}]},
-  {"id": "lindaraja", "tip": "oda", "r": [46.35, -4, 50.35, -1], "h": 6, "tavan": "cam", "kapilar": [{"k": "s", "t": 48.35, "w": 2.4}]},
-  {"id": "abencerrajes", "tip": "oda", "r": [44, 28.6, 52.7, 37], "h": 10, "tavan": "kubbe16", "kapilar": [{"k": "n", "t": 48.35, "w": 2.4}]},
-  {"id": "reyes", "tip": "oda", "r": [65.7, 7, 72, 28.6], "h": 9, "tavan": "duz", "kapilar": [{"k": "w", "t": 11.5, "w": 2.4}, {"k": "w", "t": 17.8, "w": 2.4}, {"k": "w", "t": 24.1, "w": 2.4}]},
-  {"id": "lindaraja-bahce", "tip": "avlu", "r": [36, -22, 58, -4], "h": 5, "kapilar": [{"k": "w", "t": -14, "w": 2}]},
-  {"id": "irving", "tip": "oda", "r": [26, -20, 36, -12], "h": 6, "tavan": "duz", "kapilar": [{"k": "e", "t": -14, "w": 2}, {"k": "n", "t": 31, "w": 1.6}]},
-  {"id": "peinador", "tip": "oda", "r": [28.5, -28, 33.5, -20], "h": 12, "tavan": "piramit", "kapilar": [{"k": "s", "t": 31, "w": 1.6}]}
+  {
+   "id": "machuca",
+   "tip": "avlu",
+   "r": [
+    -70,
+    -34,
+    -50,
+    -20
+   ],
+   "h": 3,
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -27,
+     "w": 3
+    },
+    {
+     "k": "e",
+     "t": -27,
+     "w": 2.4
+    }
+   ]
+  },
+  {
+   "id": "mexuar",
+   "tip": "oda",
+   "r": [
+    -50,
+    -32,
+    -34,
+    -22
+   ],
+   "h": 8,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -27,
+     "w": 2.4
+    },
+    {
+     "k": "e",
+     "t": -27,
+     "w": 1.8
+    },
+    {
+     "k": "n",
+     "t": -44,
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "id": "oratoryo",
+   "tip": "oda",
+   "r": [
+    -48,
+    -40,
+    -40,
+    -32
+   ],
+   "h": 6,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "s",
+     "t": -44,
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "id": "gecit1",
+   "tip": "oda",
+   "r": [
+    -34,
+    -28.2,
+    -30,
+    -25.8
+   ],
+   "h": 4,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -27,
+     "w": 1.8
+    },
+    {
+     "k": "e",
+     "t": -27,
+     "w": 1.8
+    }
+   ]
+  },
+  {
+   "id": "dorado-avlu",
+   "tip": "avlu",
+   "r": [
+    -30,
+    -30,
+    -16,
+    -18
+   ],
+   "h": 7,
+   "acik": [
+    "n"
+   ],
+   "cephe": "s",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -27,
+     "w": 1.8
+    },
+    {
+     "k": "s",
+     "t": -26,
+     "w": 1.4
+    },
+    {
+     "k": "s",
+     "t": -20,
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": "dorado",
+   "tip": "oda",
+   "r": [
+    -30,
+    -36,
+    -16,
+    -30
+   ],
+   "h": 6,
+   "tavan": "altin",
+   "acik": [
+    "s"
+   ]
+  },
+  {
+   "id": "gecit2",
+   "tip": "oda",
+   "r": [
+    -21,
+    -18,
+    -19,
+    -14
+   ],
+   "h": 4,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "n",
+     "t": -20,
+     "w": 1.4
+    },
+    {
+     "k": "e",
+     "t": -15,
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "id": "gecit3",
+   "tip": "oda",
+   "r": [
+    -19,
+    -16,
+    -11.5,
+    -14
+   ],
+   "h": 4,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -15,
+     "w": 1.6
+    },
+    {
+     "k": "e",
+     "t": -15,
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "id": "arrayanes",
+   "tip": "avlu",
+   "r": [
+    -11.5,
+    -18.3,
+    11.5,
+    18.3
+   ],
+   "h": 8,
+   "acik": [
+    "n",
+    "s"
+   ],
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -15,
+     "w": 1.6
+    },
+    {
+     "k": "e",
+     "t": -2,
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": "revak-k",
+   "tip": "oda",
+   "r": [
+    -11.5,
+    -21.3,
+    11.5,
+    -18.3
+   ],
+   "h": 7,
+   "tavan": "duz",
+   "acik": [
+    "n",
+    "s"
+   ]
+  },
+  {
+   "id": "barca",
+   "tip": "oda",
+   "r": [
+    -11.5,
+    -26,
+    11.5,
+    -21.3
+   ],
+   "h": 9,
+   "tavan": "tekne",
+   "kapilar": [
+    {
+     "k": "s",
+     "t": 0,
+     "w": 3.5
+    },
+    {
+     "k": "n",
+     "t": 0,
+     "w": 2.5
+    }
+   ]
+  },
+  {
+   "id": "kule",
+   "tip": "kabuk",
+   "r": [
+    -8,
+    -42,
+    8,
+    -26
+   ],
+   "h": 22,
+   "kapilar": [
+    {
+     "k": "s",
+     "t": 0,
+     "w": 2.5
+    }
+   ]
+  },
+  {
+   "id": "embajadores",
+   "tip": "oda",
+   "r": [
+    -5.65,
+    -39.65,
+    5.65,
+    -28.35
+   ],
+   "h": 18.2,
+   "tavan": "yildiz",
+   "kapilar": [
+    {
+     "k": "s",
+     "t": 0,
+     "w": 2.2
+    }
+   ],
+   "nis": [
+    "n",
+    "e",
+    "w"
+   ]
+  },
+  {
+   "id": "revak-g",
+   "tip": "oda",
+   "r": [
+    -11.5,
+    18.3,
+    11.5,
+    21.3
+   ],
+   "h": 7,
+   "tavan": "duz",
+   "acik": [
+    "n"
+   ],
+   "kapilar": [
+    {
+     "k": "e",
+     "t": 19.8,
+     "w": 1.8
+    }
+   ]
+  },
+  {
+   "id": "gecit4",
+   "tip": "oda",
+   "r": [
+    11.5,
+    18.8,
+    25,
+    20.8
+   ],
+   "h": 4,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": 19.8,
+     "w": 1.8
+    },
+    {
+     "k": "e",
+     "t": 19.8,
+     "w": 1.8
+    }
+   ]
+  },
+  {
+   "id": "gecit5",
+   "tip": "oda",
+   "r": [
+    11.5,
+    -3,
+    13,
+    -1
+   ],
+   "h": 3.5,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -2,
+     "w": 1.4
+    },
+    {
+     "k": "e",
+     "t": -2,
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": "hamam",
+   "tip": "oda",
+   "r": [
+    13,
+    -8,
+    21,
+    4
+   ],
+   "h": 5,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -2,
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": "mocarabes",
+   "tip": "oda",
+   "r": [
+    25,
+    7,
+    31,
+    28.6
+   ],
+   "h": 9,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": 19.8,
+     "w": 1.8
+    },
+    {
+     "k": "e",
+     "t": 17.8,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "leones",
+   "tip": "galeriAvlu",
+   "r": [
+    31,
+    7,
+    65.7,
+    28.6
+   ],
+   "ic": [
+    34,
+    10,
+    62.7,
+    25.6
+   ],
+   "h": 7,
+   "galeriH": 6,
+   "kapilar": [
+    {
+     "k": "w",
+     "t": 17.8,
+     "w": 3
+    },
+    {
+     "k": "n",
+     "t": 48.35,
+     "w": 2.4
+    },
+    {
+     "k": "s",
+     "t": 48.35,
+     "w": 2.4
+    },
+    {
+     "k": "e",
+     "t": 11.5,
+     "w": 2.4
+    },
+    {
+     "k": "e",
+     "t": 17.8,
+     "w": 2.4
+    },
+    {
+     "k": "e",
+     "t": 24.1,
+     "w": 2.4
+    }
+   ]
+  },
+  {
+   "id": "kosk-b",
+   "tip": "kosk",
+   "r": [
+    34,
+    15.8,
+    38,
+    19.8
+   ],
+   "h": 5
+  },
+  {
+   "id": "kosk-d",
+   "tip": "kosk",
+   "r": [
+    58.7,
+    15.8,
+    62.7,
+    19.8
+   ],
+   "h": 5
+  },
+  {
+   "id": "dos-hermanas",
+   "tip": "oda",
+   "r": [
+    44.35,
+    -1,
+    52.35,
+    7
+   ],
+   "h": 12,
+   "tavan": "kubbe8",
+   "kapilar": [
+    {
+     "k": "s",
+     "t": 48.35,
+     "w": 2.4
+    },
+    {
+     "k": "n",
+     "t": 48.35,
+     "w": 2.4
+    }
+   ]
+  },
+  {
+   "id": "lindaraja",
+   "tip": "oda",
+   "r": [
+    46.35,
+    -4,
+    50.35,
+    -1
+   ],
+   "h": 6,
+   "tavan": "cam",
+   "kapilar": [
+    {
+     "k": "s",
+     "t": 48.35,
+     "w": 2.4
+    }
+   ]
+  },
+  {
+   "id": "abencerrajes",
+   "tip": "oda",
+   "r": [
+    44,
+    28.6,
+    52.7,
+    37
+   ],
+   "h": 10,
+   "tavan": "kubbe16",
+   "kapilar": [
+    {
+     "k": "n",
+     "t": 48.35,
+     "w": 2.4
+    }
+   ]
+  },
+  {
+   "id": "reyes",
+   "tip": "oda",
+   "r": [
+    65.7,
+    7,
+    72,
+    28.6
+   ],
+   "h": 9,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "w",
+     "t": 11.5,
+     "w": 2.4
+    },
+    {
+     "k": "w",
+     "t": 17.8,
+     "w": 2.4
+    },
+    {
+     "k": "w",
+     "t": 24.1,
+     "w": 2.4
+    }
+   ]
+  },
+  {
+   "id": "lindaraja-bahce",
+   "tip": "avlu",
+   "r": [
+    36,
+    -22,
+    58,
+    -4
+   ],
+   "h": 5,
+   "kapilar": [
+    {
+     "k": "w",
+     "t": -14,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "irving",
+   "tip": "oda",
+   "r": [
+    26,
+    -20,
+    36,
+    -12
+   ],
+   "h": 6,
+   "tavan": "duz",
+   "kapilar": [
+    {
+     "k": "e",
+     "t": -14,
+     "w": 2
+    },
+    {
+     "k": "n",
+     "t": 31,
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "id": "peinador",
+   "tip": "oda",
+   "r": [
+    28.5,
+    -28,
+    33.5,
+    -20
+   ],
+   "h": 12,
+   "tavan": "piramit",
+   "kapilar": [
+    {
+     "k": "s",
+     "t": 31,
+     "w": 1.6
+    }
+   ]
+  }
  ],
  "arkadlar": [
-  {"a": [-11.5, -18.3], "b": [11.5, -18.3], "n": 7, "orta": 1.7, "h": 7, "ys": 3.4, "sr": 0.2},
-  {"a": [-11.5, 18.3], "b": [11.5, 18.3], "n": 7, "orta": 1.7, "h": 7, "ys": 3.4, "sr": 0.2},
-  {"a": [-30, -30], "b": [-16, -30], "n": 3, "orta": 1.5, "h": 6, "ys": 3, "sr": 0.2},
-  {"a": [34, 10], "b": [62.7, 10], "n": 17, "orta": 1.4, "h": 6, "ys": 3.2, "sr": 0.12},
-  {"a": [34, 25.6], "b": [62.7, 25.6], "n": 17, "orta": 1.4, "h": 6, "ys": 3.2, "sr": 0.12},
-  {"a": [34, 10], "b": [34, 25.6], "n": 11, "h": 6, "ys": 3.2, "sr": 0.12},
-  {"a": [62.7, 10], "b": [62.7, 25.6], "n": 11, "h": 6, "ys": 3.2, "sr": 0.12}
+  {
+   "a": [
+    -11.5,
+    -18.3
+   ],
+   "b": [
+    11.5,
+    -18.3
+   ],
+   "n": 7,
+   "orta": 1.7,
+   "h": 7,
+   "ys": 3.4,
+   "sr": 0.2
+  },
+  {
+   "a": [
+    -11.5,
+    18.3
+   ],
+   "b": [
+    11.5,
+    18.3
+   ],
+   "n": 7,
+   "orta": 1.7,
+   "h": 7,
+   "ys": 3.4,
+   "sr": 0.2
+  },
+  {
+   "a": [
+    -30,
+    -30
+   ],
+   "b": [
+    -16,
+    -30
+   ],
+   "n": 3,
+   "orta": 1.5,
+   "h": 6,
+   "ys": 3,
+   "sr": 0.2
+  },
+  {
+   "a": [
+    34,
+    10
+   ],
+   "b": [
+    62.7,
+    10
+   ],
+   "n": 17,
+   "orta": 1.4,
+   "h": 6,
+   "ys": 3.2,
+   "sr": 0.12
+  },
+  {
+   "a": [
+    34,
+    25.6
+   ],
+   "b": [
+    62.7,
+    25.6
+   ],
+   "n": 17,
+   "orta": 1.4,
+   "h": 6,
+   "ys": 3.2,
+   "sr": 0.12
+  },
+  {
+   "a": [
+    34,
+    10
+   ],
+   "b": [
+    34,
+    25.6
+   ],
+   "n": 11,
+   "h": 6,
+   "ys": 3.2,
+   "sr": 0.12
+  },
+  {
+   "a": [
+    62.7,
+    10
+   ],
+   "b": [
+    62.7,
+    25.6
+   ],
+   "n": 11,
+   "h": 6,
+   "ys": 3.2,
+   "sr": 0.12
+  }
  ],
  "havuzlar": [
-  {"r": [-3.55, -17, 3.55, 17]},
-  {"r": [38, 17.65, 58.7, 17.95], "kanal": true},
-  {"r": [48.2, 10, 48.5, 25.6], "kanal": true}
+  {
+   "r": [
+    -3.55,
+    -17,
+    3.55,
+    17
+   ]
+  },
+  {
+   "r": [
+    38,
+    17.65,
+    58.7,
+    17.95
+   ],
+   "kanal": true
+  },
+  {
+   "r": [
+    48.2,
+    10,
+    48.5,
+    25.6
+   ],
+   "kanal": true
+  }
  ],
  "citler": [
-  {"r": [-5.2, -16, -3.8, 16], "h": 0.9},
-  {"r": [3.8, -16, 5.2, 16], "h": 0.9}
+  {
+   "r": [
+    -5.2,
+    -16,
+    -3.8,
+    16
+   ],
+   "h": 0.9
+  },
+  {
+   "r": [
+    3.8,
+    -16,
+    5.2,
+    16
+   ],
+   "h": 0.9
+  }
  ],
  "cesmeler": [
-  {"x": 0, "z": -17.75, "r": 0.4},
-  {"x": 0, "z": 17.75, "r": 0.4},
-  {"x": 48.35, "z": 17.8, "r": 1.5, "aslan": 12},
-  {"x": -23, "z": -24, "r": 0.8, "kadeh": true},
-  {"x": 47, "z": -13, "r": 0.8, "kadeh": true}
+  {
+   "x": 0,
+   "z": -17.75,
+   "r": 0.4
+  },
+  {
+   "x": 0,
+   "z": 17.75,
+   "r": 0.4
+  },
+  {
+   "x": 48.35,
+   "z": 17.8,
+   "r": 1.5,
+   "aslan": 12
+  },
+  {
+   "x": -23,
+   "z": -24,
+   "r": 0.8,
+   "kadeh": true
+  },
+  {
+   "x": 47,
+   "z": -13,
+   "r": 0.8,
+   "kadeh": true
+  }
  ],
  "noktalar": [
-  {"oda": "mexuar", "x": -42, "z": -27, "yon": 90},
-  {"oda": "mexuar-oratoryo", "x": -44, "z": -36, "yon": 0},
-  {"oda": "cuarto-dorado", "x": -23, "z": -26, "yon": 180},
-  {"oda": "arrayanes", "x": 0, "z": 15, "yon": 0},
-  {"oda": "barca", "x": 0, "z": -23.6, "yon": 0, "egim": 20},
-  {"oda": "embajadores", "x": 0, "z": -30.5, "yon": 0, "egim": 30},
-  {"oda": "comares-hamami", "x": 17, "z": -2, "yon": 90},
-  {"oda": "leones", "x": 32.5, "z": 17.8, "yon": 90},
-  {"oda": "mocarabes", "x": 28, "z": 17.8, "yon": 90, "egim": 25},
-  {"oda": "abencerrajes", "x": 48.35, "z": 33.5, "yon": 180, "egim": 50},
-  {"oda": "reyes", "x": 68.5, "z": 17.8, "yon": 90, "egim": 25},
-  {"oda": "dos-hermanas", "x": 48.35, "z": 3, "yon": 0, "egim": 50},
-  {"oda": "lindaraja", "x": 48.35, "z": -2.3, "yon": 0},
-  {"oda": "irving-odalari", "x": 31, "z": -16, "yon": 90},
-  {"oda": "peinador", "x": 31, "z": -24, "yon": 0},
-  {"oda": "lindaraja-bahcesi", "x": 47, "z": -17, "yon": 180}
+  {
+   "oda": "mexuar",
+   "x": -42,
+   "z": -27,
+   "yon": 90
+  },
+  {
+   "oda": "mexuar-oratoryo",
+   "x": -44,
+   "z": -36,
+   "yon": 0
+  },
+  {
+   "oda": "cuarto-dorado",
+   "x": -23,
+   "z": -26,
+   "yon": 180
+  },
+  {
+   "oda": "arrayanes",
+   "x": 0,
+   "z": 15,
+   "yon": 0
+  },
+  {
+   "oda": "barca",
+   "x": 0,
+   "z": -23.6,
+   "yon": 0,
+   "egim": 20
+  },
+  {
+   "oda": "embajadores",
+   "x": 0,
+   "z": -29.5,
+   "yon": 0,
+   "egim": 12
+  },
+  {
+   "oda": "comares-hamami",
+   "x": 17,
+   "z": -2,
+   "yon": 90
+  },
+  {
+   "oda": "leones",
+   "x": 32.5,
+   "z": 17.8,
+   "yon": 90
+  },
+  {
+   "oda": "mocarabes",
+   "x": 28,
+   "z": 17.8,
+   "yon": 90,
+   "egim": 25
+  },
+  {
+   "oda": "abencerrajes",
+   "x": 48.35,
+   "z": 33.5,
+   "yon": 180,
+   "egim": 50
+  },
+  {
+   "oda": "reyes",
+   "x": 68.5,
+   "z": 17.8,
+   "yon": 90,
+   "egim": 25
+  },
+  {
+   "oda": "dos-hermanas",
+   "x": 48.35,
+   "z": 3,
+   "yon": 0,
+   "egim": 50
+  },
+  {
+   "oda": "lindaraja",
+   "x": 48.35,
+   "z": -2.3,
+   "yon": 0
+  },
+  {
+   "oda": "irving-odalari",
+   "x": 31,
+   "z": -16,
+   "yon": 90
+  },
+  {
+   "oda": "peinador",
+   "x": 31,
+   "z": -24,
+   "yon": 0
+  },
+  {
+   "oda": "lindaraja-bahcesi",
+   "x": 47,
+   "z": -17,
+   "yon": 180
+  }
  ]
 }

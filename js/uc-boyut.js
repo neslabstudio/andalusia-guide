@@ -38,8 +38,28 @@ function kutu(x0, y0, z0, x1, y1, z1, renk, grup = model) {
   m.position.set((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2);
   grup.add(m); return m;
 }
+let ciniMat = null;
+function cini() {
+  if (ciniMat) return ciniMat;
+  const d = desenDoku((g, s) => {
+    g.fillStyle = '#f3eee2'; g.fillRect(0, 0, s, s);
+    const renk = ['#2f6b5a', '#2b4d7a', '#b8862f', '#222'];
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) {
+      g.fillStyle = renk[(i + j) % 4]; const cx = (i + .5) * s / 4, cy = (j + .5) * s / 4, r = s / 9;
+      g.beginPath(); for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8, rr = k % 2 ? r * .6 : r; g.lineTo(cx + rr * Math.cos(a), cy + rr * Math.sin(a)); } g.fill();
+    }
+    g.fillStyle = '#6b3b22'; g.fillRect(0, 0, s, s * .06); g.fillRect(0, s * .94, s, s * .06);
+  }, 128);
+  return (ciniMat = new THREE.MeshLambertMaterial({ map: d }));
+}
+function supurgelik(x0, z0, x1, z1) {
+  const L = Math.max(x1 - x0, z1 - z0), y = 1.2;
+  const g = new THREE.BoxGeometry(x1 - x0, y, z1 - z0);
+  const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setX(i, uv.getX(i) * L / y);
+  const m = new THREE.Mesh(g, cini()); m.position.set((x0 + x1) / 2, y / 2, (z0 + z1) / 2); model.add(m);
+}
 // Kenar boyunca kapı boşluklu duvar
-function duvar(k, r, h, kapilar, renk) {
+function duvar(k, r, h, kapilar, renk, ic = false) {
   const [x0, z0, x1, z1] = r, t = 0.35;
   const yatay = k === 'n' || k === 's';
   const a = yatay ? x0 : z0, b = yatay ? x1 : z1;
@@ -50,6 +70,7 @@ function duvar(k, r, h, kapilar, renk) {
     if (q - p < 0.05) return;
     const m = yatay ? kutu(p, 0, sabit - t / 2, q, h, sabit + t / 2, renk) : kutu(sabit - t / 2, 0, p, sabit + t / 2, h, q, renk);
     duvarlar.push(yatay ? [p, sabit - t / 2, q, sabit + t / 2] : [sabit - t / 2, p, sabit + t / 2, q]);
+    if (ic) { const u = t / 2 + 0.02; yatay ? supurgelik(p, sabit - u, q, sabit + u) : supurgelik(sabit - u, p, sabit + u, q); }
     return m;
   };
   bos.forEach(([p, q]) => {
@@ -155,7 +176,7 @@ function cesme(c) {
 function etiketSprite(metin, sira) {
   const c = document.createElement('canvas'), g = c.getContext('2d'), olcek = 2;
   g.font = `600 ${15 * olcek}px -apple-system, system-ui, sans-serif`;
-  const yazi = `${sira} · ${metin}`, w = Math.ceil(g.measureText(yazi).width) + 22 * olcek, h = 30 * olcek;
+  const yazi = metin ? `${sira} · ${metin}` : `${sira}`, w = Math.ceil(g.measureText(yazi).width) + 22 * olcek, h = 30 * olcek;
   c.width = w; c.height = h;
   g.font = `600 ${15 * olcek}px -apple-system, system-ui, sans-serif`;
   g.fillStyle = 'rgba(164,71,43,.93)'; g.beginPath(); g.roundRect(0, 0, w, h, h / 2); g.fill();
@@ -196,7 +217,13 @@ function sahneKur(veri) {
     }
     ['n', 's', 'w', 'e'].forEach(k => {
       if (acik.includes(k)) return;
-      duvar(k, o.r, o.h, kap, o.cephe === k ? RENK.cephe : (avlu ? RENK.duvar : RENK.duvarIc));
+      duvar(k, o.r, o.h, kap, o.cephe === k ? RENK.cephe : (avlu ? RENK.duvar : RENK.duvarIc), o.tip === 'oda' || o.tip === 'galeriAvlu');
+    });
+    (o.nis || []).forEach(k => {   // duvar nişleri (Elçiler Salonu: üç duvarda üçer niş)
+      const [x0, z0, x1, z1] = o.r, yatay = k === 'n' || k === 's', sabit = { n: z0, s: z1, w: x0, e: x1 }[k];
+      const ic = { n: 1, s: -1, w: 1, e: -1 }[k] * 0.2, a = yatay ? x0 : z0, b = yatay ? x1 : z1;
+      [1, 2, 3].forEach(i => { const c = a + (b - a) * i / 4;
+        yatay ? kutu(c - 1, 1.2, sabit + ic - 0.02, c + 1, 4.6, sabit + ic + 0.02, 0x7b5b3a) : kutu(sabit + ic - 0.02, 1.2, c - 1, sabit + ic + 0.02, 4.6, c + 1, 0x7b5b3a); });
     });
     if (o.tip === 'oda') tavan(o, tavanlar);
     if (o.tip === 'kabuk') {   // Comares Kulesi: dış hacim, üstü düz dam
@@ -223,6 +250,7 @@ function noktalariKur(veri, yer) {
     n.sira = i + 1; n.adTam = tx(oda.ad); n.ad = n.adTam.replace(/\s*\(.*\)\s*$/, '');
     n.metin = [tx(oda.ad), tx(oda.aciklama), ...(oda.eserler || []).map(e => tx(e.ad) + '. ' + tx(e.aciklama))].join('. ');
     const s = etiketSprite(n.ad, n.sira); s.userData.nokta = n; sahne.add(s); etiketler.push(s);
+    const r = etiketSprite('', n.sira); r.userData.nokta = n; r.userData.rozet = true; sahne.add(r); etiketler.push(r);
     // yerdeki halka
     if (!n.halka) {
       n.halka = new THREE.Mesh(new THREE.RingGeometry(0.45, 0.7, 24), new THREE.MeshBasicMaterial({ color: 0xa4472b, transparent: true, opacity: .85 }));
@@ -232,13 +260,14 @@ function noktalariKur(veri, yer) {
   etiketKonumla();
 }
 function etiketKonumla() {
-  const olcek = mod === 'kus' ? 0.045 : 0.055;
+  const olcek = mod === 'kus' ? 0.04 : 0.055, yakin = kus.uzak < 70;
   etiketler.forEach(s => {
     const n = s.userData.nokta;
     s.position.set(n.x, mod === 'kus' ? 3 : 2.3, n.z);
     s.scale.set(olcek * s.userData.oran, olcek, 1);
-    // yürürken yalnızca yakındakiler
-    s.visible = mod === 'kus' || Math.hypot(n.x - yuru.x, n.z - yuru.z) < 22;
+    // kuş bakışında uzaktan numara, yakından ad; yürürken yalnızca yakındaki adlar
+    if (mod === 'kus') s.visible = s.userData.rozet ? !yakin : yakin;
+    else s.visible = !s.userData.rozet && Math.hypot(n.x - yuru.x, n.z - yuru.z) < 22;
   });
   if (mod === 'kus') etiketler.forEach(s => (s.material.depthTest = false));
   else etiketler.forEach(s => (s.material.depthTest = true));
@@ -315,11 +344,15 @@ function dongu(t) {
     etiketKonumla();
   }
   kameraGuncelle();
+  if (mod === 'kus') etiketKonumla();
   cizici.render(sahne, kamera);
   requestAnimationFrame(dongu);
 }
+let ilkSigdir = true;
 function boyutla() {
   const w = kok.clientWidth, h = kok.clientHeight;
+  if (ilkSigdir && w && h) { ilkSigdir = false;
+    if (h > w) Object.assign(kus, { x: 1, z: -2, yon: -90, egim: 62, uzak: 175 }); else Object.assign(kus, { x: 1, z: -2, yon: 0, egim: 55, uzak: 120 }); }
   cizici.setSize(w, h, false); kamera.aspect = w / h; kamera.updateProjectionMatrix();
 }
 

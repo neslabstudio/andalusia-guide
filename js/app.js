@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.5.1';
+  const SURUM = '0.5.2';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -240,7 +240,10 @@
     $('#kart').classList.remove('kucuk');
     requestAnimationFrame(() => {
       const kap = $('#kart-icerik');
-      kap.scrollTo({ top: el.offsetTop - kap.offsetTop - 8, behavior: 'smooth' });
+      const hedefY = () => kap.scrollTop + el.getBoundingClientRect().top - kap.getBoundingClientRect().top - 8;
+      kap.scrollTo({ top: hedefY(), behavior: 'smooth' });
+      // kart açılırken yerleşim değişirse konumu düzelt
+      setTimeout(() => { if (Math.abs(hedefY() - kap.scrollTop) > 12) kap.scrollTo({ top: hedefY() }); }, 700);
       el.classList.add('vurgulu'); setTimeout(() => el.classList.remove('vurgulu'), 1600);
     });
   }

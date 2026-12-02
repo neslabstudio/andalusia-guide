@@ -1,6 +1,6 @@
 /* Service worker: uygulamayı ve verileri çevrimdışı kullanılabilir kılar.
    Yeni sürüm yayınlarken SURUM değerini artırın. */
-const SURUM = 'v0.4.0';
+const SURUM = 'v0.5.0';
 const UYGULAMA = 'uygulama-' + SURUM;
 const HARITA = 'harita-v1'; // js/harita-altlik.js ile aynı ad
 
@@ -12,6 +12,9 @@ const DOSYALAR = [
   'js/ses.js',
   'js/harita-altlik.js',
   'js/zaman.js',
+  'js/uc-boyut.js',
+  'lib/three/three.module.min.js',
+  'data/3d/nasri-saraylari.json',
   'lib/leaflet/leaflet.js',
   'lib/leaflet/leaflet.css',
   'lib/leaflet/images/layers.png',

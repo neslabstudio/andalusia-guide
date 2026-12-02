@@ -592,7 +592,8 @@
      "algeciras-1344",
      "granada-1492"
     ]
-   }
+   },
+   "model3d": "data/3d/nasri-saraylari.json"
   },
   {
    "id": "elhamra-alcazaba",

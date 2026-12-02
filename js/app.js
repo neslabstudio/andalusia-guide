@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.4.0';
+  const SURUM = '0.5.0';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -23,7 +23,7 @@
       enSesYok: 'Bu cihazda İngilizce ses bulunamadı.',
       konumHata: 'Konum alınamadı.',
       haritaYok: 'Altlık harita yüklenemedi. İnternet yoksa ve bu bölge daha önce kaydedilmediyse yalnızca işaretler görünür.',
-      tamam: 'Tamam', zamandaGoster: '⏳ Zaman çubuğunda göster',
+      tamam: 'Tamam', zamandaGoster: '⏳ Zaman çubuğunda göster', model3d: '🧊 3D şematik modeli aç', oda3d: '🧊 3D', yukleniyor3d: '3D model yükleniyor…',
       sesliGezi: 'sesli gezi', sesliGeziBtn: '🎧 Bütün bölümleri sırayla dinle', uslup: 'Üslup', kaynak: 'Kaynak',
       tur: { katedral: 'Katedral / kilise', saray: 'Saray', kale: 'Kale', kopru: 'Köprü', muze: 'Müze', antik: 'Antik / tarihî yapı', mahalle: 'Mahalle / ev', manzara: 'Seyir noktası' }
     },
@@ -44,7 +44,7 @@
       enSesYok: 'No English voice found on this device.',
       konumHata: 'Could not get your location.',
       haritaYok: 'The base map could not load. Offline, only markers are shown unless this area was saved before.',
-      tamam: 'OK', zamandaGoster: '⏳ Show on the timeline',
+      tamam: 'OK', zamandaGoster: '⏳ Show on the timeline', model3d: '🧊 Open the schematic 3D model', oda3d: '🧊 3D', yukleniyor3d: 'Loading 3D model…',
       sesliGezi: 'audio tour', sesliGeziBtn: '🎧 Listen to all parts in order', uslup: 'Style', kaynak: 'Source',
       tur: { katedral: 'Cathedral / church', saray: 'Palace', kale: 'Fortress', kopru: 'Bridge', muze: 'Museum', antik: 'Ancient / historic site', mahalle: 'Quarter / house', manzara: 'Viewpoint' }
     }
@@ -292,6 +292,7 @@
         h += `<div class="oda" id="oda-${kacis(o.id)}"><h4><span class="sira">${i + 1}</span>${kacis(tx(o.ad))}</h4><p>${kacis(tx(o.aciklama))}</p>`;
         const odaMetni = [tx(o.ad), tx(o.aciklama), ...(o.eserler || []).map(e => tx(e.ad) + '. ' + tx(e.aciklama))].join('. ');
         h += dinleBtn(odaMetni, tx(o.ad), true);
+        if (y.model3d) h += ` <button class="btn-dinle kucuk-btn btn-3d" data-oda="${kacis(o.id)}">${kacis(T('oda3d'))}</button>`;
         (o.eserler || []).forEach(e => { h += eserHtml(e, true); });
         h += `</div>`;
       });
@@ -301,6 +302,7 @@
       y.eserler.forEach(e => { h += eserHtml(e, false); });
     }
 
+    if (y.model3d) h += `<p><button class="btn-ikincil btn-3d" data-oda="">${kacis(T('model3d'))}</button></p>`;
     if (y.zaman) h += `<p><button class="btn-ikincil" id="btn-zamanda">${kacis(T('zamandaGoster'))}</button></p>`;
     const baglantilar = [...(y.baglantilar || [])];
     baglantilar.push({ ad: T('googleEarth'), url: `https://earth.google.com/web/@${y.konum[0]},${y.konum[1]},600a,800d,35y,0h,60t,0r` });
@@ -319,7 +321,19 @@
     dinleBaglantilari();
     const zb = $('#btn-zamanda');
     if (zb) zb.addEventListener('click', () => Zaman.ac({ yil: y.zaman.yil, olaylar: y.zaman.olaylar || [] }));
+    document.querySelectorAll('#kart-icerik .btn-3d').forEach(b => b.addEventListener('click', () => ucBoyutAc(y.model3d, b.dataset.oda)));
     kartAc();
+  }
+
+  // ---------- 3D (gerektiğinde yüklenir) ----------
+  async function ucBoyutAc(yol, odaId) {
+    try {
+      if (!window.UcBoyut) { uyariGoster(T('yukleniyor3d')); await import(new URL('js/uc-boyut.js', document.baseURI).href); $('#uyari').hidden = true; }
+      if (Zaman.acik) Zaman.kapat();
+      kartKapat();
+      await window.UcBoyut.ac(yol);
+      if (odaId) window.UcBoyut.odayaGit(odaId);
+    } catch (e) { console.error(e); uyariGoster('3D: ' + e.message); }
   }
 
   // Zaman çubuğu gibi modüller için kart
@@ -368,6 +382,7 @@
     if (!$('#kart').hidden && location.hash) { aktifKart = null; adresiUygula(); }
     else if (!$('#kart').hidden) kartKapat();
     if (window.Zaman) Zaman.dilDegisti();
+    if (window.UcBoyut) UcBoyut.dilDegisti();
   });
 
   // ---------- Çevrimdışı harita kaydı ----------

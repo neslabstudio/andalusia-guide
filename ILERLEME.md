@@ -49,6 +49,13 @@
 - Kaynaklar: katedralin ve Alcazaba'nın resmî siteleri, İspanyolca/İngilizce Wikipedia, monumentosdemalaga blogu (ikincil; kullanıldığı yerde belirtildi). Katedral sitesinin Evangelio nefi sayfası HTTP 500 verdi; o şapeller "konumu belirtilmemiş" bölümünde blogdan.
 - Kaynakların çeliştiği yerler kartlarda açıkça yazıyor (ör. Pozo Airón 30/40 m, Pedro de Mena koro figürü 40/42, Encarnación sunağı tasarımcısı, Cristo del Perdón'un hangi şapelde olduğu).
 
+## Büyük genişleme: coğrafya + tarih, Avrupa ve Asya (karar verildi, sırada)
+Kullanıcının kararları:
+- **Kapsam:** Avrupa + Batı ve Orta Asya (~50 güç): Bizans, Abbasîler, Fâtımîler, Memlükler, Osmanlı, Selçuklular, Safevîler, Moğollar/İlhanlılar, Altın Orda, Timurlular, Frank/Fransa, Kutsal Roma, Papalık, İtalyan şehir devletleri, İngiltere, Macaristan, Polonya, Rus knezlikleri vb.
+- **Sıra:** Önce Nasrî Sarayları 3D (Aşama 3), sonra bu genişleme.
+- **Derinlik:** Ayrıntılı krallık kartları (4–6 paragraf, hükümdar listesi, önemli olaylar, Endülüs'le ilişki), kaynaklı, TR+EN, sesli.
+- Planlanan parçalar: dünya ölçeğinde zaman çubuğu (historical-basemaps zaten dünya verisi), başkentler arası ilişki çizgileri (savaş, ittifak, vergi, evlilik, ticaret, elçilik), coğrafya katmanı (boğazlar, ticaret yolları, dağlar, nehirler).
+
 ## Kararlar
 - **Harita kütüphanesi:** Leaflet (basit, hafif, telefonda iyi çalışıyor).
 - **Altlık harita:** OpenFreeMap "Positron" (vektör, anahtar gerektirmez) + MapLibre GL 4.7.1 + maplibre-gl-leaflet 0.1.4. CARTO denendi ama artık API anahtarı istiyor ("API KEY REQUIRED" resmi dönüyor), bırakıldı. Atıf: OpenFreeMap © OpenMapTiles © OpenStreetMap.

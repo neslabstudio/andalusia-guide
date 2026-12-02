@@ -229,3 +229,19 @@ body.zaman-acik .leaflet-bottom { bottom: 200px; }
   .zaman-panel { left: 12px; right: auto; bottom: 12px; width: 460px; border-radius: 16px; }
   body.zaman-acik .leaflet-bottom { bottom: 0; }
 }
+
+/* ---------- 3D şematik model ---------- */
+.uc-boyut { position: fixed; z-index: 1020; left: 0; right: 0; bottom: 0; top: calc(var(--ust-h) + env(safe-area-inset-top, 0px)); background: #cfe0ee; touch-action: none; user-select: none; -webkit-user-select: none; }
+.uc-boyut canvas { width: 100%; height: 100%; display: block; touch-action: none; }
+.u3-ust { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; gap: 6px; align-items: center; }
+.u3-etiket { flex: 1; font-size: 12px; font-weight: 600; color: #7a3a22; background: rgba(255,250,240,.9); border: 1px dashed #a4472b; border-radius: 999px; padding: 5px 10px; justify-self: start; max-width: max-content; }
+.u3-ust .u3-etiket { margin-right: auto; }
+.u3-btn { border: 0; border-radius: 999px; background: rgba(255,255,255,.93); color: #222; font: inherit; font-size: 14px; padding: 8px 11px; box-shadow: 0 1px 4px rgba(0,0,0,.2); cursor: pointer; }
+.u3-btn:disabled { opacity: .4; }
+.u3-alt { position: absolute; left: 8px; right: 8px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.u3-oda { flex: 1 1 100%; order: -1; text-align: center; font-size: 13px; font-weight: 600; background: rgba(255,255,255,.88); border-radius: 10px; padding: 6px 10px; }
+.u3-joy { position: absolute; left: 18px; bottom: calc(120px + env(safe-area-inset-bottom, 0px)); width: 110px; height: 110px; border-radius: 50%; background: rgba(255,255,255,.35); border: 2px solid rgba(255,255,255,.8); display: flex; align-items: center; justify-content: center; touch-action: none; }
+.u3-joy span { width: 46px; height: 46px; border-radius: 50%; background: rgba(164,71,43,.85); pointer-events: none; }
+body.u3-acik #btn-zaman { visibility: hidden; }
+.etiket-yaklasik { display: inline-block; font-size: 12px; font-weight: 600; color: #7a3a22; border: 1px dashed #a4472b; border-radius: 999px; padding: 3px 9px; }
+.btn-3d.kucuk-btn { margin-left: 4px; }

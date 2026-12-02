@@ -49,6 +49,15 @@
 - Kaynaklar: katedralin ve Alcazaba'nın resmî siteleri, İspanyolca/İngilizce Wikipedia, monumentosdemalaga blogu (ikincil; kullanıldığı yerde belirtildi). Katedral sitesinin Evangelio nefi sayfası HTTP 500 verdi; o şapeller "konumu belirtilmemiş" bölümünde blogdan.
 - Kaynakların çeliştiği yerler kartlarda açıkça yazıyor (ör. Pozo Airón 30/40 m, Pedro de Mena koro figürü 40/42, Encarnación sunağı tasarımcısı, Cristo del Perdón'un hangi şapelde olduğu).
 
+## Aşama 3: Nasrî Sarayları 3D (v0.5.x, yayında)
+- three.js 0.170.0 (MIT) `lib/three/` içinde; 3D modülü `js/uc-boyut.js` yalnızca düğmeye basınca yüklenir (ES modül, dinamik import).
+- Model verisi `data/3d/nasri-saraylari.json`: mekânlar (dikdörtgen + kapılar), kemer dizileri, havuzlar, mersin çitleri, çeşmeler (12 aslanlı), 16 oda noktası. Yer kartında `model3d` alanı.
+- Kaynaklı ölçüler: Mersin Avlusu 36,6×23 m, havuz 34×7,10 m, Comares Kulesi ~16 m genişlik, Elçiler Salonu 11,3 m kare / 18,2 m yükseklik ve üç duvarda nişler, Aslanlar Avlusu 28,7×15,6 m, 17/11 kemer açıklığı, iki köşk. Gerisi yaklaşık; modelde "Şematik model · ölçüler yaklaşık" etiketi ve "Model hakkında" kartında ayrıntı.
+- Kullanım: kuş bakışı (sürükle = döndür, iki parmak = yakınlaştır/kaydır, numaraya dokun = o odaya in), yürüme (sürükle = bak, joystick = yürü, yere dokun = oraya git), ◀ ▶ ile ziyaret sırasında odalar, 🔊 oda anlatımı, 📖 oda kartı. Her oda kartında "🧊 3D" düğmesi o odaya götürür.
+- Gerçek taramalar: Sketchfab bağlantıları (Aslanlı Çeşme fotogrametrisi vb.) yazar ve lisansıyla "Model hakkında" kartında; lisansı belirtilmemiş olanlar gömülmedi, yalnızca bağlantı.
+- Çevrimdışı: 3D dosyaları servis çalışanının listesinde.
+- Sonraki 3D adayları: Sevilla Real Alcázar ve Katedral; Nasrî modeline pencere/kafes ayrıntıları, Comares hamamının odaları.
+
 ## Büyük genişleme: coğrafya + tarih, Avrupa ve Asya (karar verildi, sırada)
 Kullanıcının kararları:
 - **Kapsam:** Avrupa + Batı ve Orta Asya (~50 güç): Bizans, Abbasîler, Fâtımîler, Memlükler, Osmanlı, Selçuklular, Safevîler, Moğollar/İlhanlılar, Altın Orda, Timurlular, Frank/Fransa, Kutsal Roma, Papalık, İtalyan şehir devletleri, İngiltere, Macaristan, Polonya, Rus knezlikleri vb.

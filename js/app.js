@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.5.2';
+  const SURUM = '0.5.3';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -241,9 +241,9 @@
     requestAnimationFrame(() => {
       const kap = $('#kart-icerik');
       const hedefY = () => kap.scrollTop + el.getBoundingClientRect().top - kap.getBoundingClientRect().top - 8;
-      kap.scrollTo({ top: hedefY(), behavior: 'smooth' });
+      kap.scrollTop = hedefY();
       // kart açılırken yerleşim değişirse konumu düzelt
-      setTimeout(() => { if (Math.abs(hedefY() - kap.scrollTop) > 12) kap.scrollTo({ top: hedefY() }); }, 700);
+      setTimeout(() => { if (Math.abs(hedefY() - kap.scrollTop) > 4) kap.scrollTop = hedefY(); }, 450);
       el.classList.add('vurgulu'); setTimeout(() => el.classList.remove('vurgulu'), 1600);
     });
   }

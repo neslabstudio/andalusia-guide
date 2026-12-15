@@ -58,6 +58,14 @@
 - Çevrimdışı: 3D dosyaları servis çalışanının listesinde.
 - Sonraki 3D adayları: Sevilla Real Alcázar ve Katedral; Nasrî modeline pencere/kafes ayrıntıları, Comares hamamının odaları.
 
+## Sevilla ve Córdoba (v0.6.0, yayında)
+- Kullanıcı isteği: şimdilik Sevilla ve Córdoba'ya odaklan.
+- `data/yerler/sevilla.json`: Real Alcázar (11 bölüm), Katedral (12 bölüm: avlu, kapılar, Ana Şapel, Kraliyet Şapeli, Murillo, Kolomb'un mezarı, kutsal eşya odaları, Kapitül Salonu), Giralda, Archivo de Indias, Torre del Oro, Plaza de España, Casa de Pilatos, Triana Köprüsü.
+- `data/yerler/cordoba.json`: Mezquita (4 yapım evresi + 6 bölüm), Medînetü'z-Zehrâ, Roma Köprüsü, Calahorra Kulesi, Sinagog. Córdoba rota dışı (Sevilla'dan kesikli çizgi).
+- Kaynak sayfaların yalnızca özetinden okunabilen bilgiler kartlarda "(doğrulanmadı)" etiketli. Bulunamayan: Alcázar'daki Virgen de los Mareantes; Kolomb mezarının tarihi; Triana Köprüsü mühendisleri; Córdoba Alcázar de los Reyes Cristianos (kaynak sayfa açılmadı, kart yok).
+- Tarifa ve Cádiz için araştırma yapıldı ama kartlar yazılmadı (kullanıcı Sevilla/Córdoba'yı öne aldı). Torre Tavira ve Puerta de Tierra sayfaları açılmadı.
+- Sonraki adaylar: Córdoba Alcázar'ı için başka kaynak, Sevilla Alcázar 3D, Tarifa/Cádiz/Ronda/Órgiva kartları, büyük genişleme.
+
 ## Büyük genişleme: coğrafya + tarih, Avrupa ve Asya (karar verildi, sırada)
 Kullanıcının kararları:
 - **Kapsam:** Avrupa + Batı ve Orta Asya (~50 güç): Bizans, Abbasîler, Fâtımîler, Memlükler, Osmanlı, Selçuklular, Safevîler, Moğollar/İlhanlılar, Altın Orda, Timurlular, Frank/Fransa, Kutsal Roma, Papalık, İtalyan şehir devletleri, İngiltere, Macaristan, Polonya, Rus knezlikleri vb.

@@ -1,0 +1,1305 @@
+{
+ "sehir": {
+  "id": "sevilla",
+  "ad": {
+   "tr": "Sevilla (İşbiliye)",
+   "en": "Seville"
+  },
+  "ozet": {
+   "tr": "Guadalquivir kıyısında, Muvahhidlerin Endülüs'teki başkenti, 1248'den sonra Kastilya'nın büyük kenti ve 16. yüzyılda Amerika ticaretinin merkezi. Real Alcázar, Katedral ve Archivo de Indias 1987'den beri birlikte UNESCO Dünya Mirası listesindedir.",
+   "en": "On the Guadalquivir: the Almohad capital in al-Andalus, a great Castilian city after 1248 and in the 16th century the hub of trade with the Americas. The Real Alcázar, the Cathedral and the Archivo de Indias have been a joint UNESCO World Heritage Site since 1987."
+  }
+ },
+ "yerler": [
+  {
+   "id": "real-alcazar",
+   "adYerel": "Real Alcázar de Sevilla",
+   "ad": {
+    "tr": "Sevilla Kraliyet Sarayı (Real Alcázar)",
+    "en": "Royal Alcázar of Seville"
+   },
+   "tur": "saray",
+   "konum": [
+    37.38389,
+    -5.99139
+   ],
+   "donem": {
+    "tr": "913–914'ten 18. yüzyıla; ana saray 1364–1366 (I. Pedro)",
+    "en": "From 913–914 to the 18th century; main palace 1364–1366 (Peter I)"
+   },
+   "yaptiran": {
+    "tr": "III. Abdurrahman, Abbâdîler, Muvahhidler, X. Alfonso, I. Pedro ve sonraki krallar",
+    "en": "Abd al-Rahman III, the Abbadids, the Almohads, Alfonso X, Peter I and later kings"
+   },
+   "ozet": {
+    "tr": "Bin yılı aşkın süredir kullanılan saray. Endülüs, Gotik ve Mudéjar yapılar iç içedir. Üst katları bugün de İspanyol kraliyet ailesinin Sevilla'daki resmî konutudur.",
+    "en": "A palace in use for over a thousand years, where Andalusi, Gothic and Mudéjar buildings interlock. Its upper floors are still the Spanish royal family's official residence in Seville."
+   },
+   "anlatim": {
+    "tr": "913–914'te Kurtuba Emiri III. Abdurrahman burada, bir Vizigot bazilikasının yerinde, bir kale yaptırdı. 11. yüzyılda Sevilla Tavaif kralı el-Mu'temid sarayı genişletti. 1163'te Muvahhid halifesi Ebû Yakub Yusuf burayı bölgedeki ana konutu yaptı; 1169'dan itibaren mimarlar Ahmed bin Baso ve Ali el-Gumarî sarayı büyüttü. 1248'de III. Fernando Sevilla'yı aldı; 1258'de X. Alfonso için Gotik bir saray yapıldı. 1340'taki Salado zaferinden sonra XI. Alfonso Adalet Salonu'nu yaptırdı. Bugün en ünlü bölüm olan Mudéjar sarayını Kastilya Kralı I. Pedro 1360'larda yaptırdı: cephedeki Latince yazıt 1364'ü, Elçiler Salonu'ndaki Arapça yazıt 1366'yı verir. Bu sarayın yapımı için 1356'da daha eski bir Muvahhid sarayı yıkıldı; kalıntıları 1997'de Montería Avlusu'nun altında bulundu. 1503'te Amerika ticaretini yöneten Casa de Contratación'un odaları burada kuruldu. 1755 Lizbon depremi Gotik sarayı büyük ölçüde yıktı. 17. yüzyılda III. Felipe döneminde Vermondo Resta bahçeleri İtalyan Maniyerist üslubunda yeniden düzenledi.",
+    "en": "In 913–914 Abd al-Rahman III, emir of Córdoba, built a fortress here on the site of a Visigothic basilica. In the 11th century al-Mu'tamid, taifa king of Seville, enlarged the palace. In 1163 the Almohad caliph Abu Ya'qub Yusuf made it his main residence in the region; from 1169 the architects Ahmad Ben Baso and Ali al-Ghumari expanded it. In 1248 Ferdinand III took Seville; in 1258 a Gothic palace was built for Alfonso X. After the victory at Río Salado in 1340 Alfonso XI built the Hall of Justice. The most famous part today, the Mudéjar palace, was built by Peter I of Castile in the 1360s: the Latin inscription on its façade gives 1364 and the Arabic inscription in the Hall of the Ambassadors 1366. An older Almohad palace was demolished in 1356 to build it; its remains were found under the Patio de la Montería in 1997. In 1503 the rooms of the Casa de Contratación, which ran trade with the Americas, were set up here. The Lisbon earthquake of 1755 largely destroyed the Gothic palace. In the 17th century, under Philip III, Vermondo Resta redesigned the gardens in an Italian Mannerist style."
+   },
+   "kisiler": [
+    {
+     "ad": "III. Abdurrahman",
+     "rol": {
+      "tr": "913–914'te ilk kaleyi yaptırdı",
+      "en": "Built the first fortress in 913–914"
+     }
+    },
+    {
+     "ad": "el-Mu'temid (Abbâdî)",
+     "rol": {
+      "tr": "11. yüzyılda sarayı genişletti",
+      "en": "Enlarged the palace in the 11th century"
+     }
+    },
+    {
+     "ad": "Ebû Yakub Yusuf; Ahmed bin Baso, Ali el-Gumarî",
+     "rol": {
+      "tr": "Muvahhid halifesi ve mimarları (1163–1169)",
+      "en": "Almohad caliph and his architects (1163–1169)"
+     }
+    },
+    {
+     "ad": "X. Alfonso",
+     "rol": {
+      "tr": "Gotik saray (1258)",
+      "en": "Gothic palace (1258)"
+     }
+    },
+    {
+     "ad": "I. Pedro",
+     "rol": {
+      "tr": "Mudéjar sarayı (1364–1366); yazıtlarda 'Sultan Don Bidru'",
+      "en": "Mudéjar palace (1364–1366); 'Sultan Don Bidru' in the inscriptions"
+     }
+    },
+    {
+     "ad": "V. Carlos ve Portekizli Isabel",
+     "rol": {
+      "tr": "1526'da Elçiler Salonu'nda evlendiler",
+      "en": "Married in the Hall of the Ambassadors in 1526"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Kurtuba Emevîleri → Sevilla Tavaif krallığı → Muvahhidler → Kastilya: dört gücün yapıları aynı duvarlar içinde.",
+     "en": "Córdoba Umayyads → taifa of Seville → Almohads → Castile: four powers' buildings within the same walls."
+    },
+    {
+     "tr": "Hristiyan kral I. Pedro, sarayını Endülüs süsleme geleneğiyle yaptırdı; Elçiler Salonu'nun kapılarını Toledolu ustalar yaptı ve yazıtlar onu 'sultan' diye anar.",
+     "en": "The Christian king Peter I built his palace in the Andalusi decorative tradition; the doors of the Hall of the Ambassadors were made by craftsmen from Toledo, and inscriptions call him 'sultan'."
+    },
+    {
+     "tr": "Casa de Contratación (1503): Kastilya'nın Amerika ticaretini buradan yönettiği kurum.",
+     "en": "Casa de Contratación (1503): the body through which Castile ran its trade with the Americas."
+    }
+   ],
+   "bolumler": [
+    {
+     "id": "giris",
+     "ad": {
+      "tr": "1. Giriş ve avlular",
+      "en": "1. Entrance and courtyards"
+     }
+    },
+    {
+     "id": "pedro",
+     "ad": {
+      "tr": "2. I. Pedro'nun Mudéjar sarayı",
+      "en": "2. Peter I's Mudéjar palace"
+     }
+    },
+    {
+     "id": "gotik",
+     "ad": {
+      "tr": "3. Gotik saray ve bahçeler",
+      "en": "3. Gothic palace and gardens"
+     }
+    }
+   ],
+   "ziyaretNotu": {
+    "tr": "Sıra, kaynak makalenin bölüm sırasıdır; resmî ziyaret yolu değildir. Resmî site okunamadı.",
+    "en": "The order follows the source article, not the official visitor route. The official site could not be read."
+   },
+   "odalar": [
+    {
+     "id": "leon",
+     "bolum": "giris",
+     "ad": {
+      "tr": "Aslan Kapısı (Puerta del León)",
+      "en": "Lion Gate (Puerta del León)"
+     },
+     "aciklama": {
+      "tr": "Ana giriş. Kapının üstündeki aslanlı çini pano 1892'de Manuel Tortosa y Fernández'in tasarımıdır. Yakınındaki Montería Avlusu'nda 1625'te bir tiyatro (Corral de Montería) kurulmuştu; 3 Mayıs 1691'de yandı.",
+      "en": "The main entrance. The tile panel with the lion above it was designed by Manuel Tortosa y Fernández in 1892. Near the Patio de la Montería a theatre (Corral de Montería) was set up in 1625; it burned on 3 May 1691."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Aslan çini panosu",
+        "en": "Lion tile panel"
+       },
+       "tur": {
+        "tr": "çini",
+        "en": "azulejo"
+       },
+       "yapan": "Manuel Tortosa y Fernández",
+       "yil": "1892",
+       "uslup": {
+        "tr": "19. yüzyıl tarihselci",
+        "en": "19th-century historicist"
+       },
+       "aciklama": {
+        "tr": "Haçlı bayrak tutan taçlı aslan.",
+        "en": "A crowned lion holding a cross banner."
+       }
+      }
+     ]
+    },
+    {
+     "id": "justicia",
+     "bolum": "giris",
+     "ad": {
+      "tr": "Adalet Salonu (Sala de la Justicia)",
+      "en": "Hall of Justice (Sala de la Justicia)"
+     },
+     "aciklama": {
+      "tr": "1340 Salado zaferinden sonra XI. Alfonso yaptırdı. Mudéjar ahşap tavanı (artesonado) vardır.",
+      "en": "Built by Alfonso XI after the 1340 victory at Río Salado. It has a Mudéjar wooden ceiling (artesonado)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "yeso",
+     "bolum": "giris",
+     "ad": {
+      "tr": "Alçı Avlusu (Patio del Yeso)",
+      "en": "Court of Plaster (Patio del Yeso)"
+     },
+     "aciklama": {
+      "tr": "12. yüzyıl sonundan kalan Muvahhid avlusu; Ali el-Gumarî'ye atfedilir. 1890'da Francisco María Tubino tarafından bulundu; 1912'de Vega-Inclán Markisi'nin isteğiyle mimar José Gómez Millán restore etti.",
+      "en": "An Almohad courtyard from the late 12th century, attributed to Ali al-Ghumari. Found by Francisco María Tubino in 1890; restored from 1912 by the architect José Gómez Millán for the Marquis of Vega-Inclán."
+     },
+     "eserler": []
+    },
+    {
+     "id": "monteria",
+     "bolum": "giris",
+     "ad": {
+      "tr": "Av Avlusu (Patio de la Montería)",
+      "en": "Hunting Court (Patio de la Montería)"
+     },
+     "aciklama": {
+      "tr": "I. Pedro'nun sarayıyla birlikte 1364'te düzenlendi ve sarayın ana cephesine açılır. Altında 1997'de yaklaşık 1150 tarihli bir Muvahhid sarayının kalıntıları bulundu.",
+      "en": "Laid out with Peter I's palace in 1364; the palace's main façade opens onto it. In 1997 the remains of an Almohad palace from about 1150 were found beneath it."
+     },
+     "eserler": []
+    },
+    {
+     "id": "doncellas",
+     "bolum": "pedro",
+     "ad": {
+      "tr": "Genç Kızlar Avlusu (Patio de las Doncellas)",
+      "en": "Court of the Maidens (Patio de las Doncellas)"
+     },
+     "aciklama": {
+      "tr": "I. Pedro sarayının ana avlusu. Zemin katındaki Arapça yazıtlar Pedro'yu 'Sultan Don Bidru' diye anar. Üst kat V. Carlos döneminde Luis de Vega'nın tasarımıyla 1540–1572 arasında eklendi. 1356–1366'dan kalan bahçe ve havuz, 1581–1584'te Juan Bautista de Zumárraga mermer zemini döşerken toprak altında kaldı; 2002–2005 kazılarıyla (Miguel Ángel Tabales) yeniden ortaya çıkarıldı.",
+      "en": "The main courtyard of Peter I's palace. Arabic inscriptions at ground level call Pedro 'Sultan Don Bidru'. The upper storey was added under Charles V to designs by Luis de Vega, 1540–1572. The garden and pool of 1356–1366 were buried when Juan Bautista de Zumárraga laid the marble floor in 1581–1584; excavations in 2002–2005 (Miguel Ángel Tabales) uncovered them again."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "'Sultan Don Bidru' yazıtları",
+        "en": "'Sultan Don Bidru' inscriptions"
+       },
+       "tur": {
+        "tr": "alçı yazıt",
+        "en": "stucco inscription"
+       },
+       "yil": "1360'lar",
+       "uslup": {
+        "tr": "Mudéjar",
+        "en": "Mudéjar"
+       },
+       "aciklama": {
+        "tr": "Hristiyan bir kralın Arapça yazıtlarda 'sultan' diye anılması, sarayın Endülüs saray geleneğine ne kadar bağlı olduğunu gösterir.",
+        "en": "A Christian king called 'sultan' in Arabic inscriptions shows how closely the palace followed the Andalusi court tradition."
+       }
+      }
+     ]
+    },
+    {
+     "id": "embajadores",
+     "bolum": "pedro",
+     "ad": {
+      "tr": "Elçiler Salonu (Salón de Embajadores)",
+      "en": "Hall of the Ambassadors (Salón de Embajadores)"
+     },
+     "aciklama": {
+      "tr": "Kare planlı, kubbeli taht salonu. Süslemesi Arapça bir yazıta göre 1366'da bitti; kapılarını Toledolu ustalar yaptı. Bugünkü kubbe 1427'de eskisinin yerine yapıldı; üst balkonlar 16. yüzyılda eklendi. 1526'da V. Carlos ile Portekizli Isabel burada evlendi.",
+      "en": "A square, domed throne hall. According to an Arabic inscription its decoration was finished in 1366; its doors were made by craftsmen from Toledo. The present dome replaced the original in 1427; the upper balconies were added in the 16th century. Charles V and Isabella of Portugal married here in 1526."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Kubbe",
+        "en": "Dome"
+       },
+       "tur": {
+        "tr": "ahşap kubbe",
+        "en": "wooden dome"
+       },
+       "yil": "1427",
+       "uslup": {
+        "tr": "Mudéjar",
+        "en": "Mudéjar"
+       },
+       "aciklama": {
+        "tr": "Özgün kubbenin yerine yapılmıştır.",
+        "en": "Built to replace the original dome."
+       }
+      }
+     ]
+    },
+    {
+     "id": "munecas",
+     "bolum": "pedro",
+     "ad": {
+      "tr": "Bebekler Avlusu ve çevresindeki odalar",
+      "en": "Court of the Dolls and surrounding rooms"
+     },
+     "aciklama": {
+      "tr": "Sarayın özel bölümü: Bebekler Avlusu (Patio de las Muñecas), Mağribi Kralların Yatak Odası, Prens Odası ve V. Carlos ile II. Felipe tavanlı salonlar. Okunan kaynakta bu odaların tarih ve yapımcıları verilmemiştir.",
+      "en": "The private part of the palace: the Court of the Dolls, the Bedroom of the Moorish Kings, the Prince's Room and the halls with the ceilings of Charles V and Philip II. The source read gives no dates or makers for these rooms."
+     },
+     "eserler": []
+    },
+    {
+     "id": "contratacion",
+     "bolum": "gotik",
+     "ad": {
+      "tr": "Amiral Dairesi ve Casa de Contratación",
+      "en": "Admiral's Quarters and Casa de Contratación"
+     },
+     "aciklama": {
+      "tr": "1503'te Amerika ticaretini yöneten Casa de Contratación için yapılan odalar. Doğu kanadı 1755 depreminden sonra Sebastian Van der Borcht tarafından yeniden yapıldı.",
+      "en": "Rooms built in 1503 for the Casa de Contratación, which ran trade with the Americas. The east wing was rebuilt by Sebastian Van der Borcht after the 1755 earthquake."
+     },
+     "eserler": []
+    },
+    {
+     "id": "gotik-saray",
+     "bolum": "gotik",
+     "ad": {
+      "tr": "Gotik saray (X. Alfonso)",
+      "en": "Gothic palace (Alfonso X)"
+     },
+     "aciklama": {
+      "tr": "1258'de X. Alfonso için yapıldı; 1755 depreminde büyük ölçüde yıkıldı. Şapel, Büyük Salon, Duvar Halıları Salonu ve Tonozlar Salonu'ndan oluşur.",
+      "en": "Built for Alfonso X in 1258 and largely destroyed in the 1755 earthquake. It comprises the Chapel, the Great Hall, the Tapestry Hall and the Hall of Vaults."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Çiniler",
+        "en": "Tilework"
+       },
+       "tur": {
+        "tr": "çini",
+        "en": "azulejo"
+       },
+       "yapan": "Cristóbal de Augusta",
+       "yil": "16. yy (kaynakta tarih yok)",
+       "uslup": {
+        "tr": "Rönesans",
+        "en": "Renaissance"
+       },
+       "aciklama": {
+        "tr": "Gotik sarayın duvar çinileri.",
+        "en": "Wall tiles of the Gothic palace."
+       }
+      },
+      {
+       "ad": {
+        "tr": "Majolika çini sunak",
+        "en": "Majolica tile altarpiece"
+       },
+       "tur": {
+        "tr": "çini sunak",
+        "en": "tile altarpiece"
+       },
+       "yapan": "Francisco Niculoso 'Pisano'",
+       "uslup": {
+        "tr": "İtalyan Rönesansı etkili majolika",
+        "en": "Italian Renaissance-style majolica"
+       },
+       "aciklama": {
+        "tr": "Katolik Hükümdarlar için yaptığı iki sunaktan biri; kraliyet dairelerinin küçük kilisesinde (bu bölüm üst katta, ayrı biletle).",
+        "en": "One of two altarpieces he made for the Catholic Monarchs; in the oratory of the royal apartments (upper floor, separate ticket)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "padilla",
+     "bolum": "gotik",
+     "ad": {
+      "tr": "Doña María de Padilla Hamamları",
+      "en": "Baths of Doña María de Padilla"
+     },
+     "aciklama": {
+      "tr": "Crucero Avlusu'nun altındaki Gotik çapraz tonozlu sarnıç. Adını I. Pedro'nun sevgilisinden alır, ama kaynak bunun X. Alfonso'nun Gotik sarayına ait olduğunu ve onunla ilgisi olmadığını yazar.",
+      "en": "A cistern with Gothic rib vaults under the Patio del Crucero. It is named after Peter I's mistress, but the source says it belongs to Alfonso X's Gothic palace and has nothing to do with her."
+     },
+     "eserler": []
+    },
+    {
+     "id": "bahceler",
+     "bolum": "gotik",
+     "ad": {
+      "tr": "Bahçeler",
+      "en": "Gardens"
+     },
+     "aciklama": {
+      "tr": "17. yüzyılda III. Felipe döneminde Vermondo Resta İtalyan Maniyerist üslubunda yeniden düzenledi ve Groteskler Galerisi'ni (Galería de Grutesco) yaptı. Merkür Havuzu, Hanımlar Bahçesi ve Şairler Bahçesi başlıca bölümlerdir.",
+      "en": "Redesigned in the 17th century under Philip III by Vermondo Resta in an Italian Mannerist style; he also built the Galería de Grutesco. The Mercury Pool, the Ladies' Garden and the Poets' Garden are the main parts."
+     },
+     "eserler": []
+    }
+   ],
+   "eserler": [],
+   "zaman": {
+    "yil": 1364,
+    "olaylar": [
+     "sevilla-fethi",
+     "salado",
+     "contratacion"
+    ]
+   },
+   "baglantilar": [
+    {
+     "ad": "Real Alcázar de Sevilla (resmî site)",
+     "url": "https://www.alcazarsevilla.org/"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Alcázar of Seville",
+     "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Seville"
+    }
+   ]
+  },
+  {
+   "id": "katedral",
+   "adYerel": "Catedral de Santa María de la Sede",
+   "ad": {
+    "tr": "Sevilla Katedrali",
+    "en": "Seville Cathedral"
+   },
+   "tur": "katedral",
+   "konum": [
+    37.38589,
+    -5.99306
+   ],
+   "donem": {
+    "tr": "1401 kararı, 1402/1433'te başlangıç (kaynaklar farklı); kubbe 1506; Rönesans eklemeleri 1593'e kadar",
+    "en": "Decided 1401, begun 1402/1433 (sources differ); dome 1506; Renaissance additions until 1593"
+   },
+   "yaptiran": {
+    "tr": "Sevilla Katedrali kanonikler meclisi",
+    "en": "The cathedral chapter of Seville"
+   },
+   "ozet": {
+    "tr": "Muvahhid ulu camisinin yerinde yükselen dev Gotik katedral. Avlusu caminin abdest avlusu, çan kulesi Giralda ise caminin minaresidir. Kolomb'un mezarı da buradadır.",
+    "en": "A vast Gothic cathedral on the site of the Almohad great mosque. Its courtyard was the mosque's ablution court and its bell tower, the Giralda, the mosque's minaret. Columbus's tomb is here."
+   },
+   "anlatim": {
+    "tr": "Muvahhidler 1172–1198 arasında mimar Ahmed bin Baso'ya kentin ulu camisini yaptırdı. 1248'deki fetihten sonra cami katedrale çevrildi; 14. yüzyıl depremleri yapıyı yıprattı. 8 Temmuz 1401'de kanonikler yeni bir katedral yapmaya karar verdi. İngilizce Wikipedia çalışmaların 1402'de başladığını yazar; İspanyolca Wikipedia ise 1433'ten önce belgelenmiş bir başlangıç olmadığını söyler. Ustalar arasında Ysambert, Carlín, Juan Normán ve Alonso Rodríguez vardır. Ana kubbe 1506'da bitti ve katedral 1507'de kutsandı; ama 28 Aralık 1511'de fener kulesi ve tonozlar çöktü ve Juan Gil de Hontañón yeniden yaptı. 16. yüzyılda Diego de Riaño, Martín de Gainza, Hernán Ruiz II ve Asensio de Maeda Rönesans bölümlerini ekledi; İspanyolca Wikipedia'ya göre katedral ve ek binaları 1593'te tamamlandı. 80 şapeli ve 80'den fazla vitray penceresi vardır.",
+    "en": "From 1172 to 1198 the Almohads had the architect Ahmad Ibn Baso build the city's great mosque. After the conquest of 1248 it became the cathedral; 14th-century earthquakes damaged it. On 8 July 1401 the chapter decided to build a new cathedral. English Wikipedia says work began in 1402; Spanish Wikipedia says there is no documented start before 1433. Masters included Ysambert, Carlín, Juan Normán and Alonso Rodríguez. The main dome was finished in 1506 and the cathedral consecrated in 1507, but on 28 December 1511 the lantern and vaults collapsed and Juan Gil de Hontañón rebuilt them. In the 16th century Diego de Riaño, Martín de Gainza, Hernán Ruiz II and Asensio de Maeda added the Renaissance parts; according to Spanish Wikipedia the cathedral and its annexes were finished in 1593. It has 80 chapels and more than 80 stained-glass windows."
+   },
+   "kisiler": [
+    {
+     "ad": "Ahmed bin Baso",
+     "rol": {
+      "tr": "Muvahhid ulu camisinin mimarı",
+      "en": "Architect of the Almohad great mosque"
+     }
+    },
+    {
+     "ad": "III. Fernando, X. Alfonso, I. Pedro",
+     "rol": {
+      "tr": "Kraliyet Şapeli'nde gömülü",
+      "en": "Buried in the Royal Chapel"
+     }
+    },
+    {
+     "ad": "Kristof Kolomb",
+     "rol": {
+      "tr": "Mezarı; kalıntılar 1902'de getirildi (İspanyolca Wikipedia)",
+      "en": "His tomb; remains brought in 1902 (Spanish Wikipedia)"
+     }
+    },
+    {
+     "ad": "Hernando Colón",
+     "rol": {
+      "tr": "Kolomb'un oğlu; Biblioteca Colombina'yı bağışladı",
+      "en": "Columbus's son; donated the Biblioteca Colombina"
+     }
+    },
+    {
+     "ad": "Francisco Guerrero, Alonso Lobo",
+     "rol": {
+      "tr": "Katedralin koro şefleri (1574–1599; 1604'ten)",
+      "en": "Choirmasters (1574–1599; from 1604)"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Muvahhid camisinin minaresi Giralda, Marakeş'teki Kutubiye minaresine benzetilerek yapıldı (Sevilla–Fas bağı).",
+     "en": "The minaret, the Giralda, was built to resemble the Koutoubia minaret in Marrakesh (a Seville–Morocco link)."
+    },
+    {
+     "tr": "Amerika ile ilişki: Kolomb'un mezarı ve oğlunun kütüphanesi; Kolomb'un 1504 tarihli 'Kehanetler Kitabı' buradadır.",
+     "en": "Link with the Americas: Columbus's tomb and his son's library, which holds Columbus's 'Book of Prophecies' (1504)."
+    }
+   ],
+   "bolumler": [
+    {
+     "id": "dis",
+     "ad": {
+      "tr": "1. Avlu ve kapılar",
+      "en": "1. Courtyard and doors"
+     }
+    },
+    {
+     "id": "ic",
+     "ad": {
+      "tr": "2. İç mekân ve şapeller",
+      "en": "2. Interior and chapels"
+     }
+    },
+    {
+     "id": "ek",
+     "ad": {
+      "tr": "3. Kutsal eşya odaları, kapitül salonu, hazine",
+      "en": "3. Sacristies, chapter house, treasury"
+     }
+    }
+   ],
+   "ziyaretNotu": {
+    "tr": "Sıra, İspanyolca Wikipedia makalesinin bölüm sırasına yakındır; resmî ziyaret yolu değildir.",
+    "en": "The order roughly follows the Spanish Wikipedia article, not the official visitor route."
+   },
+   "odalar": [
+    {
+     "id": "naranjos",
+     "bolum": "dis",
+     "ad": {
+      "tr": "Portakal Avlusu (Patio de los Naranjos)",
+      "en": "Court of the Oranges"
+     },
+     "aciklama": {
+      "tr": "Muvahhid camisinin abdest avlusu; ortasında bir çeşme, çevresinde portakal ağaçları vardır. Kuzeydoğu kanadında Biblioteca Colombina bulunur.",
+      "en": "The ablution court of the Almohad mosque, with a fountain and orange trees. The Biblioteca Colombina is in the north-east wing."
+     },
+     "eserler": []
+    },
+    {
+     "id": "perdon",
+     "bolum": "dis",
+     "ad": {
+      "tr": "Bağışlanma Kapısı (Puerta del Perdón)",
+      "en": "Door of Forgiveness (Puerta del Perdón)"
+     },
+     "aciklama": {
+      "tr": "Muvahhid camisinin at nalı kemerli girişi; Calle Alemanes'ten avluya açılır. Kapı tokmaklarının kopyaları buradadır, asılları Giralda'dadır.",
+      "en": "The horseshoe-arched entrance of the Almohad mosque, opening from Calle Alemanes into the courtyard. Replicas of its door knockers are here; the originals are in the Giralda."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Pişmiş toprak heykeller",
+        "en": "Terracotta sculptures"
+       },
+       "tur": {
+        "tr": "heykel",
+        "en": "sculpture"
+       },
+       "yapan": "Miguel Perrin",
+       "yil": "16. yy başı",
+       "uslup": {
+        "tr": "Rönesans",
+        "en": "Renaissance"
+       },
+       "aciklama": {
+        "tr": "Alçı süslemeler Bartolomé López'indir (kaynakta yıl yok).",
+        "en": "The stucco work is by Bartolomé López (no year in the source)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "kapilar",
+     "bolum": "dis",
+     "ad": {
+      "tr": "Katedral kapıları",
+      "en": "Cathedral doors"
+     },
+     "aciklama": {
+      "tr": "Vaftiz Kapısı (15. yy, Lorenzo Mercadante atölyesi), Doğuş Kapısı (Pedro Millán), Çanlar Kapısı (Lope Marín, 1548), Değnekler Kapısı (Lope Marín 1548; Miguel Perrin'in Müneccimlerin Tapınması kabartması 1520), Göğe Alınış Kapısı (Ricardo Bellver kabartması, 1877–1898), Sığınak Kapısı (Pedro Sánchez Falconete, 17. yy sonu), San Cristóbal Kapısı (Adolfo Fernández Casanova; ilk tasarım Demetrio de los Ríos, 1866).",
+      "en": "Door of Baptism (15th c., workshop of Lorenzo Mercadante), Door of the Nativity (Pedro Millán), Door of the Bells (Lope Marín, 1548), Door of the Sticks (Lope Marín 1548; Miguel Perrin's Adoration relief 1520), Door of the Assumption (relief by Ricardo Bellver, 1877–1898), Door of Sanctuary (Pedro Sánchez Falconete, late 17th c.), Door of St Christopher (Adolfo Fernández Casanova; first design by Demetrio de los Ríos, 1866)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "capilla-mayor",
+     "bolum": "ic",
+     "ad": {
+      "tr": "Ana Şapel ve büyük sunak",
+      "en": "Main Chapel and high altarpiece"
+     },
+     "aciklama": {
+      "tr": "Büyük sunak (retablo) 1482'de başladı.",
+      "en": "The great altarpiece (retablo) was begun in 1482."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Büyük sunak",
+        "en": "High altarpiece"
+       },
+       "tur": {
+        "tr": "yaldızlı ahşap sunak",
+        "en": "gilded wooden altarpiece"
+       },
+       "yapan": "Tasarım: Pieter Dancart (ö. 1487) ve ardılları",
+       "yil": "1482; orta bölüm 1526; yanlar 1550–1594",
+       "uslup": {
+        "tr": "Geç Gotik",
+        "en": "Late Gothic"
+       },
+       "aciklama": {
+        "tr": "Dancart öldüğünde yarımdı; tamamlanması bir yüzyıldan uzun sürdü.",
+        "en": "Unfinished when Dancart died; completing it took more than a century."
+       }
+      }
+     ]
+    },
+    {
+     "id": "real",
+     "bolum": "ic",
+     "ad": {
+      "tr": "Kraliyet Şapeli (Capilla Real)",
+      "en": "Royal Chapel (Capilla Real)"
+     },
+     "aciklama": {
+      "tr": "1551–1575'te yapıldı. III. Fernando, X. Alfonso ve I. Pedro burada gömülüdür.",
+      "en": "Built 1551–1575. Ferdinand III, Alfonso X and Peter I are buried here."
+     },
+     "eserler": []
+    },
+    {
+     "id": "san-antonio",
+     "bolum": "ic",
+     "ad": {
+      "tr": "San Antonio Şapeli (vaftizhane)",
+      "en": "Chapel of St Anthony (baptistery)"
+     },
+     "aciklama": {
+      "tr": "Murillo'nun büyük tablosunun bulunduğu şapel.",
+      "en": "The chapel with Murillo's great painting."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Padovalı Aziz Antonius'un Görüşü",
+        "en": "The Vision of St Anthony"
+       },
+       "tur": {
+        "tr": "tuval üzerine yağlıboya",
+        "en": "oil on canvas"
+       },
+       "yapan": "Bartolomé Esteban Murillo",
+       "yil": "1656",
+       "uslup": {
+        "tr": "Barok (Sevilla okulu)",
+        "en": "Baroque (Seville school)"
+       },
+       "aciklama": {
+        "tr": "1874'te bir parçası çalındı, bulundu ve 1875'te Salvador Martínez Cubells tarafından onarıldı.",
+        "en": "A piece was stolen in 1874, recovered and restored in 1875 by Salvador Martínez Cubells."
+       }
+      }
+     ]
+    },
+    {
+     "id": "pilar",
+     "bolum": "ic",
+     "ad": {
+      "tr": "Pilar Meryemi Şapeli",
+      "en": "Chapel of the Virgin of the Pillar"
+     },
+     "aciklama": {
+      "tr": "Pedro Millán'ın heykeli.",
+      "en": "With Pedro Millán's sculpture."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Pilar Meryemi",
+        "en": "Virgin of the Pillar"
+       },
+       "tur": {
+        "tr": "heykel",
+        "en": "sculpture"
+       },
+       "yapan": "Pedro Millán",
+       "yil": "yaklaşık 1500",
+       "uslup": {
+        "tr": "Geç Gotik",
+        "en": "Late Gothic"
+       },
+       "aciklama": {
+        "tr": "Sevilla'da Gotik'ten Rönesans'a geçiş heykelinin örneklerinden.",
+        "en": "An example of Seville sculpture at the transition from Gothic to Renaissance."
+       }
+      }
+     ]
+    },
+    {
+     "id": "kolomb",
+     "bolum": "ic",
+     "ad": {
+      "tr": "Kolomb'un mezarı",
+      "en": "Tomb of Columbus"
+     },
+     "aciklama": {
+      "tr": "Transeptin sağ kolunda. İspanyolca Wikipedia'ya göre Kolomb'un kalıntıları 1902'de buraya getirildi. Oğlu Diego Colón da katedralde gömülüdür.",
+      "en": "In the right arm of the transept. According to Spanish Wikipedia Columbus's remains were brought here in 1902. His son Diego Colón is also buried in the cathedral."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Kolomb'un mezar anıtı",
+        "en": "Columbus's funerary monument"
+       },
+       "tur": {
+        "tr": "anıt mezar",
+        "en": "funerary monument"
+       },
+       "yapan": "Arturo Mélida",
+       "yil": "okunan kaynakta tarih yok",
+       "uslup": {
+        "tr": "19. yüzyıl tarihselci",
+        "en": "19th-century historicist"
+       },
+       "aciklama": {
+        "tr": "Transeptin sağ kolundaki anıt mezar; okunan kaynakta tarihi verilmemiştir.",
+        "en": "Funerary monument in the right arm of the transept; the source read gives no date."
+       }
+      }
+     ]
+    },
+    {
+     "id": "vitray",
+     "bolum": "ic",
+     "ad": {
+      "tr": "Vitraylar ve orglar",
+      "en": "Stained glass and organs"
+     },
+     "aciklama": {
+      "tr": "14.–20. yüzyıllardan 80'den fazla vitray: Enrique Alemán 17 pencere (1475–1485), Arnao de Flandes 29 pencere, Vicente Menardo gül pencere (1557). İkiz orglar 1901–1903'te Aquilino Amezua tarafından yapıldı.",
+      "en": "Over 80 windows from the 14th–20th centuries: Enrique Alemán 17 windows (1475–1485), Arnao de Flandes 29 windows, Vicente Menardo the rose window (1557). The twin organs were built by Aquilino Amezua in 1901–1903."
+     },
+     "eserler": []
+    },
+    {
+     "id": "sacristia-mayor",
+     "bolum": "ek",
+     "ad": {
+      "tr": "Büyük Kutsal Eşya Odası (Sacristía Mayor)",
+      "en": "Main Sacristy (Sacristía Mayor)"
+     },
+     "aciklama": {
+      "tr": "Diego de Riaño'nun tasarladığı, Yunan haçı planlı Rönesans (Plateresk) oda. Kubbesinde Kıyamet Günü kabartması vardır.",
+      "en": "A Renaissance (Plateresque) room on a Greek-cross plan designed by Diego de Riaño. Its dome carries a carved Last Judgment."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Arfe'nin gümüş kutsal ekmek kabı (custodia)",
+        "en": "Arfe's silver monstrance (custodia)"
+       },
+       "tur": {
+        "tr": "gümüş işi",
+        "en": "silverwork"
+       },
+       "yapan": "Juan de Arfe",
+       "yil": "1580–1587",
+       "uslup": {
+        "tr": "Rönesans",
+        "en": "Renaissance"
+       },
+       "aciklama": {
+        "tr": "3,25 m yüksekliğinde, yaklaşık 350 kg gümüş. Hazinede ayrıca 13. yüzyıldan Alfonso levhaları (Tablas alfonsíes) vardır.",
+        "en": "3.25 m high, about 350 kg of silver. The treasury also holds the 13th-century Tablas alfonsíes."
+       }
+      }
+     ]
+    },
+    {
+     "id": "calices",
+     "bolum": "ek",
+     "ad": {
+      "tr": "Kadehler Kutsal Eşya Odası (Sacristía de los Cálices)",
+      "en": "Sacristy of the Chalices"
+     },
+     "aciklama": {
+      "tr": "1509'da Alonso Rodríguez başladı, Diego de Riaño yeniden tasarladı, Martín de Gainza 1537'de bitirdi. Burada sergilenen ressamlar arasında Zurbarán, Goya, Alejo Fernández, Luis Tristán, Juan Sánchez de Castro, Mattia Preti ve Jacob Jordaens vardır.",
+      "en": "Begun by Alonso Rodríguez in 1509, redesigned by Diego de Riaño and finished by Martín de Gainza in 1537. Painters shown here include Zurbarán, Goya, Alejo Fernández, Luis Tristán, Juan Sánchez de Castro, Mattia Preti and Jacob Jordaens."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Santa Justa ve Santa Rufina",
+        "en": "Saints Justa and Rufina"
+       },
+       "tur": {
+        "tr": "tuval üzerine yağlıboya",
+        "en": "oil on canvas"
+       },
+       "yapan": "Francisco de Goya",
+       "uslup": {
+        "tr": "Geç 18. yüzyıl",
+        "en": "Late 18th century"
+       },
+       "aciklama": {
+        "tr": "Sevilla'nın koruyucu azizeleri. Kaynakta tablonun yılı verilmemiştir. Aynı azizeleri, arkalarında Giralda ile gösteren bir pano Hernando de Esturmio'nun eseri olarak Evangelistler Şapeli'ndedir.",
+        "en": "Seville's patron saints. The source gives no year for the painting. A panel showing the same saints with the Giralda behind them, by Hernando de Esturmio, is in the Chapel of the Evangelists."
+       }
+      }
+     ]
+    },
+    {
+     "id": "capitular",
+     "bolum": "ek",
+     "ad": {
+      "tr": "Kapitül Salonu (Sala Capitular)",
+      "en": "Chapter House (Sala Capitular)"
+     },
+     "aciklama": {
+      "tr": "Eliptik planlı salon; Hernán Ruiz II başladı, Asensio de Maeda 1592'de bitirdi. Ön salonu (Antecabildo) 1564'te Hernán Ruiz II tasarladı.",
+      "en": "An elliptical hall begun by Hernán Ruiz II and finished by Asensio de Maeda in 1592. Its anteroom (Antecabildo) was designed by Hernán Ruiz II in 1564."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Tavan resimleri: beş erdem",
+        "en": "Ceiling paintings: the five virtues"
+       },
+       "tur": {
+        "tr": "resim",
+        "en": "painting"
+       },
+       "yapan": "Pablo de Céspedes",
+       "yil": "1592",
+       "uslup": {
+        "tr": "Maniyerizm",
+        "en": "Mannerism"
+       },
+       "aciklama": {
+        "tr": "Tavandaki erdem alegorileri.",
+        "en": "Allegories of the virtues on the ceiling."
+       }
+      },
+      {
+       "ad": {
+        "tr": "Kubbe: sekiz Sevillalı aziz ve Lekesiz Meryem",
+        "en": "Dome: eight Sevillian saints and the Immaculate Conception"
+       },
+       "tur": {
+        "tr": "resim",
+        "en": "painting"
+       },
+       "yapan": "Bartolomé Esteban Murillo",
+       "uslup": {
+        "tr": "Barok",
+        "en": "Baroque"
+       },
+       "aciklama": {
+        "tr": "Ortada büyük bir Inmaculada.",
+        "en": "A large Inmaculada in the centre."
+       }
+      }
+     ]
+    }
+   ],
+   "eserler": [],
+   "zaman": {
+    "yil": 1401,
+    "olaylar": [
+     "sevilla-fethi",
+     "kolomb",
+     "contratacion"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Seville Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Seville_Cathedral"
+    },
+    {
+     "ad": "Wikipedia (ES): Catedral de Sevilla",
+     "url": "https://es.wikipedia.org/wiki/Catedral_de_Sevilla"
+    }
+   ]
+  },
+  {
+   "id": "giralda",
+   "adYerel": "La Giralda",
+   "ad": {
+    "tr": "Giralda (minare ve çan kulesi)",
+    "en": "The Giralda (minaret and bell tower)"
+   },
+   "tur": "katedral",
+   "konum": [
+    37.386194,
+    -5.992417
+   ],
+   "donem": {
+    "tr": "Minare 1184–1198 (Muvahhid); çan katı 1558–1568 (Rönesans)",
+    "en": "Minaret 1184–1198 (Almohad); belfry 1558–1568 (Renaissance)"
+   },
+   "yaptiran": {
+    "tr": "Muvahhid halifesi Ebû Yakub Yusuf; çan katı: Sevilla Katedrali",
+    "en": "Almohad caliph Abu Ya'qub Yusuf; belfry: Seville Cathedral"
+   },
+   "ozet": {
+    "tr": "Muvahhid ulu camisinin minaresi; üstüne 16. yüzyılda Rönesans bir çan katı ve Giraldillo rüzgârgülü eklendi.",
+    "en": "The Almohad great mosque's minaret, crowned in the 16th century with a Renaissance belfry and the Giraldillo weathervane."
+   },
+   "anlatim": {
+    "tr": "Minare 1184'te başladı; halife ve mimar Ahmed bin Baso aynı yıl ölünce iş durdu, 1188'de yeniden başladı ve 10 Mart 1198'de dört yaldızlı küreyle tamamlandı. Taş kaideyi Ahmed bin Baso, tuğla gövdeyi Ali el-Gumarî, üst gövdeyi Ebu'l-Leys es-Sıkıllî yaptı. Ana gövde 50,51 m, taban 13,6 m karedir. İçeride basamak yerine 35 rampa, yedi tonozlu odanın çevresinden yukarı çıkar; bir tarihçiye göre hayvanların da çıkabileceği genişlikte yapıldı. Küreler 1356 depreminde düştü (Katedral makalesi 1365 der). 1558–1568'de Hernán Ruiz II Rönesans çan katını ekledi; üzerinde Süleyman'ın Meselleri 18'den 'Turris fortissima' yazısı vardır. 1568'de takılan Giraldillo rüzgârgülünü Luis de Vargas tasarladı, Juan Bautista Vázquez el Viejo modelledi, Bartolomé Morel döktü; yaklaşık 4 m ve 1.500 kg'dır. Toplam yükseklik kaynaklarda 95–96 m ile 105 m arasında farklı verilir.",
+    "en": "The minaret was begun in 1184; work stopped when the caliph and the architect Ahmad Ibn Baso died that year, resumed in 1188 and was finished on 10 March 1198 with four gilded spheres. Ibn Baso built the stone base, 'Ali al-Ghumari the brick shaft and Abu Layth al-Siqilli the upper shaft. The main shaft is 50.51 m and the base 13.6 m square. Inside, 35 ramps instead of stairs climb around seven vaulted rooms; a chronicler says they were wide enough for animals. The spheres fell in the 1356 earthquake (the Cathedral article says 1365). In 1558–1568 Hernán Ruiz II added the Renaissance belfry, inscribed 'Turris fortissima' from Proverbs 18. The Giraldillo weathervane, set up in 1568, was designed by Luis de Vargas, modelled by Juan Bautista Vázquez the Elder and cast by Bartolomé Morel; it is about 4 m tall and weighs 1,500 kg. Sources give the total height variously as 95–96 m or 105 m."
+   },
+   "kisiler": [
+    {
+     "ad": "Ahmed bin Baso, Ali el-Gumarî, Ebu'l-Leys es-Sıkıllî",
+     "rol": {
+      "tr": "Minarenin ustaları",
+      "en": "Builders of the minaret"
+     }
+    },
+    {
+     "ad": "Hernán Ruiz II",
+     "rol": {
+      "tr": "Rönesans çan katı",
+      "en": "Renaissance belfry"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Marakeş'teki Kutubiye minaresine benzetilerek yapıldı; Muvahhid devleti Fas ile Endülüs'ü birlikte yönetiyordu.",
+     "en": "Built to resemble the Koutoubia minaret in Marrakesh; the Almohad state ruled Morocco and al-Andalus together."
+    },
+    {
+     "tr": "Kulede, Torres Balbás'ın saydığı 92 yeniden kullanılmış Emevî sütun başlığı vardır: Kurtuba'nın mirası Sevilla'da.",
+     "en": "The tower holds 92 reused Umayyad capitals (Torres Balbás's count): Córdoba's legacy in Seville."
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Giraldillo",
+      "en": "Giraldillo"
+     },
+     "tur": {
+      "tr": "bronz rüzgârgülü",
+      "en": "bronze weathervane"
+     },
+     "yapan": "Luis de Vargas, Juan Bautista Vázquez el Viejo, Bartolomé Morel",
+     "yil": "1568",
+     "uslup": {
+      "tr": "Rönesans",
+      "en": "Renaissance"
+     },
+     "aciklama": {
+      "tr": "Bayrak direği tutan kadın figürü; büyük olasılıkla Pallas Athena örnek alındı. 1999'da restorasyon için indirildi, 2005'te yerine kondu.",
+      "en": "A woman holding a flagpole, probably modelled on Pallas Athena. Removed for restoration in 1999 and reinstalled in 2005."
+     }
+    }
+   ],
+   "zaman": {
+    "yil": 1198,
+    "olaylar": [
+     "alarcos",
+     "sevilla-fethi"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Giralda",
+     "url": "https://en.wikipedia.org/wiki/Giralda"
+    },
+    {
+     "ad": "Wikipedia (EN): Seville Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Seville_Cathedral"
+    }
+   ]
+  },
+  {
+   "id": "archivo-indias",
+   "adYerel": "Archivo General de Indias",
+   "ad": {
+    "tr": "Hint Adaları Genel Arşivi",
+    "en": "General Archive of the Indies"
+   },
+   "tur": "muze",
+   "konum": [
+    37.384,
+    -5.992
+   ],
+   "donem": {
+    "tr": "Bina 1584–1646; arşiv 1785",
+    "en": "Building 1584–1646; archive 1785"
+   },
+   "yaptiran": {
+    "tr": "II. Felipe (Lonja); III. Carlos (arşiv)",
+    "en": "Philip II (Lonja); Charles III (archive)"
+   },
+   "ozet": {
+    "tr": "Tüccar borsası (Lonja) olarak yapılan Rönesans binası; 1785'ten beri İspanya'nın Amerika ve Filipinler'le ilgili belgelerinin arşivi.",
+    "en": "A Renaissance building made as the merchants' exchange (Lonja); since 1785 the archive of Spain's documents on the Americas and the Philippines."
+   },
+   "anlatim": {
+    "tr": "1572'de II. Felipe, El Escorial'ın mimarı Juan de Herrera'dan bir tüccar borsası tasarlamasını istedi. Yapım 1584'te Juan de Mijares yönetiminde başladı, 1609–1630 arasında Miguel de Zumárraga sürdürdü ve Pedro Sánchez Falconete 1646'da bitirdi. 1649 vebasından sonra tüccarlar binayı bıraktı; 1660–1674 arasında bir salon Murillo'nun resim akademisi olarak kullanıldı. 1785'te III. Carlos, Juan Bautista Muñoz'un önerisiyle Amerika belgelerini burada topladı; ilk belgeler Ekim 1785'te geldi. Arşivde yaklaşık 9 km raf, 43.000 cilt ve 80 milyon sayfa belge vardır; aralarında Kolomb'un seyir defteri, Papa'nın Inter caetera fermanı ve Cervantes'in iş başvurusu bulunur.",
+    "en": "In 1572 Philip II asked Juan de Herrera, architect of El Escorial, to design a merchants' exchange. Construction began in 1584 under Juan de Mijares, continued under Miguel de Zumárraga from 1609 to 1630, and Pedro Sánchez Falconete finished it in 1646. After the plague of 1649 the merchants left; from 1660 to 1674 a room was used as Murillo's painting academy. In 1785 Charles III, on Juan Bautista Muñoz's proposal, gathered the documents on the Americas here; the first arrived in October 1785. The archive holds about 9 km of shelving, 43,000 volumes and 80 million pages, including Columbus's log, the papal bull Inter caetera and Cervantes's job application."
+   },
+   "kisiler": [
+    {
+     "ad": "Juan de Herrera",
+     "rol": {
+      "tr": "Mimar",
+      "en": "Architect"
+     }
+    },
+    {
+     "ad": "Murillo",
+     "rol": {
+      "tr": "1660–1674 resim akademisi",
+      "en": "Painting academy 1660–1674"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "İspanya'nın Amerika ve Asya'daki (Filipinler) yönetiminin belgesel hafızası.",
+     "en": "The documentary memory of Spain's rule in the Americas and Asia (the Philippines)."
+    }
+   ],
+   "eserler": [],
+   "zaman": {
+    "yil": 1785,
+    "olaylar": [
+     "contratacion",
+     "contratacion-kadiz"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): General Archive of the Indies",
+     "url": "https://en.wikipedia.org/wiki/General_Archive_of_the_Indies"
+    }
+   ]
+  },
+  {
+   "id": "torre-del-oro",
+   "adYerel": "Torre del Oro",
+   "ad": {
+    "tr": "Altın Kule (Torre del Oro)",
+    "en": "Tower of Gold (Torre del Oro)"
+   },
+   "tur": "kale",
+   "konum": [
+    37.38244,
+    -5.99647
+   ],
+   "donem": {
+    "tr": "1220–1221 (Muvahhid); 14. yy ikinci kat; 1760 üst bölüm",
+    "en": "1220–1221 (Almohad); 14th-c. second level; 1760 top"
+   },
+   "yaptiran": {
+    "tr": "Muvahhid valisi Ebu'l-Ulâ",
+    "en": "Almohad governor Abu l-Ula"
+   },
+   "ozet": {
+    "tr": "Guadalquivir kıyısındaki on iki köşeli Muvahhid gözetleme kulesi; bugün içinde denizcilik aletleri sergisi vardır.",
+    "en": "A twelve-sided Almohad watchtower on the Guadalquivir; it now houses a display of navigation instruments."
+   },
+   "anlatim": {
+    "tr": "1220–1221'de Muvahhid valisi Ebu'l-Ulâ yaptırdı. Arenal bölgesini korur ve bir surla Gümüş Kule'ye (Torre de la Plata) bağlanırdı. Nehrin karşı kıyısına bir zincir gerilerek gemilerin geçişi engellenirdi; bu zincir 1248'de Ramón de Bonifaz'ın Kastilya donanmasına karşı kullanıldı. İkinci kat (yaklaşık 8 m) 14. yüzyılda I. Pedro'ya atfedilir ve arkeoloji bunu destekler. 1755 depreminde zarar gördü; 1760'ta Sebastian Van der Borcht üstteki yuvarlak bölümü yaptı. Ortaçağda hapishane olarak da kullanıldı. Adı, harç, kireç ve preslenmiş samandan yapılmış duvarlarının altın gibi parlamasından gelir.",
+    "en": "Built in 1220–1221 by the Almohad governor Abu l-Ula. It guarded the Arenal and was linked by a wall to the Torre de la Plata. A chain stretched to the far bank blocked ships; it was used in 1248 against Ramón de Bonifaz's Castilian fleet. The second level (about 8 m) is attributed to Peter I in the 14th century, which archaeology supports. Damaged in the 1755 earthquake, it received its round top from Sebastian Van der Borcht in 1760. It was also a prison in the Middle Ages. Its name comes from the golden shine of its walls of mortar, lime and pressed hay."
+   },
+   "kisiler": [
+    {
+     "ad": "Ramón de Bonifaz",
+     "rol": {
+      "tr": "1248'de Kastilya donanmasının komutanı",
+      "en": "Commander of the Castilian fleet in 1248"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "1248 Sevilla kuşatması: Kastilya'nın deniz gücü Muvahhid nehir savunmasına karşı.",
+     "en": "The 1248 siege of Seville: Castilian sea power against the Almohad river defences."
+    },
+    {
+     "tr": "1992'de Lizbon'daki Belém Kulesi ile kardeş anıt ilan edildi.",
+     "en": "Twinned with Lisbon's Belém Tower in 1992."
+    }
+   ],
+   "eserler": [],
+   "zaman": {
+    "yil": 1221,
+    "olaylar": [
+     "sevilla-fethi"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Torre del Oro",
+     "url": "https://en.wikipedia.org/wiki/Torre_del_Oro"
+    }
+   ]
+  },
+  {
+   "id": "plaza-espana",
+   "adYerel": "Plaza de España",
+   "ad": {
+    "tr": "İspanya Meydanı (Plaza de España)",
+    "en": "Plaza de España"
+   },
+   "tur": "manzara",
+   "konum": [
+    37.37694,
+    -5.98694
+   ],
+   "donem": {
+    "tr": "1928 (1929 İbero-Amerikan Sergisi için)",
+    "en": "1928 (for the 1929 Ibero-American Exposition)"
+   },
+   "yaptiran": {
+    "tr": "Mimar Aníbal González; XIII. Alfonso",
+    "en": "Architect Aníbal González; Alfonso XIII"
+   },
+   "ozet": {
+    "tr": "1929 sergisi için yapılan yarım daire biçimli dev meydan; her İspanyol ili için çinili bir niş vardır.",
+    "en": "A huge semicircular plaza built for the 1929 exhibition, with a tiled alcove for each Spanish province."
+   },
+   "anlatim": {
+    "tr": "Aníbal González'in 1929 İbero-Amerikan Sergisi için tasarladığı yapı; Rönesans, Barok ve Yeni-Mudéjar öğelerini 1920'lerin Art Deco'suyla karıştıran İspanyol Bölgeselcilik üslubundadır. Yarım daire biçimli binanın önündeki kanalın üstündeki dört köprü İspanya'nın eski krallıklarını simgeler. Duvar boyunca her il için çinili bir niş vardır. Ortada Vicente Traver'in çeşmesi durur. Çevresindeki María Luisa Parkı'nı Jean-Claude Nicolas Forestier düzenledi. 2007–2010'da restore edildi. Lawrence of Arabia ve Star Wars: Klonların Saldırısı burada çekildi.",
+    "en": "Designed by Aníbal González for the 1929 Ibero-American Exposition in the Spanish Regionalist style, mixing Renaissance, Baroque and Neo-Mudéjar elements with 1920s Art Deco. Four bridges over the canal in front of the semicircular building represent the old kingdoms of Spain. Along the wall is a tiled alcove for each province. Vicente Traver's fountain stands in the centre. The surrounding María Luisa Park was laid out by Jean-Claude Nicolas Forestier. Restored in 2007–2010. Lawrence of Arabia and Star Wars: Attack of the Clones were filmed here."
+   },
+   "kisiler": [
+    {
+     "ad": "Aníbal González",
+     "rol": {
+      "tr": "Mimar",
+      "en": "Architect"
+     }
+    }
+   ],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Plaza de España, Seville",
+     "url": "https://en.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a,_Seville"
+    }
+   ]
+  },
+  {
+   "id": "casa-pilatos",
+   "adYerel": "Casa de Pilatos",
+   "ad": {
+    "tr": "Pilatus'un Evi (Casa de Pilatos)",
+    "en": "Pilate's House (Casa de Pilatos)"
+   },
+   "tur": "saray",
+   "konum": [
+    37.3899,
+    -5.98711
+   ],
+   "donem": {
+    "tr": "1483'ten 16. yüzyıla",
+    "en": "1483 to the 16th century"
+   },
+   "yaptiran": {
+    "tr": "Pedro Enríquez de Quiñones ve Catalina de Rivera; oğulları Tarifa Markisi Fadrique Enríquez de Rivera",
+    "en": "Pedro Enríquez de Quiñones and Catalina de Rivera; their son Fadrique Enríquez de Rivera, Marquis of Tarifa"
+   },
+   "ozet": {
+    "tr": "İtalyan Rönesansı ile Mudéjar'ı birleştiren saray; Endülüs sarayının ilk örneği sayılır. Medinaceli dükleri ailesinin konutudur.",
+    "en": "A palace combining the Italian Renaissance with Mudéjar; considered the prototype of the Andalusian palace. Residence of the Dukes of Medinaceli."
+   },
+   "anlatim": {
+    "tr": "1483'te Endülüs valisi Pedro Enríquez de Quiñones ve eşi Catalina de Rivera başladı; oğulları, 1. Tarifa Markisi Fadrique Enríquez de Rivera bitirdi. Fadrique'nin 1519'daki Kudüs hacı yolculuğu evin 'Pilatus'un Evi' adını almasına yol açtı; 1521'de evin Kırbaçlama Şapeli'nden başlayan bir Haç Yolu başlattı. Odaların İsa'nın Çilesi'ne göre adlandırılması semboliktir, tarihî değildir. 16. yüzyılda Napoli Valisi Pedro Afán de Ribera, mimar Benvenuto Tortello'ya evi Mudéjar odaları koruyarak yeniden yaptırdı. 1530'larda Diego ve Juan Pulido kardeşler yaklaşık 150 çini deseni yaptı.",
+    "en": "Begun in 1483 by Pedro Enríquez de Quiñones, governor of Andalusia, and his wife Catalina de Rivera; finished by their son Fadrique Enríquez de Rivera, 1st Marquis of Tarifa. Fadrique's pilgrimage to Jerusalem in 1519 led to the name 'Pilate's House'; in 1521 he started a Way of the Cross from the house's Chapel of the Flagellation. Naming rooms after the Passion is symbolic, not historical. In the 16th century Pedro Afán de Ribera, Viceroy of Naples, had the architect Benvenuto Tortello rebuild the house while keeping the Mudéjar rooms. In the 1530s the brothers Diego and Juan Pulido made about 150 tile designs."
+   },
+   "kisiler": [
+    {
+     "ad": "Fadrique Enríquez de Rivera",
+     "rol": {
+      "tr": "1. Tarifa Markisi; 1519 Kudüs hacı yolculuğu",
+      "en": "1st Marquis of Tarifa; Jerusalem pilgrimage, 1519"
+     }
+    },
+    {
+     "ad": "Pedro Afán de Ribera",
+     "rol": {
+      "tr": "Napoli Valisi; İtalyan Rönesansı yeniden yapımı",
+      "en": "Viceroy of Naples; Italian Renaissance rebuilding"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Napoli ve Cenova ile sanat bağı: mermer kapı Cenovalı Antonio Maria Aprile'nin tasarımı (1529), avluda Roma büstleri.",
+     "en": "Artistic ties with Naples and Genoa: the marble gate was designed by the Genoese Antonio Maria Aprile (1529), and Roman busts fill the courtyard."
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Pietà",
+      "en": "Pietà"
+     },
+     "tur": {
+      "tr": "resim",
+      "en": "painting"
+     },
+     "yapan": "Sebastiano del Piombo",
+     "uslup": {
+      "tr": "İtalyan Yüksek Rönesansı",
+      "en": "Italian High Renaissance"
+     },
+     "aciklama": {
+      "tr": "Üst katta.",
+      "en": "On the upper floor."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Herkül'ün Yüceltilmesi (tavan)",
+      "en": "Apotheosis of Hercules (ceiling)"
+     },
+     "tur": {
+      "tr": "tavan resmi",
+      "en": "ceiling painting"
+     },
+     "yapan": "Francisco Pacheco",
+     "yil": "1603–1604",
+     "uslup": {
+      "tr": "Maniyerizm / erken Barok",
+      "en": "Mannerism / early Baroque"
+     },
+     "aciklama": {
+      "tr": "Kule kanadındaki odada.",
+      "en": "In the tower-wing room."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Avludaki Roma büstleri",
+      "en": "Roman busts in the courtyard"
+     },
+     "tur": {
+      "tr": "mermer büst",
+      "en": "marble busts"
+     },
+     "yil": "Roma dönemi",
+     "uslup": {
+      "tr": "Roma",
+      "en": "Roman"
+     },
+     "aciklama": {
+      "tr": "Kaynak sayıyı bir yerde 24, başka bir yerde 25 olarak verir; ayrıca MÖ 5. yüzyıldan bir Yunan büstü ve 16. yüzyıldan bir V. Carlos büstü vardır.",
+      "en": "The source gives 24 in one place and 25 in another; there is also a 5th-century BC Greek bust and a 16th-century bust of Charles V."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Diğer resimler",
+      "en": "Other paintings"
+     },
+     "tur": {
+      "tr": "resim",
+      "en": "paintings"
+     },
+     "yapan": "Goya, Luca Giordano, Giuseppe Recco",
+     "aciklama": {
+      "tr": "Goya'nın küçük bir boğa güreşi resmi, kütüphanede Luca Giordano'nun üç eseri, yemek odasında Recco'nun natürmortu.",
+      "en": "A small bullfight by Goya, three works by Luca Giordano in the library, a still life by Recco in the dining room."
+     }
+    }
+   ],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Casa de Pilatos",
+     "url": "https://en.wikipedia.org/wiki/Casa_de_Pilatos"
+    }
+   ]
+  },
+  {
+   "id": "triana",
+   "adYerel": "Puente de Isabel II (Puente de Triana)",
+   "ad": {
+    "tr": "Triana Köprüsü",
+    "en": "Triana Bridge"
+   },
+   "tur": "kopru",
+   "konum": [
+    37.386222,
+    -6.002333
+   ],
+   "donem": {
+    "tr": "1852",
+    "en": "1852"
+   },
+   "yaptiran": {
+    "tr": "II. Isabel dönemi",
+    "en": "Reign of Isabella II"
+   },
+   "ozet": {
+    "tr": "Sevilla'nın ilk sağlam köprüsü (1852); merkezi Triana mahallesine bağlar.",
+    "en": "Seville's first solid bridge (1852), linking the centre to Triana."
+   },
+   "anlatim": {
+    "tr": "II. Isabel döneminde yapıldı ve 1852'de açıldı. Yerini aldığı yüzer köprünün 12. yüzyılda, Endülüs döneminde kurulduğu ve onarılarak yaklaşık yedi yüzyıl kullanıldığı söylenir. Demir kemerli köprü 149 m uzunluğundadır. Okunan kaynak köprünün mühendislerini adlandırmaz.",
+    "en": "Built under Isabella II and opened in 1852. The pontoon bridge it replaced is said to date from the 12th century, in the Andalusi period, and to have been used with repairs for about seven centuries. The iron-arch bridge is 149 m long. The source read does not name its engineers."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Triana Bridge",
+     "url": "https://en.wikipedia.org/wiki/Triana_Bridge"
+    }
+   ]
+  }
+ ]
+}

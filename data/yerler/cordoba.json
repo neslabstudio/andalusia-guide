@@ -1,0 +1,716 @@
+{
+ "sehir": {
+  "id": "cordoba",
+  "ad": {
+   "tr": "Córdoba (Kurtuba)",
+   "en": "Córdoba"
+  },
+  "ozet": {
+   "tr": "Roma'nın Corduba'sı, 756'dan itibaren Endülüs Emevî Emirliği'nin ve 929–1031 arasında Kurtuba Halifeliği'nin başkenti. 10. yüzyılda Avrupa'nın en büyük ikinci kentiydi. 1236'da Kastilya Kralı III. Fernando aldı. Tarihî merkezi 1984'ten beri UNESCO Dünya Mirası'dır (1994'te genişletildi).",
+   "en": "Roman Corduba, from 756 the capital of the Umayyad Emirate of al-Andalus and from 929 to 1031 of the Caliphate of Córdoba. In the 10th century it was the second-largest city in Europe. Ferdinand III of Castile took it in 1236. Its historic centre has been a UNESCO World Heritage Site since 1984 (extended 1994)."
+  }
+ },
+ "yerler": [
+  {
+   "id": "mezquita",
+   "adYerel": "Mezquita-catedral de Córdoba",
+   "ad": {
+    "tr": "Kurtuba Ulu Camii – Katedrali (Mezquita)",
+    "en": "Mosque–Cathedral of Córdoba (Mezquita)"
+   },
+   "tur": "katedral",
+   "konum": [
+    37.87917,
+    -4.77972
+   ],
+   "donem": {
+    "tr": "785–787'den 988'e (cami); 1236'dan sonra katedral; Rönesans nefi 1523–1607",
+    "en": "785–787 to 988 (mosque); cathedral after 1236; Renaissance nave 1523–1607"
+   },
+   "yaptiran": {
+    "tr": "I. Abdurrahman; genişletmeler II. Abdurrahman, II. Hakem, el-Mansur; katedral bölümü Kastilya krallığı ve Kurtuba piskoposları",
+    "en": "Abd al-Rahman I; extended by Abd al-Rahman II, al-Hakam II and al-Mansur; cathedral parts by the Castilian crown and the bishops of Córdoba"
+   },
+   "ozet": {
+    "tr": "Endülüs Emevîlerinin ulu camisi; kırmızı-beyaz çift katlı kemerleriyle ünlü sütun ormanının ortasına 16. yüzyılda bir Rönesans katedrali yerleştirildi. Resmî adı Göğe Alınan Meryem Katedrali'dir.",
+    "en": "The great mosque of the Umayyads of al-Andalus; a Renaissance cathedral was set in the middle of its forest of columns with red-and-white double arches in the 16th century. Its official name is the Cathedral of Our Lady of the Assumption."
+   },
+   "anlatim": {
+    "tr": "Geleneksel anlatıya göre burada Saragosalı Aziz Vincent'e adanmış bir Vizigot kilisesi vardı; bunun tarihsel doğruluğu tartışmalıdır. İspanyolca Wikipedia, kazıların 5. yüzyıldan bir piskoposluk yapısına işaret ettiğini yazar. 785'te I. Abdurrahman alanın Hristiyanlara ait yarısını satın alıp kiliseyi yıktırdı ve camiyi yaptırdı; Hristiyanların sur dışında kilise yapmasına izin verdi. Cami 786–787'de bitti. Mimarı bilinmiyor. Sütunlar ve başlıklar daha eski yapılardan alınmış devşirme malzemedir. III. Abdurrahman 958'de yeni bir minare bitirdi. II. Hakem büyük bir genişletme yaptırdı; mihrap ve maksure İngilizce ve İspanyolca makalelere göre 971'de tamamlandı. Kaynaklara göre II. Hakem Bizans imparatorundan mozaik ustası istedi; imparator bir usta ve yaklaşık 1.600 kg mozaik taşı gönderdi (doğrulanmadı). Son ve en büyük genişletmeyi 987–988'de el-Mansur doğuya doğru yaptırdı (doğrulanmadı). 1236'da III. Fernando kenti alınca cami kiliseye çevrildi; İspanyolca Wikipedia'ya göre ilk piskopos Lope de Fitero'nun atanmasıyla iki yıl sonra katedral oldu. 1523–1607 arasında caminin ortasına Rönesans bir nef ve transept yapıldı. Toplam alanı 23.400 m²'dir; kıble duvarı Mekke'ye değil güneye bakar.",
+    "en": "By tradition a Visigothic church of St Vincent of Saragossa stood here; this is disputed. Spanish Wikipedia says excavations point to a 5th-century episcopal complex. In 785 Abd al-Rahman I bought the Christians' half of the site, demolished the church and built the mosque, allowing Christians to build churches outside the walls. The mosque was finished in 786–787; its architect is unknown. Its columns and capitals are spolia from older buildings. Abd al-Rahman III completed a new minaret in 958. Al-Hakam II carried out a major extension; the mihrab and maqsura were completed in 971 according to the English and Spanish articles. According to the sources, al-Hakam asked the Byzantine emperor for mosaicists, and the emperor sent a master and about 1,600 kg of tesserae (unverified). The last and largest extension, eastwards, was made by al-Mansur in 987–988 (unverified). When Ferdinand III took the city in 1236 the mosque became a church; according to Spanish Wikipedia it became a cathedral two years later with the ordination of the first bishop, Lope de Fitero. In 1523–1607 a Renaissance nave and transept were built in the middle of the mosque. It covers 23,400 m²; its qibla wall faces south rather than towards Mecca."
+   },
+   "kisiler": [
+    {
+     "ad": "I. Abdurrahman (emir 756–788)",
+     "rol": {
+      "tr": "Camiyi yaptırdı (785–787)",
+      "en": "Built the mosque (785–787)"
+     }
+    },
+    {
+     "ad": "III. Abdurrahman (emir 912, halife 929–961)",
+     "rol": {
+      "tr": "958'de minare",
+      "en": "Minaret, 958"
+     }
+    },
+    {
+     "ad": "II. Hakem (halife 961–976)",
+     "rol": {
+      "tr": "Mihrap ve maksure (971'de tamam)",
+      "en": "Mihrab and maqsura (completed 971)"
+     }
+    },
+    {
+     "ad": "el-Mansur",
+     "rol": {
+      "tr": "Son genişletme (doğrulanmadı: 987–988)",
+      "en": "Final extension (unverified: 987–988)"
+     }
+    },
+    {
+     "ad": "III. Fernando",
+     "rol": {
+      "tr": "1236'da kenti aldı",
+      "en": "Took the city in 1236"
+     }
+    },
+    {
+     "ad": "Hernán Ruiz I, Hernán Ruiz II, Juan de Ochoa",
+     "rol": {
+      "tr": "Rönesans katedral nefinin mimarları",
+      "en": "Architects of the Renaissance cathedral nave"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Bizans: II. Hakem'in mihrap mozaikleri için Bizans imparatorundan usta ve malzeme geldiği yazılır (doğrulanmadı).",
+     "en": "Byzantium: craftsmen and materials for al-Hakam II's mihrab mosaics are said to have come from the Byzantine emperor (unverified)."
+    },
+    {
+     "tr": "Kuzey krallıkları: el-Mansur'un Santiago de Compostela seferi ve oradan getirilen çanlar; III. Fernando'nun 1238'de çanları geri gönderdiği yazılır (doğrulanmadı).",
+     "en": "Northern kingdoms: al-Mansur's raid on Santiago de Compostela and the bells brought back; Ferdinand III is said to have returned them in 1238 (unverified)."
+    },
+    {
+     "tr": "Kastilya: 1236 fethi; katedral bölümü V. Carlos döneminde yapıldı.",
+     "en": "Castile: the 1236 conquest; the cathedral nave was built under Charles V."
+    }
+   ],
+   "bolumler": [
+    {
+     "id": "evre",
+     "ad": {
+      "tr": "1. Caminin yapım evreleri",
+      "en": "1. Building phases of the mosque"
+     }
+    },
+    {
+     "id": "bolum",
+     "ad": {
+      "tr": "2. Görülecek bölümler",
+      "en": "2. Parts to see"
+     }
+    }
+   ],
+   "ziyaretNotu": {
+    "tr": "'(doğrulanmadı)' yazan bilgiler kaynak sayfanın yalnızca bir özetinden okunabildi; kesin değildir. Sıra resmî ziyaret yolu değildir.",
+    "en": "Items marked '(unverified)' could only be read from a summary of the source page and are not certain. The order is not the official visitor route."
+   },
+   "odalar": [
+    {
+     "id": "evre-1",
+     "bolum": "evre",
+     "ad": {
+      "tr": "I. Abdurrahman'ın camisi (785–787)",
+      "en": "Abd al-Rahman I's mosque (785–787)"
+     },
+     "aciklama": {
+      "tr": "Yaklaşık kare planlı (74 ya da 79 m kenar) ilk cami: güneyde sütunlu ibadet salonu, kuzeyde avlu. Başlangıçta 11 nef vardı (doğrulanmadı). Kemerler iki katlıdır: altta at nalı, üstte yarım daire; kemer taşları kırmızı tuğla ile beyaz ya da sarı taşı sırayla dizer.",
+      "en": "The first mosque, roughly square (74 or 79 m a side): a columned prayer hall to the south and a courtyard to the north. It originally had 11 aisles (unverified). The arches are two-tiered, horseshoe below and round above, with voussoirs alternating red brick and white or yellow stone."
+     },
+     "eserler": []
+    },
+    {
+     "id": "evre-2",
+     "bolum": "evre",
+     "ad": {
+      "tr": "II. Abdurrahman'ın genişletmesi",
+      "en": "Abd al-Rahman II's extension"
+     },
+     "aciklama": {
+      "tr": "İbadet salonu sekiz bölme güneye uzatıldı. Tarih kaynaklarda farklı: 833–848 ya da 836'da başlayıp 852'de I. Muhammed döneminde bitti (ikisi de doğrulanmadı).",
+      "en": "The prayer hall was extended eight bays south. Sources differ on dates: 833–848, or begun 836 and finished 852 under Muhammad I (both unverified)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "evre-3",
+     "bolum": "evre",
+     "ad": {
+      "tr": "II. Hakem'in genişletmesi, mihrap ve maksure",
+      "en": "Al-Hakam II's extension, mihrab and maqsura"
+     },
+     "aciklama": {
+      "tr": "961'den itibaren salon 12 bölme daha güneye uzatıldı (doğrulanmadı). Mihrap ve halifenin özel bölümü maksure 971'de tamamlandı. Bugün mihrap ve maksure alanında San Pedro şapeli vardır (doğrulanmadı).",
+      "en": "From 961 the hall was extended another 12 bays south (unverified). The mihrab and the caliph's enclosure, the maqsura, were completed in 971. Today the chapel of San Pedro occupies the mihrab and maqsura area (unverified)."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Mihrap mozaikleri",
+        "en": "Mihrab mosaics"
+       },
+       "tur": {
+        "tr": "altın zeminli cam mozaik",
+        "en": "gold-ground glass mosaic"
+       },
+       "yapan": "Bizans'tan gelen usta (adı bilinmiyor; doğrulanmadı)",
+       "yil": "970–971",
+       "uslup": {
+        "tr": "Halifelik dönemi, Bizans tekniği",
+        "en": "Caliphal period, Byzantine technique"
+       },
+       "aciklama": {
+        "tr": "Endülüs sanatının en ünlü süslemelerinden; Kurtuba ile Bizans arasındaki diplomatik ilişkinin izi.",
+        "en": "Among the most famous decoration in Andalusi art; a trace of diplomatic ties between Córdoba and Byzantium."
+       }
+      },
+      {
+       "ad": {
+        "tr": "II. Hakem'in minberi (kayıp)",
+        "en": "Al-Hakam II's minbar (lost)"
+       },
+       "tur": {
+        "tr": "ahşap minber",
+        "en": "wooden minbar"
+       },
+       "yil": "965'te sipariş; 5–7 yılda bitti (doğrulanmadı)",
+       "uslup": {
+        "tr": "Halifelik dönemi",
+        "en": "Caliphal period"
+       },
+       "aciklama": {
+        "tr": "Abanoz, şimşir ve kokulu ağaçlardan, fildişi ve sandal ağacı kakmalı. Bugün yoktur. Kaynağa göre Marakeş'teki 1137 tarihli Murabıt minberine örnek oldu (doğrulanmadı).",
+        "en": "Of ebony, boxwood and scented woods, inlaid with ivory and sandalwood. It no longer exists. According to the source it inspired the 1137 Almoravid minbar in Marrakesh (unverified)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "evre-4",
+     "bolum": "evre",
+     "ad": {
+      "tr": "el-Mansur'un genişletmesi",
+      "en": "Al-Mansur's extension"
+     },
+     "aciklama": {
+      "tr": "Cami doğuya doğru sekiz nef genişletildi ve yaklaşık 8.600 m² eklendi; böylece 19 nefe ulaştı (doğrulanmadı). Avlunun altına bir sarnıç yaptırdı (Aljibe de Almanzor).",
+      "en": "The mosque was extended east by eight aisles, adding about 8,600 m², for a total of 19 aisles (unverified). He also built a cistern under the courtyard (Aljibe de Almanzor)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "naranjos",
+     "bolum": "bolum",
+     "ad": {
+      "tr": "Portakal Avlusu (Patio de los Naranjos)",
+      "en": "Court of the Oranges (Patio de los Naranjos)"
+     },
+     "aciklama": {
+      "tr": "Caminin abdest avlusu; yaklaşık 130 × 50 m. Revakları Hernán Ruiz I 1510–1516'da yeniden yaptı; portakal ağaçları ilk kez 1512'de anılır (doğrulanmadı).",
+      "en": "The mosque's ablution court, about 130 × 50 m. Hernán Ruiz I rebuilt its galleries in 1510–1516; orange trees are first mentioned in 1512 (unverified)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "kule",
+     "bolum": "bolum",
+     "ad": {
+      "tr": "Çan kulesi (eski minare)",
+      "en": "Bell tower (former minaret)"
+     },
+     "aciklama": {
+      "tr": "III. Abdurrahman'ın 958'de bitirdiği minare, yeni çan kulesinin içinde kalmıştır. Çan kulesine 1593'te Hernán Ruiz III başladı; bugün 54 m yüksekliğindedir. Tepesinde Başmelek Rafael heykeli vardır.",
+      "en": "Abd al-Rahman III's minaret, finished in 958, is encased in the later bell tower. Hernán Ruiz III began the bell tower in 1593; it is now 54 m high. A statue of the Archangel Raphael stands on top."
+     },
+     "eserler": []
+    },
+    {
+     "id": "perdon",
+     "bolum": "bolum",
+     "ad": {
+      "tr": "Bağışlanma Kapısı (Puerta del Perdón)",
+      "en": "Door of Forgiveness (Puerta del Perdón)"
+     },
+     "aciklama": {
+      "tr": "Kulenin dibindeki ana kapı. Yazıtına göre 1377'de II. Enrique döneminde yapıldı; iç kemerleri 1660'ta Antonio del Castillo boyadı (doğrulanmadı).",
+      "en": "The main gate at the foot of the tower. According to its inscription it was built in 1377 under Henry II; its inner arches were painted by Antonio del Castillo in 1660 (unverified)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "salon",
+     "bolum": "bolum",
+     "ad": {
+      "tr": "Sütunlu ibadet salonu",
+      "en": "Hypostyle prayer hall"
+     },
+     "aciklama": {
+      "tr": "Bugün yaklaşık 850 sütun vardır (başlangıçta yaklaşık 120; doğrulanmadı). Sütunlar jasp, oniks, mermer, granit ve porfirdendir ve eski yapılardan devşirilmiştir.",
+      "en": "About 850 columns stand today (about 120 originally; unverified). They are of jasper, onyx, marble, granite and porphyry, reused from older buildings."
+     },
+     "eserler": []
+    },
+    {
+     "id": "villaviciosa",
+     "bolum": "bolum",
+     "ad": {
+      "tr": "Villaviciosa Şapeli ve Kraliyet Şapeli",
+      "en": "Villaviciosa Chapel and Royal Chapel"
+     },
+     "aciklama": {
+      "tr": "Villaviciosa Şapeli, II. Hakem'in kubbeli fenerlerinden birinin altında, kaburgalı bir kubbeyle örtülüdür. Bitişiğindeki Mudéjar üslubundaki Kraliyet Şapeli'ni II. Enrique 1371'de tamamladı ve XI. Alfonso ile IV. Fernando'nun kalıntılarını buraya taşıdı (doğrulanmadı).",
+      "en": "The Villaviciosa Chapel lies under one of al-Hakam II's domed lanterns, with a ribbed dome. The adjoining Mudéjar Royal Chapel was completed by Henry II in 1371, who moved the remains of Alfonso XI and Ferdinand IV there (unverified)."
+     },
+     "eserler": []
+    },
+    {
+     "id": "katedral-nefi",
+     "bolum": "bolum",
+     "ad": {
+      "tr": "Rönesans katedral nefi ve koro",
+      "en": "Renaissance cathedral nave and choir"
+     },
+     "aciklama": {
+      "tr": "1523'te Piskopos Alonso Manrique döneminde, V. Carlos'un desteğiyle başladı. Hernán Ruiz I tasarladı (ö. 1547), Hernán Ruiz II sürdürdü, Juan de Ochoa bitirdi; kubbe 1599–1607 (doğrulanmadı). 'Dünyada eşi olmayan bir şeyi yıktınız' sözü bir kaynakta V. Carlos'a, diğerinde Bernardo de Alderete'ye atfedilir: tartışmalı.",
+      "en": "Begun in 1523 under Bishop Alonso Manrique with Charles V's support. Designed by Hernán Ruiz I (d. 1547), continued by Hernán Ruiz II and finished by Juan de Ochoa; dome 1599–1607 (unverified). The remark 'you have destroyed something unique in the world' is attributed to Charles V in one source and to Bernardo de Alderete in the other: disputed."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Koro sıraları",
+        "en": "Choir stalls"
+       },
+       "tur": {
+        "tr": "ahşap oyma",
+        "en": "wood carving"
+       },
+       "yapan": "Pedro Duque Cornejo",
+       "yil": "1748–1757",
+       "uslup": {
+        "tr": "Barok (kaynakta üslup verilmemiş)",
+        "en": "Baroque (style not given in the source)"
+       },
+       "aciklama": {
+        "tr": "Başdiyakoz José Díaz de Recalde'nin 1742 vasiyetiyle ısmarlandı; Cornejo koronun açılışından iki hafta önce öldü (doğrulanmadı).",
+        "en": "Commissioned through Archdeacon José Díaz de Recalde's bequest of 1742; Cornejo died two weeks before the choir opened (unverified)."
+       }
+      }
+     ]
+    }
+   ],
+   "eserler": [],
+   "zaman": {
+    "yil": 785,
+    "olaylar": [
+     "abdurrahman-1",
+     "halifelik",
+     "tavaif",
+     "kurtuba-fethi"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Mosque–Cathedral of Córdoba",
+     "url": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
+    },
+    {
+     "ad": "Wikipedia (ES): Mezquita-catedral de Córdoba",
+     "url": "https://es.wikipedia.org/wiki/Mezquita-catedral_de_C%C3%B3rdoba"
+    }
+   ]
+  },
+  {
+   "id": "medina-azahara",
+   "adYerel": "Madinat al-Zahra (Medina Azahara)",
+   "ad": {
+    "tr": "Medînetü'z-Zehrâ (halifelik saray kenti)",
+    "en": "Madinat al-Zahra (caliphal palace-city)"
+   },
+   "tur": "antik",
+   "konum": [
+    37.888,
+    -4.867
+   ],
+   "donem": {
+    "tr": "936/940'tan 1010–1013'e",
+    "en": "936/940 to 1010–1013"
+   },
+   "yaptiran": {
+    "tr": "Halife III. Abdurrahman; yapımı veliaht II. Hakem yönetti",
+    "en": "Caliph Abd al-Rahman III; construction directed by crown prince al-Hakam II"
+   },
+   "ozet": {
+    "tr": "Kurtuba'nın yaklaşık 5 km batısında, halifeliğin gücünü göstermek için kurulan saray kenti. 1010–1013 arasında yağmalanıp terk edildi; 2018'den beri UNESCO Dünya Mirası.",
+    "en": "A palace-city about 5 km west of Córdoba, founded to display the caliphate's power. Sacked and abandoned between 1010 and 1013; UNESCO World Heritage since 2018."
+   },
+   "anlatim": {
+    "tr": "III. Abdurrahman 929'da kendini halife ilan etti ve 936'da bu kenti kurdu; asıl yapım belki 940'ta başladı. Amaç, İfrîkıye'deki Fâtımî halifelerine ve Bağdat'taki Abbâsî halifelerine üstünlüğünü göstermekti. Halife 945'te buraya taşındı, 947'de darphane ve devlet dairelerini getirdi. Kabul salonu Salón Rico (Zengin Salon) yazıtlara göre 953–957'de yapıldı; yabancı elçiler bahçeler ve havuzlar arasından belirli bir yol izleyerek bu salona getirilirdi. Fâtımîlerin elindeki İfrîkıye'den binlerce sütun getirildi. Bizans imparatoruna giden elçiler yaldızlı bronz heykeller ve hayvan figürlü mermer havuzlar getirdi. 978–979'da el-Mansur kendi saray kenti Medînetü'z-Zâhire'yi yaptırıp yönetimi oraya taşıdı. Kent 1010–1013 arasında yağmalanıp terk edildi. Kazılar 1911'de başladı; 112 hektarın yalnızca yaklaşık 10 hektarı kazıldı. 2009'da müze açıldı; 1 Temmuz 2018'de UNESCO Dünya Mirası listesine girdi.",
+    "en": "Abd al-Rahman III proclaimed himself caliph in 929 and founded this city in 936; major building may have begun only in 940. The aim was to show superiority over the Fatimid caliphs of Ifriqiya and the Abbasid caliphs of Baghdad. The caliph moved here by 945 and brought the mint and state offices in 947. The reception hall, the Salón Rico, was built in 953–957 according to its inscriptions; foreign envoys were led along a set route through gardens and pools to it. Thousands of columns were brought from Ifriqiya, although it was under Fatimid control. Envoys returning from the Byzantine emperor brought gilded bronze sculptures and marble basins with animal figures. In 978–979 al-Mansur built his own palace-city, Madinat al-Zahira, and moved the government there. The city was sacked and abandoned between 1010 and 1013. Excavations began in 1911; only about 10 of its 112 hectares have been excavated. A museum opened in 2009; it was inscribed as a UNESCO World Heritage Site on 1 July 2018."
+   },
+   "kisiler": [
+    {
+     "ad": "III. Abdurrahman",
+     "rol": {
+      "tr": "Kurucu halife",
+      "en": "Founding caliph"
+     }
+    },
+    {
+     "ad": "II. Hakem",
+     "rol": {
+      "tr": "Veliahtken yapımı yönetti; kütüphanesi yüz binlerce cilt olarak anılır",
+      "en": "Directed construction as crown prince; his library is said to have held hundreds of thousands of volumes"
+     }
+    },
+    {
+     "ad": "Cafer (II. Hakem'in hacibi, 961–971)",
+     "rol": {
+      "tr": "Cafer'in Evi onun için yapıldığı varsayılır",
+      "en": "The House of Ja'far is thought to have been built for him"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Fâtımîler (İfrîkıye/Tunus) ve Abbâsîler (Bağdat): üç halifelik arasındaki rekabet; kent bu rekabetin vitrini.",
+     "en": "Fatimids (Ifriqiya/Tunisia) and Abbasids (Baghdad): rivalry between three caliphates; the city was its showcase."
+    },
+    {
+     "tr": "Bizans: elçilik alışverişi ve hediye eserler.",
+     "en": "Byzantium: exchanges of embassies and gifts."
+    }
+   ],
+   "bolumler": [
+    {
+     "id": "kent",
+     "ad": {
+      "tr": "Kentin bölümleri",
+      "en": "Parts of the city"
+     }
+    }
+   ],
+   "odalar": [
+    {
+     "id": "salon-rico",
+     "bolum": "kent",
+     "ad": {
+      "tr": "Zengin Salon (Salón Rico) ve bahçeler",
+      "en": "Salón Rico and gardens"
+     },
+     "aciklama": {
+      "tr": "III. Abdurrahman'ın kabul salonu, 953–957. Yapımını vezir Abdullah bin Bedr denetledi, süslemesini hadım Şunayf yönetti. Önünde Üst Bahçe ve Orta Köşk, aşağıda Alt Bahçe vardır.",
+      "en": "Abd al-Rahman III's reception hall, 953–957. The vizier Abdallah ibn Badr supervised construction and the eunuch Shunayf the decoration. In front are the Upper Garden and Central Pavilion, below the Lower Garden."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Hayat ağacı motifli kalker panolar",
+        "en": "Limestone panels with tree-of-life motifs"
+       },
+       "tur": {
+        "tr": "taş oyma",
+        "en": "stone carving"
+       },
+       "yil": "953–957",
+       "uslup": {
+        "tr": "Halifelik dönemi",
+        "en": "Caliphal period"
+       },
+       "aciklama": {
+        "tr": "Duvarları kaplayan oyma panolar (doğrulanmadı).",
+        "en": "Carved panels covering the walls (unverified)."
+       }
+      }
+     ]
+    },
+    {
+     "id": "ust-kent",
+     "bolum": "kent",
+     "ad": {
+      "tr": "Üst kent: kapılar, Dâru'l-Cünd, Dâru'l-Mülk, Cafer'in Evi",
+      "en": "Upper city: gates, Dar al-Jund, Dar al-Mulk, House of Ja'far"
+     },
+     "aciklama": {
+      "tr": "Kuzey Kapısı ve doğudaki Bâbü's-Sudde revakı; Üst Bazilikal Salon (Dâru'l-Cünd); halifenin konutu Dâru'l-Mülk; Sütunlar Avlusu (büyük olasılıkla 950'ler); Su Havuzu Evi ve Cafer'in Evi.",
+      "en": "The North Gate and the eastern Bab al-Sudda portico; the Upper Basilical Hall (Dar al-Jund); the caliph's residence, Dar al-Mulk; the Court of the Pillars (probably 950s); the House of the Water Basin and the House of Ja'far."
+     },
+     "eserler": []
+    },
+    {
+     "id": "cami",
+     "bolum": "kent",
+     "ad": {
+      "tr": "Alt kent: ulu cami",
+      "en": "Lower city: congregational mosque"
+     },
+     "aciklama": {
+      "tr": "Kentin camisi 941–942 ya da 944–945'te bitti (kaynakta iki tarih).",
+      "en": "The city's mosque was finished in 941–942 or 944–945 (two dates in the source)."
+     },
+     "eserler": []
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "el-Muğîre piksisi",
+      "en": "Pyxis of al-Mughira"
+     },
+     "tur": {
+      "tr": "fildişi kutu",
+      "en": "ivory box"
+     },
+     "yil": "968",
+     "uslup": {
+      "tr": "Halifelik dönemi fildişi oymacılığı",
+      "en": "Caliphal ivory carving"
+     },
+     "aciklama": {
+      "tr": "Bugün Paris'te Louvre Müzesi'ndedir.",
+      "en": "Now in the Louvre, Paris."
+     }
+    }
+   ],
+   "zaman": {
+    "yil": 936,
+    "olaylar": [
+     "halifelik",
+     "tavaif"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Madinat al-Zahra",
+     "url": "https://en.wikipedia.org/wiki/Madinat_al-Zahra"
+    }
+   ]
+  },
+  {
+   "id": "puente-romano",
+   "adYerel": "Puente Romano",
+   "ad": {
+    "tr": "Roma Köprüsü",
+    "en": "Roman Bridge"
+   },
+   "tur": "kopru",
+   "konum": [
+    37.87667,
+    -4.77806
+   ],
+   "donem": {
+    "tr": "1. yüzyıl başı (MÖ mü MS mi, kaynak içinde çelişkili); 8. ve 10. yüzyıllarda yeniden yapım",
+    "en": "Early 1st century (BC or AD: contradictory within the source); rebuilt in the 8th and 10th centuries"
+   },
+   "yaptiran": {
+    "tr": "Romalılar; Emevî valisi es-Samh bin Mâlik el-Havlânî yeniden yaptırdı",
+    "en": "The Romans; rebuilt on the orders of the Umayyad governor al-Samh ibn Malik al-Khawlani"
+   },
+   "ozet": {
+    "tr": "Guadalquivir üzerindeki 16 kemerli köprü; bir ucunda Puerta del Puente, öbür ucunda Calahorra Kulesi. 2004'ten beri yalnızca yayalara açık.",
+    "en": "A 16-arched bridge over the Guadalquivir, with the Puerta del Puente at one end and the Calahorra Tower at the other. Pedestrian-only since 2004."
+   },
+   "anlatim": {
+    "tr": "Romalılar 1. yüzyılın başında yaptı; Via Augusta büyük olasılıkla buradan geçiyordu. Emevî valisi es-Samh bin Mâlik el-Havlânî köprünün Roma kalıntıları üzerinde yeniden yapılmasını emretti; bugünkü yapının çoğu 8. yüzyıldaki bu yeniden yapımdandır ve 10. yüzyılda da onarıldı. Puerta del Puente'den sayıldığında yalnızca 14. ve 15. kemerlerin özgün olduğu söylenir. 17. yüzyılda köprünün ortasına Bernabé Gómez del Río'nun Başmelek Rafael heykeli kondu. 2006–2008'de restore edildi. Uzunluk kaynakta 247 m ve 331 m olarak iki farklı biçimde verilir.",
+    "en": "Built by the Romans in the early 1st century; the Via Augusta most likely crossed here. The Umayyad governor al-Samh ibn Malik al-Khawlani ordered it rebuilt on the Roman remains; most of the present structure dates from this 8th-century rebuilding, with repairs in the 10th century. Counting from the Puerta del Puente, only the 14th and 15th arches are said to be original. In the 17th century Bernabé Gómez del Río's statue of the Archangel Raphael was placed mid-bridge. Restored 2006–2008. The source gives the length as both 247 m and 331 m."
+   },
+   "kisiler": [],
+   "iliskiler": [
+    {
+     "tr": "Roma'dan Endülüs'e aynı yol: Via Augusta'nın geçtiği köprü Emevîlerce yenilendi.",
+     "en": "The same road from Rome to al-Andalus: the bridge of the Via Augusta, renewed by the Umayyads."
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Başmelek Rafael heykeli",
+      "en": "Statue of the Archangel Raphael"
+     },
+     "tur": {
+      "tr": "heykel",
+      "en": "sculpture"
+     },
+     "yapan": "Bernabé Gómez del Río",
+     "yil": "17. yy",
+     "uslup": {
+      "tr": "Barok",
+      "en": "Baroque"
+     },
+     "aciklama": {
+      "tr": "Köprünün ortasında; Rafael Córdoba'nın koruyucu meleğidir.",
+      "en": "Mid-bridge; Raphael is Córdoba's guardian angel."
+     }
+    }
+   ],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Roman bridge of Córdoba",
+     "url": "https://en.wikipedia.org/wiki/Roman_bridge_of_C%C3%B3rdoba"
+    }
+   ]
+  },
+  {
+   "id": "calahorra",
+   "adYerel": "Torre de la Calahorra",
+   "ad": {
+    "tr": "Calahorra Kulesi",
+    "en": "Calahorra Tower"
+   },
+   "tur": "kale",
+   "konum": [
+    37.87556,
+    -4.77667
+   ],
+   "donem": {
+    "tr": "Endülüs dönemi; tarih kaynakta tutarsız (kesin değil)",
+    "en": "Andalusi period; date inconsistent in the source (not certain)"
+   },
+   "yaptiran": {
+    "tr": "Kesin değil",
+    "en": "Not certain"
+   },
+   "ozet": {
+    "tr": "Roma Köprüsü'nün güney ucundaki, köprüyü koruyan kale-kapı.",
+    "en": "A fortified gate at the southern end of the Roman Bridge, guarding it."
+   },
+   "anlatim": {
+    "tr": "İslam kökenli bir kale-kapıdır; başlangıçta iki kule arasında kemerli bir geçitti, sonra iki silindirle bağlanan üçüncü bir kule eklendi. Okunan kaynak yapımını '1333'te Muvahhid Ebu'l-Hasan'a' bağlar; ancak Muvahhid dönemi 1147–1238'dir, bu yüzden bu bilgi tutarsızdır ve kesin değildir. 1931'de ulusal anıt ilan edildi; köprü ve çevresiyle birlikte restorasyonu 2014'te Europa Nostra ödülü aldı.",
+    "en": "A fortified gate of Islamic origin; originally an arched passage between two towers, later joined by a third tower connected by two cylinders. The source read attributes it to 'the Almohad Abu'l-Hasan in 1333', but the Almohad period was 1147–1238, so this is inconsistent and not certain. Declared a national monument in 1931; its restoration with the bridge and surroundings won a Europa Nostra award in 2014."
+   },
+   "kisiler": [],
+   "iliskiler": [],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Calahorra Tower",
+     "url": "https://en.wikipedia.org/wiki/Calahorra_Tower"
+    }
+   ]
+  },
+  {
+   "id": "sinagoga",
+   "adYerel": "Sinagoga de Córdoba",
+   "ad": {
+    "tr": "Kurtuba Sinagogu",
+    "en": "Córdoba Synagogue"
+   },
+   "tur": "antik",
+   "konum": [
+    37.87972,
+    -4.78333
+   ],
+   "donem": {
+    "tr": "1315",
+    "en": "1315"
+   },
+   "yaptiran": {
+    "tr": "Mimar: Isaac Makheb (makaleye göre); yazıtta odayı yenileyen olarak Yitzhak Mahab anılır",
+    "en": "Architect: Isaac Makheb (per the article); the inscription names Yitzhak Mahab as the one who refurbished the hall"
+   },
+   "ozet": {
+    "tr": "Yahudi mahallesinde, Mudéjar üslubunda küçük bir sinagog; İspanya'da Ortaçağ'dan kalan az sayıdaki sinagogdan biri.",
+    "en": "A small Mudéjar-style synagogue in the Jewish quarter; one of the few medieval synagogues left in Spain."
+   },
+   "anlatim": {
+    "tr": "Calle de los Judíos 20'de, 1315'te (İbrani takvimiyle 5075) tamamlandı. Duvarlarındaki alçı panolar geometrik ve bitkisel desenler ile İbranice yazıtlar taşır; Toledo'daki İbn Şuşan (Santa María la Blanca) sinagogundan esinlenmiştir. 1492 sürgününden sonra el konuldu ve kuduz hastalarına bakılan bir hastaneye çevrildi; 1588'de ayakkabıcılar loncasının şapeli oldu. 1885'te ulusal anıt ilan edildi, 1929'da Félix Hernández restore etti. 1935'te Maimonides'in doğumunun 800. yılında meydanın adı Tiberya Meydanı oldu ve burada 443 yıl aradan sonra ilk Yahudi ayini yapıldı. 1985'ten beri müzedir.",
+    "en": "At Calle de los Judíos 20, completed in 1315 (Hebrew year 5075). Its stucco panels carry geometric and floral patterns and Hebrew inscriptions, inspired by the Ibn Shushan (Santa María la Blanca) synagogue in Toledo. After the 1492 expulsion it was seized and turned into a hospital for rabies; in 1588 it became the shoemakers' guild chapel. Declared a national monument in 1885 and restored by Félix Hernández in 1929. In 1935, for the 800th anniversary of Maimonides' birth, the square was renamed Tiberias Square and the first Jewish service in 443 years was held here. A museum since 1985."
+   },
+   "kisiler": [
+    {
+     "ad": "Maimonides (İbn Meymun)",
+     "rol": {
+      "tr": "Kurtubalı Yahudi düşünür; heykeli Tiberya Meydanı'nda",
+      "en": "Jewish thinker from Córdoba; his statue stands in Tiberias Square"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Toledo Yahudi cemaatiyle sanat bağı.",
+     "en": "Artistic links with Toledo's Jewish community."
+    }
+   ],
+   "bolumler": [
+    {
+     "id": "s",
+     "ad": {
+      "tr": "Bölümler",
+      "en": "Parts"
+     }
+    }
+   ],
+   "odalar": [
+    {
+     "id": "avlu",
+     "bolum": "s",
+     "ad": {
+      "tr": "Avlu ve giriş holü",
+      "en": "Courtyard and entrance hall"
+     },
+     "aciklama": {
+      "tr": "Yaklaşık 25 m² yamuk avlu; giriş holünde el yıkama teknesi ve 2,3 m yüksekliğinde ahşap tavan.",
+      "en": "A trapezoidal courtyard of about 25 m²; the entrance hall has a hand-washing basin and a wooden ceiling 2.3 m high."
+     },
+     "eserler": []
+    },
+    {
+     "id": "dua",
+     "bolum": "s",
+     "ad": {
+      "tr": "Dua salonu ve kadınlar galerisi",
+      "en": "Prayer hall and women's gallery"
+     },
+     "aciklama": {
+      "tr": "Yaklaşık 6,5 × 7 m, çatıya 11,5 m. Doğu duvarında Tevrat nişi (hekhal). Giriş holünün üstündeki kadınlar galerisi alçı ve kafes süslemeli üç kemerle salona açılır. Ortadaki bima günümüze ulaşmadı.",
+      "en": "About 6.5 × 7 m and 11.5 m to the gables. The Torah niche (hekhal) is on the east wall. The women's gallery above the entrance hall opens onto the hall through three arches with stucco and latticework. The central bimah has not survived."
+     },
+     "eserler": [
+      {
+       "ad": {
+        "tr": "Alçı panolar ve İbranice yazıtlar",
+        "en": "Stucco panels and Hebrew inscriptions"
+       },
+       "tur": {
+        "tr": "alçı süsleme",
+        "en": "stucco"
+       },
+       "yil": "1315",
+       "uslup": {
+        "tr": "Mudéjar",
+        "en": "Mudéjar"
+       },
+       "aciklama": {
+        "tr": "Mezmurlar ve dinî şiirlerden yazıtlar; hekhal şeridinde Mezmur 138:2.",
+        "en": "Inscriptions from the Psalms and liturgical poems; Psalm 138:2 on the hekhal band."
+       }
+      }
+     ]
+    }
+   ],
+   "eserler": [],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Córdoba Synagogue",
+     "url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba_Synagogue"
+    }
+   ]
+  }
+ ]
+}

@@ -8,17 +8,17 @@
       harita: 'Sınır haritası', kaynak: 'Kaynak', olaylar: 'Bu yılın olayları', yakindaOlay: 'Yakındaki olay',
       ayrinti: 'Ayrıntı', kapat: 'Kapat', taraflar: 'Taraflar', yillar: 'Dönem', mo: 'MÖ',
       yaklasikKonum: 'Konum yaklaşıktır.',
-      tur: { kurulus: 'Kuruluş', gecis: 'Boğaz geçişi', savas: 'Savaş', kusatma: 'Kuşatma', fetih: 'Fetih', antlasma: 'Antlaşma', evlilik: 'Evlilik', sefer: 'Deniz seferi', isyan: 'İsyan', surgun: 'Sürgün' }
+      tur: { kurulus: 'Kuruluş', gecis: 'Boğaz geçişi', savas: 'Savaş', kusatma: 'Kuşatma', fetih: 'Fetih', antlasma: 'Antlaşma', evlilik: 'Evlilik', sefer: 'Deniz seferi', isyan: 'İsyan', surgun: 'Sürgün', katliam: 'Katliam', salgin: 'Salgın' }
     },
     en: {
       baslik: 'Timeline', yaklasik: 'approximate border', sinirYok: 'No border map for this year',
       harita: 'Border map', kaynak: 'Source', olaylar: 'Events this year', yakindaOlay: 'Nearby event',
       ayrinti: 'Details', kapat: 'Close', taraflar: 'Parties', yillar: 'Period', mo: 'BC',
       yaklasikKonum: 'Location is approximate.',
-      tur: { kurulus: 'Founding', gecis: 'Crossing of the Strait', savas: 'Battle', kusatma: 'Siege', fetih: 'Conquest', antlasma: 'Treaty', evlilik: 'Marriage', sefer: 'Voyage', isyan: 'Revolt', surgun: 'Expulsion' }
+      tur: { kurulus: 'Founding', gecis: 'Crossing of the Strait', savas: 'Battle', kusatma: 'Siege', fetih: 'Conquest', antlasma: 'Treaty', evlilik: 'Marriage', sefer: 'Voyage', isyan: 'Revolt', surgun: 'Expulsion', katliam: 'Massacre', salgin: 'Epidemic' }
     }
   };
-  const SIMGE = { kurulus: '🏁', gecis: '⛵', savas: '⚔️', kusatma: '🏰', fetih: '🚩', antlasma: '📜', evlilik: '💍', sefer: '🧭', isyan: '🔥', surgun: '🚶' };
+  const SIMGE = { kurulus: '🏁', gecis: '⛵', savas: '⚔️', kusatma: '🏰', fetih: '🚩', antlasma: '📜', evlilik: '💍', sefer: '🧭', isyan: '🔥', surgun: '🚶', katliam: '🕯️', salgin: '☣️' };
 
   // Kaydırıcı konumu (0–1000) ile yıl arasındaki dönüşüm: ağırlık 700–1650 arasında
   const PARCALAR = [[0, 80, -1100, 700], [80, 960, 700, 1650], [960, 1000, 1650, 1812]];

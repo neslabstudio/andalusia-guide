@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.6.0';
+  const SURUM = '0.7.0';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -23,7 +23,7 @@
       enSesYok: 'Bu cihazda İngilizce ses bulunamadı.',
       konumHata: 'Konum alınamadı.',
       haritaYok: 'Altlık harita yüklenemedi. İnternet yoksa ve bu bölge daha önce kaydedilmediyse yalnızca işaretler görünür.',
-      tamam: 'Tamam', zamandaGoster: '⏳ Zaman çubuğunda göster', model3d: '🧊 3D şematik modeli aç', oda3d: '🧊 3D', yukleniyor3d: '3D model yükleniyor…',
+      tamam: 'Tamam', zamandaGoster: '⏳ Zaman çubuğunda göster', model3d: '🧊 3D şematik modeli aç', konular: 'Tarih konuları', yapiyaGit: '📍 Yapıya git', zamanda: '⏳ Zamanda', tumunuDinle: '🎧 Bütün konuyu dinle', oda3d: '🧊 3D', yukleniyor3d: '3D model yükleniyor…',
       sesliGezi: 'sesli gezi', sesliGeziBtn: '🎧 Bütün bölümleri sırayla dinle', uslup: 'Üslup', kaynak: 'Kaynak',
       tur: { katedral: 'Katedral / kilise', saray: 'Saray', kale: 'Kale', kopru: 'Köprü', muze: 'Müze', antik: 'Antik / tarihî yapı', mahalle: 'Mahalle / ev', manzara: 'Seyir noktası' }
     },
@@ -44,7 +44,7 @@
       enSesYok: 'No English voice found on this device.',
       konumHata: 'Could not get your location.',
       haritaYok: 'The base map could not load. Offline, only markers are shown unless this area was saved before.',
-      tamam: 'OK', zamandaGoster: '⏳ Show on the timeline', model3d: '🧊 Open the schematic 3D model', oda3d: '🧊 3D', yukleniyor3d: 'Loading 3D model…',
+      tamam: 'OK', zamandaGoster: '⏳ Show on the timeline', model3d: '🧊 Open the schematic 3D model', konular: 'History topics', yapiyaGit: '📍 Go to the place', zamanda: '⏳ Timeline', tumunuDinle: '🎧 Listen to the whole topic', oda3d: '🧊 3D', yukleniyor3d: 'Loading 3D model…',
       sesliGezi: 'audio tour', sesliGeziBtn: '🎧 Listen to all parts in order', uslup: 'Style', kaynak: 'Source',
       tur: { katedral: 'Cathedral / church', saray: 'Palace', kale: 'Fortress', kopru: 'Bridge', muze: 'Museum', antik: 'Ancient / historic site', mahalle: 'Quarter / house', manzara: 'Viewpoint' }
     }
@@ -173,6 +173,16 @@
     const s = veri.sehirler.find(x => x.id === sehirId);
     if (!s) return;
     const d = veri.sehirDetay[sehirId];
+    if (d && yerId && yerId.startsWith('~')) {
+      const t = (d.sehir.temalar || []).find(x => x.id === yerId.slice(1));
+      if (t) {
+        aktif = { sehirId, yerId: null };
+        if (aktifKart !== sehirId + '/' + yerId) { temaKartiCiz(s, d, t); ortala(s.konum, 13); }
+        aktifKart = sehirId + '/' + yerId;
+        if (odaId) odayaKaydir(odaId);
+        return;
+      }
+    }
     const y = d && yerId ? d.yerler.find(x => x.id === yerId) : null;
     aktif = { sehirId, yerId: y ? y.id : null };
     // Kart açıkken hedefi, kartın üstünde kalan görünür alanın ortasına getir
@@ -218,6 +228,13 @@
       const ozet = tx(d.sehir.ozet);
       h += `<p class="ozet">${kacis(ozet)}</p>`;
       h += dinleBtn(`${tx(d.sehir.ad)}. ${ozet}`, tx(d.sehir.ad));
+      if (d.sehir.temalar?.length) {
+        h += `<h3>${kacis(T('konular'))}</h3><div class="yer-listesi">`;
+        d.sehir.temalar.forEach(t => {
+          h += `<button data-tema="${kacis(t.id)}"><span class="ikon">${t.ikon || '📜'}</span><span>${kacis(tx(t.ad))}<br><span class="kucuk">${t.bolumler.length} · ${kacis(t.bolumler[0].yil)}–${kacis(t.bolumler[t.bolumler.length - 1].yil)}</span></span></button>`;
+        });
+        h += `</div>`;
+      }
       h += `<h3>${kacis(T('yapilar'))}</h3><div class="yer-listesi">`;
       d.yerler.forEach(y => {
         h += `<button data-yer="${kacis(y.id)}"><span class="ikon">${SIMGE[y.tur] || '📍'}</span><span>${kacis(tx(y.ad))}<br><span class="kucuk">${kacis(T('tur')[y.tur] || '')}</span></span></button>`;
@@ -228,6 +245,8 @@
     $('#kart-icerik').innerHTML = h;
     $('#kart-icerik').querySelectorAll('[data-yer]').forEach(b =>
       b.addEventListener('click', () => git({ sehirId: s.id, yerId: b.dataset.yer })));
+    $('#kart-icerik').querySelectorAll('[data-tema]').forEach(b =>
+      b.addEventListener('click', () => git({ sehirId: s.id, yerId: '~' + b.dataset.tema })));
     $('#btn-kaydet').addEventListener('click', () => sehirHaritasiniKaydet(s, d));
     dinleBaglantilari();
     kartAc();
@@ -325,6 +344,37 @@
     const zb = $('#btn-zamanda');
     if (zb) zb.addEventListener('click', () => Zaman.ac({ yil: y.zaman.yil, olaylar: y.zaman.olaylar || [] }));
     document.querySelectorAll('#kart-icerik .btn-3d').forEach(b => b.addEventListener('click', () => ucBoyutAc(y.model3d, b.dataset.oda)));
+    kartAc();
+  }
+
+  // ---------- Tarih konusu kartı (şehir temaları) ----------
+  function temaKartiCiz(s, d, t) {
+    dinlenecek = {};
+    const ad = tx(t.ad);
+    let h = `<h2>${t.ikon || ''} ${kacis(ad)}</h2>`;
+    h += `<div class="etiketler"><span class="etiket">${kacis(tx(s.ad))}</span><span class="etiket">${kacis(t.bolumler[0].yil)} – ${kacis(t.bolumler[t.bolumler.length - 1].yil)}</span></div>`;
+    h += `<p class="ozet">${kacis(tx(t.ozet))}</p>`;
+    const hepsi = [ad, tx(t.ozet), ...t.bolumler.map(b => `${b.yil}. ${tx(b.ad)}. ${tx(b.metin)}`)].join('. ');
+    h += dinleBtn(hepsi, ad).replace(T('dinle'), T('tumunuDinle'));
+    h += `<div class="odalar-dizini">` + t.bolumler.map(b => `<a href="#${kacis(s.id)}/~${kacis(t.id)}/${kacis(b.id)}">${kacis(b.yil)}</a>`).join('') + `</div>`;
+    t.bolumler.forEach(b => {
+      h += `<div class="oda" id="oda-${kacis(b.id)}"><h4><span class="sira yil">${kacis(b.yil)}</span>${kacis(tx(b.ad))}</h4><p>${kacis(tx(b.metin))}</p><p class="tema-dugmeler">`;
+      h += dinleBtn(`${b.yil}. ${tx(b.ad)}. ${tx(b.metin)}`, tx(b.ad), true);
+      if (b.yer && d.yerler.some(y => y.id === b.yer)) h += ` <a class="btn-dinle kucuk-btn" href="#${kacis(s.id)}/${kacis(b.yer)}${b.oda ? '/' + kacis(b.oda) : ''}">${kacis(T('yapiyaGit'))}</a>`;
+      if (b.olay) h += ` <button class="btn-dinle kucuk-btn" data-zaman-olay="${kacis(b.olay)}">${kacis(T('zamanda'))}</button>`;
+      h += `</p>`;
+      if (b.kaynak) h += `<p class="kucuk">${kacis(T('kaynak'))}: <a href="${kacis(guvenliUrl(b.kaynak.url))}" target="_blank" rel="noopener">${kacis(b.kaynak.ad)}</a></p>`;
+      h += `</div>`;
+    });
+    h += `<p class="not">${kacis(T('kartNotu'))}</p>`;
+    $('#kart-icerik').innerHTML = h;
+    dinleBaglantilari();
+    $('#kart-icerik').querySelectorAll('[data-zaman-olay]').forEach(btn => btn.addEventListener('click', async () => {
+      const id = btn.dataset.zamanOlay;
+      let yil = parseInt(t.bolumler.find(b => b.olay === id).yil, 10);
+      try { const o = (await (await fetch('data/olaylar.json')).json()).olaylar.find(x => x.id === id); if (o) yil = o.yil; } catch (e) {}
+      Zaman.ac({ yil, olaylar: [id] });
+    }));
     kartAc();
   }
 

@@ -8,7 +8,305 @@
   "ozet": {
    "tr": "Guadalquivir kıyısında, Muvahhidlerin Endülüs'teki başkenti, 1248'den sonra Kastilya'nın büyük kenti ve 16. yüzyılda Amerika ticaretinin merkezi. Real Alcázar, Katedral ve Archivo de Indias 1987'den beri birlikte UNESCO Dünya Mirası listesindedir.",
    "en": "On the Guadalquivir: the Almohad capital in al-Andalus, a great Castilian city after 1248 and in the 16th century the hub of trade with the Americas. The Real Alcázar, the Cathedral and the Archivo de Indias have been a joint UNESCO World Heritage Site since 1987."
-  }
+  },
+  "temalar": [
+   {
+    "id": "amerika",
+    "ikon": "🌎",
+    "ad": {
+     "tr": "Sevilla ve Amerika",
+     "en": "Seville and the Americas"
+    },
+    "ozet": {
+     "tr": "1503'ten 1717'ye kadar İspanya'nın Amerika ile bütün yasal ticareti Sevilla'dan geçti. Kaşifler burada eğitildi, haritalar burada çizildi, gümüş filoları buraya döndü. Bu bölüm o hikâyeyi yıl yıl ve kentteki yapılar üzerinden anlatır.",
+     "en": "From 1503 to 1717 all of Spain's legal trade with the Americas passed through Seville. Explorers trained here, maps were drawn here and the silver fleets came back here. This section tells that story year by year through the city's buildings."
+    },
+    "bolumler": [
+     {
+      "id": "a-1503",
+      "yil": "1503",
+      "ad": {
+       "tr": "Casa de Contratación: Amerika'nın kapısı",
+       "en": "Casa de Contratación: gateway to the Americas"
+      },
+      "metin": {
+       "tr": "Kraliçe I. Isabel, Kolomb'un ilk yolculuğundan on bir yıl sonra, 1503'te Sevilla limanında Kastilya Tacı'na bağlı Casa de Contratación'u (Ticaret Dairesi) kurdu. Kurum Amerika'ya giden gemileri, yolcuları ve yükleri denetledi; İspanya'ya giren değerli madenlerden kraliyet payı olan yüzde yirmiyi (quinto real) topladı. 1503'ten 1717'ye kadar Real Alcázar'ın Amiral Dairesi'nde (Cuarto del Almirante) çalıştı. 1524'te Hint Adaları Konseyi kurulana kadar denizaşırı işlerde çok geniş yetkileri vardı. Kanuna göre koloniler yalnızca Sevilla ile ticaret yapabiliyordu.",
+       "en": "In 1503, eleven years after Columbus's first voyage, Queen Isabella I set up the Casa de Contratación (House of Trade) in the port of Seville as an agency of the Crown of Castile. It controlled the ships, passengers and cargo bound for the Americas and collected the crown's twenty per cent (the quinto real) on precious metals entering Spain. From 1503 to 1717 it worked in the Admiral's Quarters (Cuarto del Almirante) of the Real Alcázar. Until the Council of the Indies was founded in 1524 it held very broad powers overseas. By law the colonies could trade only with Seville."
+      },
+      "yer": "real-alcazar",
+      "oda": "contratacion",
+      "olay": "contratacion",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Casa de Contratación",
+       "url": "https://en.wikipedia.org/wiki/Casa_de_Contrataci%C3%B3n"
+      }
+     },
+     {
+      "id": "a-1508",
+      "yil": "1508",
+      "ad": {
+       "tr": "Kaptanlar okulu ve gizli dünya haritası",
+       "en": "School of pilots and the secret world map"
+      },
+      "metin": {
+       "tr": "1508'de Amerigo Vespucci için 'baş kılavuz' (piloto mayor) makamı kuruldu; Vespucci 1512'deki ölümüne kadar burada kaptan yetiştirdi. Aynı yıl, her yeni keşfin işlendiği resmî dünya haritası Padrón Real'in ilk sürümü hazırlandı. Sonra bu görevlere yeğeni Juan Vespucci ve Andrés de San Martín getirildi. Sebastian Cabot kılavuz sınavlarını yönetti ve 1530–40'larda Padrón Real üzerinde çalıştı; 1524'te Brezilya'da bir sefere çıktığı için yerine Juan Vespucci atandı. 22 Ekim 1554'te kozmograf olan Diego Gutiérrez'in 1562 tarihli Amerika haritası Anvers'te basıldı.",
+       "en": "In 1508 the post of chief pilot (piloto mayor) was created for Amerigo Vespucci, who trained pilots here until his death in 1512. The same year saw the first version of the Padrón Real, the official world map on which every new discovery was recorded. His nephew Juan Vespucci and Andrés de San Martín later held these posts. Sebastian Cabot examined pilots and worked on the Padrón Real in the 1530s–40s; in 1524, while he led an expedition in Brazil, Juan Vespucci replaced him. Diego Gutiérrez, made cosmographer on 22 October 1554, had his 1562 map of the Americas printed in Antwerp."
+      },
+      "yer": "real-alcazar",
+      "oda": "contratacion",
+      "olay": "vespucci-1508",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Casa de Contratación",
+       "url": "https://en.wikipedia.org/wiki/Casa_de_Contrataci%C3%B3n"
+      }
+     },
+     {
+      "id": "a-1519",
+      "yil": "1519–1522",
+      "ad": {
+       "tr": "Dünyanın çevresinde ilk yolculuk",
+       "en": "The first voyage around the world"
+      },
+      "metin": {
+       "tr": "22 Mart 1518'de Kral I. Carlos, Macellan ile Faleiro'yu başkomutan atadı; projeyi Casa'nın görevlisi Juan de Aranda destekledi. Seferin maliyeti 8.751.125 maravedi idi. Beş gemi (Trinidad, San Antonio, Concepción, Santiago, Victoria) yaklaşık 270 kişiyle 10 Ağustos 1519'da Sevilla'dan ayrıldı ve 20 Eylül'de Sanlúcar de Barrameda'dan açık denize çıktı. 1 Kasım 1520'de bugün Macellan Boğazı denen geçide girdiler; Pasifik'i 98 günde geçtiler. Macellan Nisan 1521'de Filipinler'de öldü. Juan Sebastián Elcano komutasındaki Victoria, 6 Eylül 1522'de 18 kişiyle Sanlúcar'a döndü. (Not: kaynak sayfada metnin bir kısmının yapay zekâ üretimi olabileceğine dair bir uyarı vardır.)",
+       "en": "On 22 March 1518 King Charles I named Magellan and Faleiro captains general; the Casa's factor Juan de Aranda backed the project. It cost 8,751,125 maravedís. Five ships (Trinidad, San Antonio, Concepción, Santiago, Victoria) with about 270 men left Seville on 10 August 1519 and put to sea from Sanlúcar de Barrameda on 20 September. On 1 November 1520 they entered what is now the Strait of Magellan; the Pacific crossing took 98 days. Magellan died in the Philippines in April 1521. The Victoria, under Juan Sebastián Elcano, returned to Sanlúcar on 6 September 1522 with 18 men. (Note: the source page carries a warning that part of its text may be AI-generated.)"
+      },
+      "yer": "torre-del-oro",
+      "olay": "macellan",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Magellan expedition",
+       "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+      }
+     },
+     {
+      "id": "a-1564",
+      "yil": "1564/1566–1790",
+      "ad": {
+       "tr": "Hint Adaları Filosu (Flota de Indias)",
+       "en": "The Indies Fleet (Flota de Indias)"
+      },
+      "metin": {
+       "tr": "1560'larda Fransız korsanların Havana'yı yağmalamasından sonra gemiler konvoy hâlinde gitmeye başladı; kaynak düzenli sistemin başlangıcını bir yerde 1564, bir yerde 1566 olarak verir. Sistem II. Felipe'nin danışmanı Pedro Menéndez de Avilés'in önerisiyle kuruldu. Her yıl iki konvoy Sevilla'dan çıkar, Kanarya Adaları'nda durur, biri Meksika'da Veracruz'a, diğeri Portobelo ve Cartagena'ya giderdi; dönüşte Havana'da buluşurlardı. 1550'de 17 olan gemi sayısı yüzyıl sonunda 50'yi aştı. Filonun tarihindeki büyük kayıplar: 1628'de Hollandalı Piet Hein'ın Matanzas Körfezi'nde bütün bir filoyu ele geçirmesi ve 1702'de Vigo Körfezi'nde filonun yok edilmesi. 1713 Utrecht Antlaşması İngiltere'ye ticaret ayrıcalıkları vererek İspanya'nın tekelini kırdı. Sistem, Casa'nın 1790'da kaldırılmasıyla sona erdi.",
+       "en": "After French privateers sacked Havana in the 1560s, ships began sailing in convoys; the source dates the organised system to 1564 in one place and 1566 in another. It was set up on the advice of Pedro Menéndez de Avilés, adviser to Philip II. Each year two convoys left Seville, stopped in the Canary Islands, and sailed one to Veracruz in Mexico and the other to Portobelo and Cartagena; they met at Havana for the return. The fleet grew from 17 ships in 1550 to over 50 by the end of the century. Its great losses were Piet Hein's capture of a whole fleet in Matanzas Bay in 1628 and the destruction of the fleet at Vigo Bay in 1702. The 1713 Treaty of Utrecht gave Britain trading privileges that broke Spain's monopoly. The system ended when the Casa was abolished in 1790."
+      },
+      "yer": "torre-del-oro",
+      "olay": "flota-1564",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Spanish treasure fleet",
+       "url": "https://en.wikipedia.org/wiki/Spanish_treasure_fleet"
+      }
+     },
+     {
+      "id": "a-1584",
+      "yil": "1584 / 1785",
+      "ad": {
+       "tr": "Tüccar borsasından Hint Adaları Arşivi'ne",
+       "en": "From merchants' exchange to the Archive of the Indies"
+      },
+      "metin": {
+       "tr": "Amerika ticaretiyle zenginleşen tüccarlar için II. Felipe, Juan de Herrera'ya bir borsa (Lonja) tasarlattı; yapım 1584'te başladı ve 1646'da bitti. 1785'te III. Carlos, İspanya'nın Amerika ile ilgili bütün belgelerini bu binada topladı. Bugün yaklaşık 80 milyon sayfa belge burada: Kolomb'un seyir defteri, Papa'nın dünyayı İspanya ile Portekiz arasında paylaştıran Inter caetera fermanı ve Cervantes'in Amerika'da görev isteyen dilekçesi bunlardandır.",
+       "en": "For the merchants grown rich on American trade, Philip II had Juan de Herrera design an exchange (Lonja); building began in 1584 and ended in 1646. In 1785 Charles III gathered all of Spain's documents on the Americas in this building. About 80 million pages are kept here today, among them Columbus's log, the papal bull Inter caetera and Cervantes's petition for a post in the Americas."
+      },
+      "yer": "archivo-indias",
+      "kaynak": {
+       "ad": "Wikipedia (EN): General Archive of the Indies",
+       "url": "https://en.wikipedia.org/wiki/General_Archive_of_the_Indies"
+      }
+     },
+     {
+      "id": "a-kolomb",
+      "yil": "1506–1898",
+      "ad": {
+       "tr": "Kolomb'un dört yüzyıllık yolculuğu",
+       "en": "Columbus's four-century journey"
+      },
+      "metin": {
+       "tr": "Kolomb 20 Mayıs 1506'da Valladolid'de öldü. Kaynak sayfanın özetine göre (doğrulanmadı) kalıntıları önce Valladolid'e gömüldü, oğlu Diego'nun vasiyetiyle Sevilla'daki Cartuja manastırına taşındı, 1536 dolaylarında Santo Domingo'ya, bazı anlatımlara göre 1793'te Havana'ya götürüldü ve 1898'de Küba bağımsızlığını kazanınca Sevilla Katedrali'ne getirildi. Santo Domingo da 1877'de üzerinde 'Amerika'nın Kâşifi' yazan bir kurşun kutu bulduğunu ve kalıntıların kendisinde olduğunu savunur; orada DNA testine izin verilmemiştir. Sevilla'daki kalıntılardan 2003'te DNA örneği alınmıştır (doğrulanmadı). Kolomb'un oğlu Hernando Colón'un bağışladığı Biblioteca Colombina katedraldedir ve Kolomb'un 1504 tarihli Kehanetler Kitabı'nı saklar.",
+       "en": "Columbus died in Valladolid on 20 May 1506. According to a summary of the source page (unverified), his remains were buried first in Valladolid, moved by his son Diego's will to the Cartuja monastery in Seville, taken to Santo Domingo around 1536, by some accounts to Havana in 1793, and brought to Seville Cathedral in 1898 when Cuba became independent. Santo Domingo also claims the remains, citing a lead box found in 1877 inscribed 'Discoverer of America'; it has not allowed DNA testing. DNA samples were taken from the Seville remains in 2003 (unverified). The Biblioteca Colombina, donated by Columbus's son Hernando Colón, is in the cathedral and keeps Columbus's Book of Prophecies (1504)."
+      },
+      "yer": "katedral",
+      "oda": "kolomb",
+      "olay": "kolomb",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Christopher Columbus",
+       "url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+      }
+     },
+     {
+      "id": "a-1717",
+      "yil": "1680 / 1717 / 1790",
+      "ad": {
+       "tr": "Tekel Cádiz'e geçiyor",
+       "en": "The monopoly moves to Cádiz"
+      },
+      "metin": {
+       "tr": "Sevilla limanı Atlantik'e yaklaşık 80 km uzaklıktadır ve İspanya'nın tek nehir limanıdır. Hint Adaları filoları 1680'de Cádiz'e taşındı; 1717'de Bourbon kralları Casa de Contratación'u da Cádiz'e taşıdı. III. Carlos kurumun yetkilerini daralttı, IV. Carlos 1790'da kaldırdı. Böylece Sevilla'nın Amerika ile iki yüzyıllık ayrıcalığı sona erdi.",
+       "en": "The port of Seville lies about 80 km from the Atlantic and is Spain's only river port. The Indies fleets moved to Cádiz in 1680, and in 1717 the Bourbon kings moved the Casa de Contratación there too. Charles III limited its powers and Charles IV abolished it in 1790. So ended Seville's two-century privilege with the Americas."
+      },
+      "olay": "contratacion-kadiz",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Seville",
+       "url": "https://en.wikipedia.org/wiki/Seville"
+      }
+     },
+     {
+      "id": "a-1929",
+      "yil": "1929–1930",
+      "ad": {
+       "tr": "İbero-Amerikan Sergisi: Amerika Sevilla'ya geliyor",
+       "en": "Ibero-American Exposition: the Americas come to Seville"
+      },
+      "metin": {
+       "tr": "Hazırlığı 19 yıl süren sergi 9 Mayıs 1929'dan 21 Haziran 1930'a kadar María Luisa Parkı'nda, 69 hektarlık alanda, 18 ülkenin katılımıyla açık kaldı. Açılış konuşmasını General Primo de Rivera yaptı, sergiyi Kral XIII. Alfonso açtı. Aníbal González, Plaza de España binasını ve Mudéjar ile Rönesans köşklerini tasarladı. 'Amerika'nın Keşfi Salonu'nda Kolomb'un 120 mektubu ve Cortés'in vasiyeti sergilendi; Santa María gemisinin bir kopyası nehirde yüzdü. Latin Amerika ülkeleri kendi köşklerini yaptı: Arjantin (Martín Noel), Meksika (Manuel Amábilis), Peru (en büyüğü; Manuel Piqueras Cotolí), Şili, Kolombiya, Küba, Dominik Cumhuriyeti (Santo Domingo'daki Kolomb Sarayı'nın kopyası), Guatemala, Uruguay ve Venezuela. Portekiz ve ABD de katıldı. Köşklerin birçoğu bugün konsolosluk ya da müze olarak duruyor.",
+       "en": "Prepared over 19 years, the exposition ran from 9 May 1929 to 21 June 1930 in María Luisa Park, on 69 hectares, with 18 countries. General Primo de Rivera gave the opening address and King Alfonso XIII opened it. Aníbal González designed the Plaza de España building and the Mudéjar and Renaissance pavilions. The Hall of the Discovery of America showed 120 Columbus letters and Cortés's last testament; a replica of the Santa María floated on the river. Latin American countries built their own pavilions: Argentina (Martín Noel), Mexico (Manuel Amábilis), Peru (the largest; Manuel Piqueras Cotolí), Chile, Colombia, Cuba, the Dominican Republic (a copy of the Alcázar de Colón in Santo Domingo), Guatemala, Uruguay and Venezuela. Portugal and the United States also took part. Many pavilions survive as consulates or museums."
+      },
+      "yer": "plaza-espana",
+      "olay": "expo-1929",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Ibero-American Exposition of 1929",
+       "url": "https://en.wikipedia.org/wiki/Ibero-American_Exposition_of_1929"
+      }
+     }
+    ]
+   },
+   {
+    "id": "ispanya",
+    "ikon": "👑",
+    "ad": {
+     "tr": "Sevilla ve İspanya tarihi",
+     "en": "Seville and the history of Spain"
+    },
+    "ozet": {
+     "tr": "1248 fethinden 1810'a kadar Sevilla, Kastilya ve İspanya tarihinin dönüm noktalarına sahne oldu: krallar burada saray kurdu, Engizisyon ilk mahkemesini burada açtı, büyük veba kenti yarı yarıya boşalttı, Napolyon'a karşı direnişin hükümeti burada toplandı.",
+     "en": "From the 1248 conquest to 1810 Seville saw turning points of Castilian and Spanish history: kings built palaces here, the Inquisition opened its first tribunal here, the great plague emptied the city, and the government of resistance to Napoleon met here."
+    },
+    "bolumler": [
+     {
+      "id": "i-1248",
+      "yil": "1247–1248",
+      "ad": {
+       "tr": "Sevilla kuşatması",
+       "en": "The siege of Seville"
+      },
+      "metin": {
+       "tr": "Kastilya Kralı III. Fernando, Temmuz 1247'de Muvahhid kenti Sevilla'yı kuşattı; kuşatma 16 ay sürdü. Ramón de Bonifaz 13 kadırgayla Guadalquivir'den yukarı çıkıp yaklaşık 40 küçük gemiyi dağıttı ve 3 Mayıs'ta Sevilla ile Triana'yı bağlayan sal köprüyü kırdı; nehirdeki zincir engeli Torre del Oro'ya bağlıydı. Açlık yüzünden kent 23 Kasım 1248'de teslim oldu; III. Fernando 22 Aralık 1248'de kente girdi. Müslüman kroniklerine göre yaklaşık 300.000 kişi kenti terk etti; tarihçi O'Callaghan bu sayıyı abartılı bulur. Bonifaz fiilen Kastilya'nın ilk amirali sayılır.",
+       "en": "Ferdinand III of Castile besieged the Almohad city of Seville in July 1247; the siege lasted 16 months. Ramón de Bonifaz sailed up the Guadalquivir with 13 galleys, scattered about 40 smaller vessels and on 3 May broke the pontoon bridge linking Seville and Triana; the river's chain barrier was anchored to the Torre del Oro. Starving, the city surrendered on 23 November 1248; Ferdinand III entered on 22 December 1248. Muslim chronicles say about 300,000 people left the city; the historian O'Callaghan considers this exaggerated. Bonifaz is regarded as effectively Castile's first admiral."
+      },
+      "yer": "torre-del-oro",
+      "olay": "sevilla-fethi",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Siege of Seville",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Seville"
+      }
+     },
+     {
+      "id": "i-1364",
+      "yil": "1258–1366",
+      "ad": {
+       "tr": "Kastilya krallarının sarayı",
+       "en": "Palace of the kings of Castile"
+      },
+      "metin": {
+       "tr": "Fetihten sonra Kastilya kralları Endülüs sarayına yerleşti. 1258'de X. Alfonso için bir Gotik saray yapıldı; 1340 Salado zaferinden sonra XI. Alfonso Adalet Salonu'nu ekledi. I. Pedro 1364–1366'da, Arapça yazıtlarda kendini 'sultan' diye andırdığı Mudéjar sarayını yaptırdı. III. Fernando, X. Alfonso ve I. Pedro katedralin Kraliyet Şapeli'nde gömülüdür. 1526'da V. Carlos ile Portekizli Isabel Alcázar'ın Elçiler Salonu'nda evlendi.",
+       "en": "After the conquest the kings of Castile moved into the Andalusi palace. A Gothic palace was built for Alfonso X in 1258; after the 1340 victory at Río Salado Alfonso XI added the Hall of Justice. Peter I built the Mudéjar palace in 1364–1366, where Arabic inscriptions call him 'sultan'. Ferdinand III, Alfonso X and Peter I are buried in the cathedral's Royal Chapel. In 1526 Charles V and Isabella of Portugal married in the Alcázar's Hall of the Ambassadors."
+      },
+      "yer": "real-alcazar",
+      "olay": "salado",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Alcázar of Seville",
+       "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Seville"
+      }
+     },
+     {
+      "id": "i-1391",
+      "yil": "1391",
+      "ad": {
+       "tr": "1391 Yahudi katliamı",
+       "en": "The massacre of 1391"
+      },
+      "metin": {
+       "tr": "Sevilla'da Mart 1391'de başlayan Yahudi karşıtı ayaklanmalar 6 Haziran 1391'de büyük bir katliama dönüştü: yaklaşık 4.000 Yahudi öldürüldü, evleri yıkıldı, kurtulanlar zorla vaftiz edildi. Kışkırtıcı, Écija başdiyakozu Ferrand Martínez'di; 1388'de yargılanmış, Kral I. Juan ile başpiskopos Barroso ona durmasını emretmişti, ama ikisi de 1390'da ölünce önü açıldı. Şiddet üç ay içinde 70'ten fazla kent ve kasabaya yayıldı. Zorla din değiştirenler ve torunları 'converso' (dönme) diye anıldı; yüz yıl sonra, 1492'de, Yahudiler İspanya'dan sürüldü.",
+       "en": "Anti-Jewish riots that began in Seville in March 1391 turned into a great massacre on 6 June 1391: some 4,000 Jews were killed, their homes destroyed, and survivors forcibly baptised. The instigator was Ferrand Martínez, archdeacon of Écija; he had been tried in 1388 and ordered to stop by King John I and Archbishop Barroso, but both died in 1390. Within three months the violence spread to more than 70 cities and towns. Those forcibly converted and their descendants were called conversos; a century later, in 1492, the Jews were expelled from Spain."
+      },
+      "olay": "sevilla-1391",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Massacre of 1391",
+       "url": "https://en.wikipedia.org/wiki/Massacre_of_1391"
+      }
+     },
+     {
+      "id": "i-1481",
+      "yil": "1478–1834",
+      "ad": {
+       "tr": "Engizisyon Sevilla'da başlıyor",
+       "en": "The Inquisition begins in Seville"
+      },
+      "metin": {
+       "tr": "Papa IV. Sixtus 1 Kasım 1478'de İspanya Engizisyonu'nu onayladı; ilk engizisyoncular Miguel de Morillo ve Juan de San Martín 1480'de atandı. 1481'de Triana'daki terk edilmiş San Jorge Kalesi Engizisyon'a karargâh ve hapishane olarak verildi. Kaynak sayfanın özetine göre ilk 'auto de fe' 6 Şubat 1481'de Sevilla'da yapıldı ve altı kişi diri diri yakıldı (doğrulanmadı). Engizisyon başta Hristiyanlığa geçmiş Yahudileri (conversos) hedef aldı. Toplam yaklaşık 150.000 kişi yargılandı, tahminen 3.000–5.000 kişi idam için devlete teslim edildi; çoğu ilk 50 yılda. 1492 ve 1502 fermanları Yahudileri ve Müslümanları din değiştirmeye ya da ülkeyi terk etmeye zorladı. Engizisyon 15 Temmuz 1834'te kaldırıldı.",
+       "en": "Pope Sixtus IV authorised the Spanish Inquisition on 1 November 1478; the first inquisitors, Miguel de Morillo and Juan de San Martín, were appointed in 1480. In 1481 the abandoned Castle of San Jorge in Triana was handed to the Inquisition as headquarters and prison. According to a summary of the source page the first auto de fe took place in Seville on 6 February 1481 and six people were burned alive (unverified). The Inquisition targeted above all converts from Judaism (conversos). About 150,000 people were tried in all and an estimated 3,000–5,000 handed to the state for execution, most in the first 50 years. Decrees of 1492 and 1502 forced Jews and Muslims to convert or leave. The Inquisition was abolished on 15 July 1834."
+      },
+      "yer": "castillo-san-jorge",
+      "olay": "engizisyon-1481",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Spanish Inquisition",
+       "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition"
+      }
+     },
+     {
+      "id": "i-altin",
+      "yil": "1584–1697",
+      "ad": {
+       "tr": "Altın Çağ: Amerika parası ve Sevilla resmi",
+       "en": "Golden Age: American money and Seville painting"
+      },
+      "metin": {
+       "tr": "Amerika ticaretinin getirdiği zenginlik Sevilla'yı 16. yüzyılda Batı Avrupa'nın en büyük kentlerinden biri yaptı ve bir resim okulu besledi. 1660–1674 arasında Lonja'nın (bugünkü Hint Adaları Arşivi) bir salonu Murillo'nun resim akademisi oldu. Kanonik Justino de Neve 1675'te yaşlı rahipler için Hospital de los Venerables'i kurdu; Leonardo de Figueroa 1697'de bitirdi ve kilisesini Valdés Leal ile oğlu Lucas de Valdés boyadı. Murillo'nun 1678 tarihli 'Venerables'in Lekesiz Meryemi' bugün Madrid'de, Prado'dadır.",
+       "en": "The wealth of American trade made Seville one of the largest cities in Western Europe in the 16th century and fed a school of painting. From 1660 to 1674 a room of the Lonja (today's Archive of the Indies) was Murillo's painting academy. Canon Justino de Neve founded the Hospital de los Venerables for elderly priests in 1675; Leonardo de Figueroa finished it in 1697, and its church was painted by Valdés Leal and his son Lucas de Valdés. Murillo's 'Immaculate Conception of Los Venerables' (1678) is now in the Prado in Madrid."
+      },
+      "yer": "hospital-venerables",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Hospital de los Venerables",
+       "url": "https://en.wikipedia.org/wiki/Hospital_de_los_Venerables"
+      }
+     },
+     {
+      "id": "i-veba",
+      "yil": "1647–1652",
+      "ad": {
+       "tr": "Büyük Sevilla vebası",
+       "en": "The Great Plague of Seville"
+      },
+      "metin": {
+       "tr": "Kaynağa göre (başlangıç yılı bir yerde 1647, bir yerde 1646) Cezayir'den gemiyle geldiği düşünülen hıyarcıklı veba, Sevilla kenti ve çevresinde 600.000 kişiden yaklaşık 150.000'ini öldürdü; kentin nüfusunun dörtte birine kadarı hayatını kaybetti. Karantina önlemleri ya hiç alınmadı ya da uygulanmadı. Bütün İspanya'da yaklaşık 10 milyon nüfustan 500.000 kişi öldü.",
+       "en": "According to the source (which gives the start as 1647 in one place and 1646 in another), bubonic plague, thought to have arrived by ship from Algeria, killed about 150,000 of 600,000 people in Seville and its district; up to a quarter of the city's population died. Quarantine measures were evaded, ignored or never enforced. In all Spain about 500,000 of some 10 million people died."
+      },
+      "olay": "veba-1647",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Great Plague of Seville",
+       "url": "https://en.wikipedia.org/wiki/Great_Plague_of_Seville"
+      }
+     },
+     {
+      "id": "i-1808",
+      "yil": "1808–1810",
+      "ad": {
+       "tr": "Napolyon'a karşı: Merkezi Cunta Alcázar'da",
+       "en": "Against Napoleon: the Central Junta in the Alcázar"
+      },
+      "metin": {
+       "tr": "Napolyon'un dayatmasıyla Bayonne'da İspanyol krallarının tahttan feragat etmesinden ve Bailén zaferinden sonra, 25 Eylül 1808'de Aranjuez'de Yüksek Merkezi Cunta kuruldu. Cunta Kasım 1808'de Madrid'i terk etti ve 16 Aralık 1808'den 23 Ocak 1810'a kadar Sevilla Real Alcázar'ında toplandı; bu yüzden 'Sevilla Cuntası' diye de anılır. 14 Ocak 1809'da İngiltere ile ittifak antlaşması imzaladı; 22 Mayıs 1809'da Jovellanos'un başkanlığındaki bir kurulla Cortes'in (meclis) toplanmasına karar verdi. Ocaña ve Alba de Tormes yenilgilerinden sonra Fransızlar güneyi alınca hükümet Cádiz'e çekildi; cunta 29 Ocak 1810'da dağıldı. Yerine kurulan naiplik konseyinin topladığı Cortes 24 Eylül 1810'da açıldı ve 1812 Cádiz Anayasası'nı hazırladı.",
+       "en": "After the abdications of the Spanish kings at Bayonne under Napoleon's pressure and the victory at Bailén, the Supreme Central Junta was formed at Aranjuez on 25 September 1808. It left Madrid in November 1808 and sat in the Real Alcázar of Seville from 16 December 1808 to 23 January 1810, hence its other name, the 'Junta of Seville'. On 14 January 1809 it signed an alliance with Britain; on 22 May 1809, through a committee chaired by Jovellanos, it decided to convene the Cortes (parliament). After defeats at Ocaña and Alba de Tormes the French took the south and the government withdrew to Cádiz; the junta dissolved on 29 January 1810. The Cortes, convened by the Regency that replaced it, opened on 24 September 1810 and drafted the Cádiz Constitution of 1812."
+      },
+      "yer": "real-alcazar",
+      "olay": "cunta-1808",
+      "kaynak": {
+       "ad": "Wikipedia (EN): Supreme Central Junta",
+       "url": "https://en.wikipedia.org/wiki/Supreme_Central_Junta"
+      }
+     }
+    ]
+   }
+  ]
  },
  "yerler": [
   {
@@ -1298,6 +1596,262 @@
     {
      "ad": "Wikipedia (EN): Triana Bridge",
      "url": "https://en.wikipedia.org/wiki/Triana_Bridge"
+    }
+   ]
+  },
+  {
+   "id": "castillo-san-jorge",
+   "adYerel": "Castillo de San Jorge",
+   "ad": {
+    "tr": "San Jorge Kalesi (Engizisyon Müzesi)",
+    "en": "Castle of San Jorge (Inquisition museum)"
+   },
+   "tur": "muze",
+   "konum": [
+    37.3858,
+    -6.0033
+   ],
+   "donem": {
+    "tr": "Vizigot dönemi kökenli; 1481–1626 Engizisyon karargâhı; 19. yüzyılda yıkıldı; 2009'dan beri yorumlama merkezi",
+    "en": "Visigothic origins; Inquisition headquarters 1481–1626; demolished in the 19th century; interpretation centre since 2009"
+   },
+   "yaptiran": {
+    "tr": "Vizigotlar; Muvahhidler; sonra Aziz George tarikatı",
+    "en": "The Visigoths; the Almohads; later the Order of Saint George"
+   },
+   "ozet": {
+    "tr": "Triana'da, Engizisyon'un karargâhı ve hapishanesi olan kale. Bugün Triana Pazarı'nın altında, kalıntılarında Engizisyon baskısını anlatan bir müze var.",
+    "en": "The castle in Triana that was the Inquisition's headquarters and prison. Today its remains lie beneath the Triana Market and hold a museum on the Inquisition's repression."
+   },
+   "anlatim": {
+    "tr": "Vizigotlar Guadalquivir'in batı kıyısında Sevilla'yı korumak için burada bir kale yaptı. 1171'de Muvahhid halifesi, kaleye zincirle bağlanan sal köprüyü yaptırdı; 1248'de Ramón de Bonifaz'ın donanması bu zincirleri kırdı. 1280'e kadar Aziz George tarikatına aitti. 1481'de terk edilmiş kale yeni kurulan Engizisyon'a karargâh ve hapishane olarak verildi. Vasari'ye göre İtalyan heykeltıraş Pietro Torrigiano 1522'de burada açlık grevinden öldü (kaynak bunun uydurma olabileceğini belirtir). 1626'da sel duvarlara zarar verince Engizisyon kaleyi bıraktı. 19. yüzyılda belediye kaleyi yıktırdı ve yerine 1823'te Triana Pazarı kuruldu. 2009'da kalıntılarda Engizisyon baskısını anlatan bir yorumlama merkezi açıldı.",
+    "en": "The Visigoths built a fort here on the west bank of the Guadalquivir to defend Seville. In 1171 the Almohad caliph built the pontoon bridge, chained to the castle; in 1248 Ramón de Bonifaz's fleet broke the chains. Until 1280 it belonged to the Order of Saint George. In 1481 the abandoned castle was handed to the newly created Inquisition as headquarters and prison. According to Vasari the Italian sculptor Pietro Torrigiano died here after a hunger strike in 1522 (the source says this may be apocryphal). In 1626 the Inquisition left after floods damaged the walls. In the 19th century the city demolished the castle and the Triana Market was built on the site in 1823. In 2009 an interpretation centre on the Inquisition's repression opened in the ruins."
+   },
+   "kisiler": [
+    {
+     "ad": "Miguel de Morillo, Juan de San Martín",
+     "rol": {
+      "tr": "İlk engizisyoncular (1480)",
+      "en": "The first inquisitors (1480)"
+     }
+    },
+    {
+     "ad": "Pietro Torrigiano",
+     "rol": {
+      "tr": "Floransalı heykeltıraş; Vasari'ye göre burada öldü (1522, kesin değil)",
+      "en": "Florentine sculptor; according to Vasari died here (1522, not certain)"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Katolik Hükümdarlar döneminde din birliği politikası: Engizisyon (1478), Yahudilerin sürgünü (1492), Müslümanlara din değiştirme fermanı (1502).",
+     "en": "The Catholic Monarchs' policy of religious unity: the Inquisition (1478), the expulsion of the Jews (1492), the conversion decree for Muslims (1502)."
+    }
+   ],
+   "eserler": [],
+   "zaman": {
+    "yil": 1481,
+    "olaylar": [
+     "engizisyon-1481",
+     "sevilla-1391",
+     "granada-1492"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Castle of San Jorge",
+     "url": "https://en.wikipedia.org/wiki/Castle_of_San_Jorge"
+    },
+    {
+     "ad": "Wikipedia (EN): Spanish Inquisition",
+     "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition"
+    }
+   ]
+  },
+  {
+   "id": "hospital-venerables",
+   "adYerel": "Hospital de los Venerables",
+   "ad": {
+    "tr": "Saygıdeğer Rahipler Darülacezesi (Hospital de los Venerables)",
+    "en": "Hospital de los Venerables"
+   },
+   "tur": "muze",
+   "konum": [
+    37.3851,
+    -5.99
+   ],
+   "donem": {
+    "tr": "1675–1697; kilise 1689",
+    "en": "1675–1697; church 1689"
+   },
+   "yaptiran": {
+    "tr": "Kanonik Justino de Neve; mimarlar Juan Domínguez ve Leonardo de Figueroa",
+    "en": "Canon Justino de Neve; architects Juan Domínguez and Leonardo de Figueroa"
+   },
+   "ozet": {
+    "tr": "Santa Cruz mahallesinde, yaşlı ve yoksul rahipler için yapılmış Barok bina; bugün Sevilla Altın Çağ resminin ve Velázquez Merkezi'nin yeri.",
+    "en": "A Baroque building in the Santa Cruz quarter, made for old and poor priests; today home to Seville Golden Age painting and the Velázquez Centre."
+   },
+   "anlatim": {
+    "tr": "Sessizlik Kardeşliği 1627'den beri yaşlı, yoksul ve engelli rahipleri barındırıyordu. 1675'te Kanonik Justino de Neve yeni bir bina kurdu; yapımı Juan Domínguez başlattı, 1687'de Leonardo de Figueroa devraldı ve 1697'de bitirdi. Kilisesi 1689'da San Fernando'ya adandı. 1805'te gelirleri kesildi; 1840'ta tekstil fabrikası oldu, 1848'de geri verildi. Focus-Abengoa Vakfı 1987–1991'de restore etti; 5 Kasım 1991'de Kraliçe Sofía açtı. Temmuz 2007'de Velázquez'e atfedilen bir Santa Rufina tablosunun satın alınmasıyla Velázquez Merkezi kuruldu.",
+    "en": "From 1627 the Brotherhood of Silence housed old, poor and disabled priests. In 1675 Canon Justino de Neve founded a new building; Juan Domínguez began it, Leonardo de Figueroa took over in 1687 and finished it in 1697. Its church was dedicated to San Fernando in 1689. Its income ended in 1805; it became a textile factory in 1840 and was returned in 1848. The Focus-Abengoa Foundation restored it in 1987–1991; Queen Sofía opened it on 5 November 1991. The Velázquez Centre began in July 2007 with the purchase of a Santa Rufina attributed to Velázquez."
+   },
+   "kisiler": [
+    {
+     "ad": "Justino de Neve",
+     "rol": {
+      "tr": "Kurucu kanonik; Murillo'nun hamisi",
+      "en": "Founding canon; Murillo's patron"
+     }
+    }
+   ],
+   "iliskiler": [],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Kilise freskleri",
+      "en": "Church frescoes"
+     },
+     "tur": {
+      "tr": "fresk",
+      "en": "fresco"
+     },
+     "yapan": "Juan de Valdés Leal; tonoz ve duvarlar oğlu Lucas de Valdés",
+     "yil": "17. yy sonu",
+     "uslup": {
+      "tr": "Barok",
+      "en": "Baroque"
+     },
+     "aciklama": {
+      "tr": "Kutsal Haç'ın bulunuşu ve San Fernando sahneleri.",
+      "en": "The finding of the Holy Cross and scenes of San Fernando."
+     }
+    },
+    {
+     "ad": {
+      "tr": "San Fernando ve San Pedro heykelleri",
+      "en": "Statues of San Fernando and San Pedro"
+     },
+     "tur": {
+      "tr": "heykel",
+      "en": "sculpture"
+     },
+     "yapan": "Pedro Roldán",
+     "uslup": {
+      "tr": "Barok",
+      "en": "Baroque"
+     },
+     "aciklama": {
+      "tr": "Kilisede.",
+      "en": "In the church."
+     }
+    },
+    {
+     "ad": {
+      "tr": "Aziz Ildefonsus'a cüppenin giydirilmesi",
+      "en": "The Imposition of the Chasuble on St Ildefonsus"
+     },
+     "tur": {
+      "tr": "resim",
+      "en": "painting"
+     },
+     "yapan": "Diego Velázquez",
+     "uslup": {
+      "tr": "Barok",
+      "en": "Baroque"
+     },
+     "aciklama": {
+      "tr": "Velázquez Merkezi'nde. Aynı bölümde Francisco Varela'nın heykeltıraş Martínez Montañés portresi (1616) de var.",
+      "en": "In the Velázquez Centre, with Francisco Varela's portrait of the sculptor Martínez Montañés (1616)."
+     }
+    }
+   ],
+   "zaman": {
+    "yil": 1675,
+    "olaylar": [
+     "veba-1647"
+    ]
+   },
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Hospital de los Venerables",
+     "url": "https://en.wikipedia.org/wiki/Hospital_de_los_Venerables"
+    }
+   ]
+  },
+  {
+   "id": "palacio-arzobispal",
+   "adYerel": "Palacio Arzobispal de Sevilla",
+   "ad": {
+    "tr": "Başpiskoposluk Sarayı",
+    "en": "Archbishop's Palace"
+   },
+   "tur": "saray",
+   "konum": [
+    37.38652,
+    -5.99205
+   ],
+   "donem": {
+    "tr": "1251'den 18. yüzyıla",
+    "en": "1251 to the 18th century"
+   },
+   "yaptiran": {
+    "tr": "III. Fernando'nun bağışı; sonraki başpiskoposlar",
+    "en": "Gift of Ferdinand III; later archbishops"
+   },
+   "ozet": {
+    "tr": "Katedralin kuzeydoğusunda, Virgen de los Reyes Meydanı'ndaki Barok saray; 1969'dan beri ulusal anıt.",
+    "en": "A Baroque palace on Plaza Virgen de los Reyes, north-east of the cathedral; a national monument since 1969."
+   },
+   "anlatim": {
+    "tr": "4 Ocak 1280 tarihli kayıtlara göre III. Fernando 1251'de, fetihten sonra, surlu evleri ilk piskopos Remondo de Losana'ya verdi. 16. yüzyıl ortasına kadar genişletilerek iki avlulu, yaklaşık 6.700 m²'lik bir yapı oldu. 1704'te Başpiskopos Manuel Arias y Porres döneminde Lorenzo Fernández de Iglesias genişletti. 18. yüzyıl Barok ana kapısı Lorenzo Fernández de Figueroa ile Diego Antonio Díaz'ındır. Yarımada Savaşı'nda Fransız Mareşali Soult sarayı karargâh yaptı. Koleksiyonda Herrera el Viejo, Pacheco, Zurbarán, Murillo, Palomino ve Espinal'in eserleri vardır. Not: kaynak sayfada koordinat yok; haritadaki yer yaklaşıktır.",
+    "en": "According to records dated 4 January 1280, in 1251, after the conquest, Ferdinand III gave walled houses to the first bishop, Remondo de Losana. Extended until the mid-16th century, it became a building with two courtyards of about 6,700 m². In 1704, under Archbishop Manuel Arias y Porres, Lorenzo Fernández de Iglesias enlarged it. The 18th-century Baroque main portal is by Lorenzo Fernández de Figueroa and Diego Antonio Díaz. In the Peninsular War the French Marshal Soult made it his headquarters. The collection includes works by Herrera the Elder, Pacheco, Zurbarán, Murillo, Palomino and Espinal. Note: the source gives no coordinates; the map position is approximate."
+   },
+   "kisiler": [
+    {
+     "ad": "Mareşal Soult",
+     "rol": {
+      "tr": "Fransız işgalinde karargâhı",
+      "en": "His headquarters during the French occupation"
+     }
+    }
+   ],
+   "iliskiler": [
+    {
+     "tr": "Napolyon savaşları: Fransız işgali sırasında karargâh.",
+     "en": "Napoleonic Wars: headquarters during the French occupation."
+    }
+   ],
+   "eserler": [
+    {
+     "ad": {
+      "tr": "Merdiven duvar resimleri",
+      "en": "Staircase murals"
+     },
+     "tur": {
+      "tr": "duvar resmi",
+      "en": "mural"
+     },
+     "yapan": "Juan de Espinal'e atfedilir",
+     "yil": "17. yy ikinci yarısı (merdiven)",
+     "uslup": {
+      "tr": "Barok",
+      "en": "Baroque"
+     },
+     "aciklama": {
+      "tr": "Fray Miguel de Ramos'un yaptığı, Juan de Palafox'un parasını verdiği merdivende.",
+      "en": "On the staircase built by Fray Miguel de Ramos and paid for by Juan de Palafox."
+     }
+    }
+   ],
+   "baglantilar": [],
+   "kaynaklar": [
+    {
+     "ad": "Wikipedia (EN): Archbishop's Palace, Seville",
+     "url": "https://en.wikipedia.org/wiki/Archbishop%27s_Palace,_Seville"
     }
    ]
   }

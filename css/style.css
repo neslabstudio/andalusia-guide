@@ -245,3 +245,5 @@ body.zaman-acik .leaflet-bottom { bottom: 200px; }
 body.u3-acik #btn-zaman { visibility: hidden; }
 .etiket-yaklasik { display: inline-block; font-size: 12px; font-weight: 600; color: #7a3a22; border: 1px dashed #a4472b; border-radius: 999px; padding: 3px 9px; }
 .btn-3d.kucuk-btn { margin-left: 4px; }
+.oda .sira.yil { width: auto; min-width: 0; padding: 0 8px; border-radius: 999px; font-size: 12px; }
+.tema-dugmeler a.btn-dinle { text-decoration: none; display: inline-block; }

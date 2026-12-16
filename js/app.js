@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.7.0';
+  const SURUM = '0.7.1';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
@@ -231,7 +231,7 @@
       if (d.sehir.temalar?.length) {
         h += `<h3>${kacis(T('konular'))}</h3><div class="yer-listesi">`;
         d.sehir.temalar.forEach(t => {
-          h += `<button data-tema="${kacis(t.id)}"><span class="ikon">${t.ikon || '📜'}</span><span>${kacis(tx(t.ad))}<br><span class="kucuk">${t.bolumler.length} · ${kacis(t.bolumler[0].yil)}–${kacis(t.bolumler[t.bolumler.length - 1].yil)}</span></span></button>`;
+          h += `<button data-tema="${kacis(t.id)}"><span class="ikon">${t.ikon || '📜'}</span><span>${kacis(tx(t.ad))}<br><span class="kucuk">${kacis(temaAraligi(t))}</span></span></button>`;
         });
         h += `</div>`;
       }
@@ -348,11 +348,15 @@
   }
 
   // ---------- Tarih konusu kartı (şehir temaları) ----------
+  function temaAraligi(t) {
+    const yillar = t.bolumler.flatMap(b => (String(b.yil).match(/\d{3,4}/g) || []).map(Number));
+    return yillar.length ? `${Math.min(...yillar)}–${Math.max(...yillar)}` : '';
+  }
   function temaKartiCiz(s, d, t) {
     dinlenecek = {};
     const ad = tx(t.ad);
     let h = `<h2>${t.ikon || ''} ${kacis(ad)}</h2>`;
-    h += `<div class="etiketler"><span class="etiket">${kacis(tx(s.ad))}</span><span class="etiket">${kacis(t.bolumler[0].yil)} – ${kacis(t.bolumler[t.bolumler.length - 1].yil)}</span></div>`;
+    h += `<div class="etiketler"><span class="etiket">${kacis(tx(s.ad))}</span><span class="etiket">${kacis(temaAraligi(t))}</span></div>`;
     h += `<p class="ozet">${kacis(tx(t.ozet))}</p>`;
     const hepsi = [ad, tx(t.ozet), ...t.bolumler.map(b => `${b.yil}. ${tx(b.ad)}. ${tx(b.metin)}`)].join('. ');
     h += dinleBtn(hepsi, ad).replace(T('dinle'), T('tumunuDinle'));

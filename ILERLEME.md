@@ -66,6 +66,15 @@
 - Tarifa ve Cádiz için araştırma yapıldı ama kartlar yazılmadı (kullanıcı Sevilla/Córdoba'yı öne aldı). Torre Tavira ve Puerta de Tierra sayfaları açılmadı.
 - Sonraki adaylar: Córdoba Alcázar'ı için başka kaynak, Sevilla Alcázar 3D, Tarifa/Cádiz/Ronda/Órgiva kartları, büyük genişleme.
 
+## Sevilla: Amerika ve İspanya tarihi (v0.7.x, yayında)
+- Kullanıcı isteği: Sevilla'da Amerika ve İspanya tarihine odaklan.
+- Yeni yapı: şehir **konuları** (`sehir.temalar` → adres `#sevilla/~<konu>/<bölüm>`). Her bölümde yıl, metin, sesli dinleme, "📍 Yapıya git", "⏳ Zamanda" ve kaynak.
+- "🌎 Sevilla ve Amerika" (8 bölüm: Casa de Contratación 1503, Vespucci ve Padrón Real 1508, Macellan–Elcano 1519–1522, Hint Adaları Filosu, Lonja/Arşiv, Kolomb'un kalıntıları, tekelin Cádiz'e geçişi, 1929 İbero-Amerikan Sergisi).
+- "👑 Sevilla ve İspanya tarihi" (7 bölüm: 1247–1248 kuşatma, Kastilya krallarının sarayı, 1391 katliamı, Engizisyon 1478–1834, Altın Çağ resmi, 1647–1652 vebası, 1808–1810 Merkezi Cunta).
+- Yeni yapılar: San Jorge Kalesi (Engizisyon), Hospital de los Venerables, Başpiskoposluk Sarayı (koordinat yaklaşık).
+- Zaman çubuğuna 8 olay; yeni olay türleri: katliam 🕯️, salgın ☣️.
+- Bulunamayan kaynaklar: Real Fábrica de Tabacos, Cartuja manastırı, Universidad de Cargadores (1543), Barrio de Santa Cruz (sayfalar açılmadı). Bunlar eklenmedi.
+
 ## Büyük genişleme: coğrafya + tarih, Avrupa ve Asya (karar verildi, sırada)
 Kullanıcının kararları:
 - **Kapsam:** Avrupa + Batı ve Orta Asya (~50 güç): Bizans, Abbasîler, Fâtımîler, Memlükler, Osmanlı, Selçuklular, Safevîler, Moğollar/İlhanlılar, Altın Orda, Timurlular, Frank/Fransa, Kutsal Roma, Papalık, İtalyan şehir devletleri, İngiltere, Macaristan, Polonya, Rus knezlikleri vb.

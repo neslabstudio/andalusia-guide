@@ -7,7 +7,7 @@
 - [x] Leaflet 1.9.4 indirildi → `lib/leaflet/` (BSD-2 lisansı, `lib/leaflet/LICENSE`)
 - [x] `data/sehirler.json` — rota sırasıyla 8 durak
 - [x] `data/yerler/malaga.json` — 5 yapı (Alcazaba, Gibralfaro, Katedral, Roma Tiyatrosu, Picasso Müzesi), TR+EN, kaynaklı
-- [x] `data/yerler/granada.json` — 14 kart: Nasrî Sarayları (9 oda + 3 eser), Alcazaba, V. Carlos Sarayı, Generalife, Katedral, Capilla Real, Albaicín, Dobla de Oro anıtları (Bañuelo, Dar al-Horra, Horno de Oro, Chapiz, Zafra, Corral del Carbón), San Nicolás, Sacromonte
+- [x] `data/yerler/granada.json` — 14 kart: Nasrî Sarayları (9 oda + 3 eser), Alcazaba, V. Carlos Sarayı, Generalife, Katedral, Capilla Real, Albaicín, Albaicín anıtları (Bañuelo, Dar al-Horra, Horno de Oro, Chapiz, Zafra, Corral del Carbón), San Nicolás, Sacromonte
 - [x] `index.html`, `css/style.css` (telefona göre, alttan açılan kart)
 - [x] `js/ses.js` — sesli anlatım (cümle cümle okuma, duraklat, hız)
 
@@ -74,6 +74,9 @@
 - Yeni yapılar: San Jorge Kalesi (Engizisyon), Hospital de los Venerables, Başpiskoposluk Sarayı (koordinat yaklaşık).
 - Zaman çubuğuna 8 olay; yeni olay türleri: katliam 🕯️, salgın ☣️.
 - Bulunamayan kaynaklar: Real Fábrica de Tabacos, Cartuja manastırı, Universidad de Cargadores (1543), Barrio de Santa Cruz (sayfalar açılmadı). Bunlar eklenmedi.
+
+## v0.7.2
+- Granada kartlarından belirli bir bilet türüne yapılan göndermeler kaldırıldı; uygulama genel bir rehber olarak kalır.
 
 ## Büyük genişleme: coğrafya + tarih, Avrupa ve Asya (karar verildi, sırada)
 Kullanıcının kararları:

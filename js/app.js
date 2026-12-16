@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const SURUM = '0.7.1';
+  const SURUM = '0.7.2';
 
   // ---------- Arayüz metinleri ----------
   const METIN = {
